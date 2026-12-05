@@ -2,9 +2,8 @@
   "schema": 4,
   "id": "rule-repo",
   "name": "我的规则仓库",
-  "namingPolicy": "rule-repo-split-name-exception",
-  "versionPolicy": "stable-test-local-lineage-v1",
-  "updatedAt": "2026-12-05 23:13",
+  "versionPolicy": "tiankong-two-channel-v1",
+  "updatedAt": "2026-12-05 23:27",
   "channels": [
     {
       "channel": "stable",
@@ -13,35 +12,16 @@
       "name": "我的规则仓库",
       "version": "4.0.1",
       "build": 501,
-      "displayVersion": "Stable 4.0.1 · Build 501 · 同步热修复",
+      "displayVersion": "正式版 4.0.1 · Build 501",
       "path": "apps/tools/rule-repo/rule_repo_local_v401.txt",
       "mode": "local",
       "updatedAt": "2026-12-05",
       "recommended": true,
-      "desc": "修复 WebView 内「同步」按钮基址问题，点击同步即可立即刷新集中索引并显示最新规则版本（如黄豆短剧 V2.0.0）。",
+      "desc": "当前正式版（本地优先运行 + Tiankong Design System 现代应用商店 UI）。",
       "highlights": [
-        "修复 WebView 同步按钮无法刷新目录的问题",
-        "保留全部 V4.0.0 本地化架构与 TDS UI",
-        "保留 V3.5.5 救援回退入口"
-      ],
-      "icon": "https://cdn.jsdelivr.net/gh/huoguotiankong/asset-core-7f3@main/apps/tools/rule-repo/assets/icon.svg"
-    },
-    {
-      "channel": "legacy",
-      "label": "V3.5.5 救援版",
-      "id": "rule-repo-v355",
-      "name": "我的规则仓库",
-      "version": "3.5.5",
-      "build": 389,
-      "displayVersion": "Legacy Stable 3.5.5 · Build 389 · 远程救援回退",
-      "path": "apps/tools/rule-repo/rule_repo_remote_v355.txt",
-      "mode": "remote",
-      "updatedAt": "2026-08-24",
-      "recommended": false,
-      "desc": "原 V3.5.5 远程正式版完整保留，供异常回退使用。",
-      "highlights": [
-        "原 V3.5.5 完整保留",
-        "远程救援回退入口"
+        "本地优先零联网启动",
+        "Tiankong Design System UI",
+        "集中索引同步"
       ],
       "icon": "https://cdn.jsdelivr.net/gh/huoguotiankong/asset-core-7f3@main/apps/tools/rule-repo/assets/icon.svg"
     },
@@ -49,26 +29,22 @@
       "channel": "test",
       "label": "测试版",
       "id": "rule-repo-test",
-      "name": "我的规则仓库·测试版",
-      "version": "3.5.6-rc41",
-      "baseVersion": "3.5.5",
-      "targetVersion": "3.5.6",
-      "build": 431,
-      "displayVersion": "Test 3.5.6-rc41 · Build 431 · Resilient Startup Capsule",
-      "path": "apps/tools/rule-repo/rule_repo_test_v178_startup_fallback.txt",
-      "importRef": "c9f9ce2ec768c70464ef13a432c8f614ca7ad57a",
-      "mode": "local-startup-capsule-multi-mirror",
-      "updatedAt": "2026-08-26",
+      "name": "我的规则仓库",
+      "version": "4.0.2-test.1",
+      "baseVersion": "4.0.1",
+      "targetVersion": "4.0.2",
+      "build": 502,
+      "displayVersion": "测试版 4.0.2-test.1 · Build 502 · 跨上下文文件缓存同步",
+      "path": "apps/tools/rule-repo/rule_repo_test_v402_t1.txt",
+      "mode": "local",
+      "updatedAt": "2026-12-05",
       "recommended": false,
-      "desc": "RC40 首次启动因单一 jsDelivr Loader 失败；RC41 仅把启动入口改为 Raw/GitHub Raw/jsDelivr 三镜像 Resolver，业务 Runtime 仍完全等于 Stable3.5.5。",
+      "desc": "彻底修复 WebView 同步不生效问题：集中目录缓存改存本地文件 catalog-cache.json（跨上下文共享），所有动作显式绑定 ?rule=我的规则仓库，内置最新目录种子；与正式版同名可直接互相覆盖升级/回退。",
       "highlights": [
-        "Stable3.5.5业务/UI/详情/导入完全不改",
-        "启动Resolver三镜像 fallback",
-        "Loader成功后安装本地Bootstrap+Manager",
-        "39模块仍使用Build389海阔require缓存",
-        "三镜像都失败时回退Stable Bootstrap",
-        "无Test自更新",
-        "Stable 3.5.5不变"
+        "修复 WebView 跨上下文同步失效",
+        "目录缓存独立文件 catalog-cache.json",
+        "严格双通道（正式/测试同名互覆盖）",
+        "内置最新目录与版本种子"
       ],
       "icon": "https://cdn.jsdelivr.net/gh/huoguotiankong/asset-core-7f3@main/apps/tools/rule-repo/assets/icon.svg"
     }
