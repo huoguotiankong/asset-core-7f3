@@ -1,1 +1,18 @@
-{"schema":1,"channel":"stable","id":"rule-repo","version":"3.5.5","build":389,"shellVersion":"1.5.5","bootstrapVersion":"1.5.5","managerVersion":"2.0.4","release":"apps/tools/rule-repo/releases/3.5.5/release.json","promotedFrom":"3.5.5-rc3","promotedAt":"2026-08-23T22:30:00+08:00","restoredAt":"2026-08-24T09:15:00+08:00","restoredAfterWithdrawnStable":{"version":"3.5.6","build":393,"release":"apps/tools/rule-repo/releases/3.5.6/release.json","reason":"版本中心可用版本为0且X5打开程序触发jsoup空selector，完整回归未通过"},"rollbackVersion":"3.5.4","rollbackBuild":384,"notes":"Stable 3.5.6 因用户实机发现版本中心/打开程序 P0 回归已撤回活动正式指针；恢复已验证 Stable 3.5.5 / Build389。3.5.6 工件保留历史，不删除、不覆盖。"}
+{
+  "schema": 2,
+  "channel": "stable",
+  "id": "rule-repo",
+  "version": "4.0.0",
+  "build": 500,
+  "mode": "local",
+  "coreDir": "hiker://files/tiankong/我的规则仓库",
+  "core": "apps/tools/rule-repo/releases/4.0.0/main.js",
+  "coreCommit": "2da86230ffa12691ac0e7488fce652b13deb02a4",
+  "entry": "apps/tools/rule-repo/rule_repo_local_v400.txt",
+  "promotedFrom": "V10-local-experiment",
+  "promotedAt": "2026-12-05T22:56:00+08:00",
+  "rollbackVersion": "3.5.5",
+  "rollbackBuild": 389,
+  "rollbackEntry": "apps/tools/rule-repo/rule_repo_remote_v355.txt",
+  "notes": "我的规则仓库 V4.0.0 正式版（Build 500）：全面切换至 Tiankong 本地优先运行架构与 Tiankong Design System 现代应用商店 UI；保留 V3.5.5 正式版（Build 389）作为恢复入口。"
+}
