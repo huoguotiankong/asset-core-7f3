@@ -3,28 +3,28 @@
   "id": "jav-playback",
   "name": "JAV 聚合播放引擎",
   "versionPolicy": "tiankong-two-channel-v1",
-  "updatedAt": "2026-12-06 00:26",
+  "updatedAt": "2026-12-06 00:52",
   "channels": [
     {
       "channel": "test",
       "label": "测试版",
       "id": "jav-playback-test",
       "name": "JAV 聚合播放引擎",
-      "version": "2.0.0-test.1",
-      "build": 20001,
-      "displayVersion": "测试版 2.0.0-test.1 · 11 源共享播放脚本",
-      "path": "shared/jav-playback/jav_playback_local_test_v200_t1.txt",
+      "version": "2.0.0-test.2",
+      "build": 20002,
+      "displayVersion": "测试版 2.0.0-test.2 · 实测 10 源修复版 + 原站图标 + CF嗅探回退",
+      "path": "shared/jav-playback/jav_playback_local_test_v200_t2.txt",
       "mode": "local",
       "updatedAt": "2026-12-06",
       "recommended": true,
-      "desc": "独立可更新的通用 JAV 第三方播放引擎（hiker://files/tiankong/shared/jav-playback/main.js）。整合 MissAV、123AV、Jable、JavFinder、JavGo/NJav、AV01、TKTube、MissAV.to、JavGuru、SupJav、磁力聚搜共 11 个源；在规则仓库更新覆盖本脚本后，JavDB v3 及其他 JAV 小程序无需更新即可自动生效。",
+      "desc": "实测修复失效源并移除超时死链，保留/新增 10 个有效播放源（MissAV、Netflav、JavGuru、JavHD、Jable、123AV、AV01、NJav、SupJav、磁力聚搜）；全部更换为 HTTP 200 原站官网图标；遇 Cloudflare 403 自动回退海阔 video:// 嗅探播放。",
       "highlights": [
-        "11 个第三方播放源（整合 JAVPlayback 1.1.0 + CodeLazy）",
-        "独立共享目录，更新本脚本后全部 JAV 小程序免升级生效",
-        "支持打开直接输入番号测试各源解析与长按查看搜索页",
-        "100% 本地运行，零 GitHub 运行期依赖"
+        "新增实测直连 HTTP 200 的 Netflav、JavHD 源，移除超时死链",
+        "Cloudflare 拦截源（MissAV/Jable/123AV/NJav/SupJav）自动回退 video:// 嗅探播放",
+        "全部 10 源更换为实测 HTTP 200 原网站图标",
+        "独立共享脚本，更新后 JavDB v3 等小程序免升级自动生效"
       ],
-      "icon": "https://missav.live/favicon.ico"
+      "icon": "https://www.google.com/s2/favicons?domain=missav.ws&sz=128"
     }
   ]
 }

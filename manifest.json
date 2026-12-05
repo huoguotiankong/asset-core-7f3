@@ -76,12 +76,12 @@
       "subCategory": "共享脚本",
       "type": "tool",
       "mode": "local",
-      "version": "2.0.0-test.1",
-      "build": 20001,
+      "version": "2.0.0-test.2",
+      "build": 20002,
       "updatedAt": "2026-12-06",
-      "path": "shared/jav-playback/jav_playback_local_test_v200_t1.txt",
+      "path": "shared/jav-playback/jav_playback_local_test_v200_t2.txt",
       "channelsPath": "shared/jav-playback/channels.json",
-      "icon": "https://missav.live/favicon.ico",
+      "icon": "https://www.google.com/s2/favicons?domain=missav.ws&sz=128",
       "desc": "通用可独立更新的 JAV 多源聚合播放脚本（11 源），更新后 JavDB v3 / JavBus / JavMenu 等全部 JAV 小程序无需更新即可共享生效。",
       "tags": [
         "共享脚本",
@@ -668,5 +668,5 @@
       "channelsPath": "apps/video/xchina/channels.json"
     }
   ],
-  "updatedAt": "2026-12-06 00:26"
+  "updatedAt": "2026-12-06 00:52"
 }
