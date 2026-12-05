@@ -3,7 +3,7 @@
   "id": "huangdou",
   "name": "黄豆短剧",
   "versionPolicy": "tiankong-two-channel-v1",
-  "updatedAt": "2026-12-05 23:27",
+  "updatedAt": "2026-12-06 01:20",
   "channels": [
     {
       "channel": "stable",
@@ -29,21 +29,21 @@
       "label": "测试版",
       "id": "huangdou-test",
       "name": "黄豆短剧",
-      "version": "2.0.0",
+      "version": "2.1.0-test.1",
       "baseVersion": "1.9.0",
       "targetVersion": "2.0.0",
-      "build": 20000,
-      "displayVersion": "测试版 2.0.0 · Build 20000 · Tiankong 本地优先",
-      "path": "apps/video/huangdou/huangdou_local_v200.txt",
+      "build": 21001,
+      "displayVersion": "测试版 2.1.0-test.1 · 详情修复 + 10大专区 + 标签联动",
+      "path": "apps/video/huangdou/huangdou_local_test_v210_t1.txt",
       "mode": "local",
-      "updatedAt": "2026-12-05",
+      "updatedAt": "2026-12-06",
       "recommended": false,
-      "desc": "Tiankong 本地优先迁移测试版：完整业务代码与 4 个本地 SVG 图标内联至 hiker://files/tiankong/黄豆短剧/main.js，零 GitHub 启动依赖；待真机验收通过后晋级正式版。",
+      "desc": "对照原站 hddj.tv 全面升级：修复二级详情页封面（优先走站点 /cdn-img/ 代理防裂图）与播放列表（兼容 /watch/details/ ID、多规则选集解析与直连 m3u8 回退）；新增博主专区、会员专区、厂牌专区共 10 大分类、详情页标签点击联动及最新 7 条备用域名池。",
       "highlights": [
-        "本地优先零 GitHub 启动",
-        "完整内联 1.9.0 业务模块与播放链",
-        "与正式版同名可直接覆盖升级/回退",
-        "保留全部收藏与观看记录"
+        "修复二级页封面与播放列表失效（/cdn-img/ 图片代理 + 4 层选集解析 + 直连 m3u8 回退）",
+        "同步原站新增「博主专区」「会员专区」「厂牌专区」共 10 大完整分类",
+        "新增详情页可点击标签（/video-tag/）联动浏览同类短剧",
+        "新增设置内「封面图片线路切换」与 7 条最新备用域名自动探测"
       ],
       "icon": "https://d3rorc0p4i1kyz.cloudfront.net/assets/sites/4/logo/195feebd61ee417086f0287acde8671a.png"
     }
