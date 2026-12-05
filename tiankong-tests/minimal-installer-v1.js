@@ -1,0 +1,1 @@
+"minimal-installer-v1"
