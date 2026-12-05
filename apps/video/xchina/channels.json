@@ -2,30 +2,27 @@
   "schema": 4,
   "id": "xchina",
   "name": "小黄书",
-  "versionPolicy": "test-first",
-  "updatedAt": "2026-09-25",
+  "versionPolicy": "tiankong-two-channel-v1",
+  "updatedAt": "2026-12-05 23:42",
   "channels": [
     {
       "channel": "test",
       "label": "测试版",
       "id": "xchina-test",
       "name": "小黄书",
-      "version": "0.1.0-test.19",
-      "targetVersion": "0.1.0",
-      "build": 10119,
-      "displayVersion": "Test 0.1.0-test.19 · Build 10119",
-      "path": "apps/video/xchina/xchina_remote_test_v19_b10119.txt",
-      "mode": "remote/self-use",
-      "updatedAt": "2026-09-25",
+      "version": "0.2.0-test.1",
+      "build": 10201,
+      "displayVersion": "测试版 0.2.0-test.1 · Tiankong 本地优先",
+      "path": "apps/video/xchina/xchina_local_test_0_2_0_test_1.txt",
+      "mode": "local",
+      "updatedAt": "2026-12-05",
       "recommended": true,
-      "desc": "套图、漫画和头像图片改用实际页面 Referer；套图详情去除推广信息；视频原站故障期间暂缓。",
+      "desc": "Tiankong 本地优先迁移测试版：程序打包至 hiker://files/tiankong/小黄书/main.js，待真机验收通过后晋级正式版。",
       "highlights": [
-        "封面与正文图片按实际获取页面域名构建 Referer",
-        "模特头像恢复同页面 Header，保留图片线路切换",
-        "套图详情删去推广文字与过长标签串",
-        "视频链保持现状，需等待原站恢复后验证",
-        "仍需手机实机验收图片效果"
-      ]
+        "本地优先零 GitHub 启动",
+        "独立目录 hiker://files/tiankong/小黄书/"
+      ],
+      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/xchina/assets/icon.png"
     }
   ]
 }

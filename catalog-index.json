@@ -1,17 +1,17 @@
 {
   "schema": 2,
-  "sourceCommit": "",
+  "sourceCommit": "b3d75dc967143f57b267f999864405fc67055161",
   "sourceMode": "worktree",
   "revision": "202609152300",
-  "updated": "2026-12-05 23:39",
-  "indexUpdatedAt": "2026-12-05 23:39",
-  "manifestSha256": "6b70fd22dbbfe1f8a7363cee29b4228110b5e092813473e95c619d8d2453f1a7",
-  "channelCount": 18,
+  "updated": "2026-12-05 23:42",
+  "indexUpdatedAt": "2026-12-05 23:42",
+  "manifestSha256": "cb78050ccb0c4b5481f9a2fb6a93975caec200f019da55a68949ae4da593803b",
+  "channelCount": 19,
   "manifest": {
     "schema": 8,
     "revision": "202609152300",
     "name": "天空的海阔云仓库",
-    "updated": "2026-12-05 23:39",
+    "updated": "2026-12-05 23:42",
     "taxonomy": {
       "categories": [
         {
@@ -152,7 +152,7 @@
           "版本"
         ],
         "mode": "remote",
-        "updatedAt": "2026-08-27",
+        "updatedAt": "2026-12-05",
         "sort": 20,
         "featured": true,
         "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/mdai/assets/mdai_official.png"
@@ -181,7 +181,7 @@
           "界面"
         ],
         "mode": "remote",
-        "updatedAt": "2026-08-23",
+        "updatedAt": "2026-12-05",
         "sort": 25,
         "featured": true,
         "icon": "https://cdn.jsdelivr.net/gh/huoguotiankong/asset-core-7f3@main/apps/video/madou/assets/icon.svg?v=2026082401"
@@ -212,7 +212,7 @@
           "界面"
         ],
         "mode": "remote",
-        "updatedAt": "2026-08-22",
+        "updatedAt": "2026-12-05",
         "sort": 30,
         "featured": true,
         "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/hanime1/assets/hanime1_official.svg"
@@ -241,7 +241,7 @@
           "界面"
         ],
         "mode": "remote",
-        "updatedAt": "2026-08-23",
+        "updatedAt": "2026-12-05",
         "sort": 40,
         "featured": true,
         "icon": "https://cdn.jsdelivr.net/gh/huoguotiankong/asset-core-7f3@main/apps/tools/rule-repo/assets/acfun.svg"
@@ -299,7 +299,7 @@
           "界面"
         ],
         "mode": "remote",
-        "updatedAt": "2026-08-23",
+        "updatedAt": "2026-12-05",
         "sort": 45,
         "featured": true,
         "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/tangtoutiao/assets/icon.svg"
@@ -327,7 +327,7 @@
           "界面"
         ],
         "mode": "remote",
-        "updatedAt": "2026-08-25",
+        "updatedAt": "2026-12-05",
         "sort": 50,
         "featured": true,
         "icon": "https://www.javbus.com/favicon.ico"
@@ -356,7 +356,7 @@
           "界面"
         ],
         "mode": "remote",
-        "updatedAt": "2026-08-25",
+        "updatedAt": "2026-12-05",
         "sort": 55,
         "featured": true,
         "icon": "https://thumbsnap.com/i/uc3CZiMx.jpg"
@@ -387,7 +387,7 @@
           "评论"
         ],
         "mode": "remote",
-        "updatedAt": "2026-08-25",
+        "updatedAt": "2026-12-05",
         "sort": 57,
         "featured": true,
         "icon": "https://www.pornhub.com/favicon.ico"
@@ -417,7 +417,7 @@
           "界面"
         ],
         "mode": "remote",
-        "updatedAt": "2026-08-29",
+        "updatedAt": "2026-12-05",
         "sort": 60,
         "featured": true,
         "icon": "https://javdb.com/favicon.ico"
@@ -444,7 +444,7 @@
           "界面"
         ],
         "mode": "remote",
-        "updatedAt": "2026-08-23",
+        "updatedAt": "2026-12-05",
         "sort": 58,
         "featured": true,
         "icon": "https://51cg1.com/favicon.ico"
@@ -533,7 +533,7 @@
           "界面"
         ],
         "mode": "remote",
-        "updatedAt": "2026-08-23",
+        "updatedAt": "2026-12-05",
         "sort": 59.5,
         "featured": true,
         "icon": "https://cdn.jsdelivr.net/gh/huoguotiankong/asset-core-7f3@main/apps/video/tangxincyuan/assets/icon.svg?v=202608235"
@@ -562,7 +562,7 @@
           "界面"
         ],
         "mode": "remote",
-        "updatedAt": "2026-08-24",
+        "updatedAt": "2026-12-05",
         "sort": 59.8,
         "featured": true,
         "icon": "https://cdn.jsdelivr.net/gh/huoguotiankong/asset-core-7f3@main/apps/video/javmenu/assets/icon.svg?v=10103"
@@ -592,7 +592,7 @@
           "版本"
         ],
         "mode": "remote",
-        "updatedAt": "2026-08-24",
+        "updatedAt": "2026-12-05",
         "sort": 59.7,
         "featured": true,
         "icon": "https://cdn.jsdelivr.net/gh/huoguotiankong/asset-core-7f3@main/apps/video/18av/assets/icon.svg?v=10104"
@@ -623,7 +623,7 @@
           "界面"
         ],
         "mode": "remote",
-        "updatedAt": "2026-08-29",
+        "updatedAt": "2026-12-05",
         "sort": 46,
         "featured": true,
         "icon": "https://cdn.jsdelivr.net/gh/huoguotiankong/asset-core-7f3@c5ef26fb06a13904b6ce9830a179cacdbfa8cb04/apps/video/yeshe/assets/icon_v1.svg"
@@ -634,7 +634,7 @@
         "version": "Test 0.1.0-test.6 · Build 10106",
         "desc": "Test6 测试入口；先以单版本卡片接入规则仓库，避免首页同步加载额外 channels 元数据。小说、漫画、套图/自拍、视频及 X5 live Cookie 逻辑保持 Test6 不变。",
         "path": "apps/video/xchina/xchina_remote_test_v6_b10106.txt",
-        "entryType": "single",
+        "entryType": "channel-group",
         "category": "video",
         "categoryName": "视频",
         "subCategory": "综合内容",
@@ -650,10 +650,11 @@
           "界面"
         ],
         "mode": "remote",
-        "updatedAt": "2026-09-15",
+        "updatedAt": "2026-12-05",
         "sort": 59.75,
         "featured": false,
-        "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/xchina/assets/icon.png"
+        "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/xchina/assets/icon.png",
+        "channelsPath": "apps/video/xchina/channels.json"
       }
     ]
   },
@@ -715,29 +716,28 @@
       "schema": 4,
       "id": "18av",
       "name": "18AV",
-      "versionPolicy": "remote-test-v1",
-      "updatedAt": "2026-08-24 00:37",
+      "versionPolicy": "tiankong-two-channel-v1",
+      "updatedAt": "2026-12-05 23:42",
       "channels": [
         {
           "channel": "test",
           "label": "测试版",
           "id": "18av-test",
           "name": "18AV",
-          "version": "0.1.0-test.4",
-          "build": 10104,
-          "displayVersion": "Test 0.1.0-test.4 · Build 10104",
-          "path": "apps/video/18av/18av_remote_test_v4_b10104.txt",
-          "mode": "remote",
-          "updatedAt": "2026-08-24",
+          "version": "0.2.0-test.1",
+          "baseVersion": "0.1.0-test.4",
+          "build": 10201,
+          "displayVersion": "测试版 0.2.0-test.1 · Tiankong 本地优先",
+          "path": "apps/video/18av/18av_local_test_0_2_0_test_1.txt",
+          "mode": "local",
+          "updatedAt": "2026-12-05",
           "recommended": true,
-          "desc": "18AV 实机紧急修复版：修复 Test3 core 在海阔/Rhino 中因正则重复上限 {0,250000} 超过 50000 而启动失败；Test3 的二级路由、详情、播放线路、搜索和漫画/写真解析功能保持不变。",
+          "desc": "Tiankong 本地优先迁移测试版：程序代码打包至 hiker://files/tiankong/18AV/main.js，日常启动不依赖 GitHub，与正式版同名可直接覆盖升级或回退。",
           "highlights": [
-            "修复 Test3 首页启动即报 最大值50000太大",
-            "保持 av18_* 二级路由隔离",
-            "保持详情页与播放线路重构",
-            "保持 fc_search 视频搜索",
-            "保持 Large_cgurl 脚本图片解析",
-            "Test3 不可变，Test4 通过独立 Hotfix Bundle 修复"
+            "本地优先零 GitHub 启动",
+            "独立目录 hiker://files/tiankong/18AV/",
+            "与正式版同名可互相覆盖升级/回退",
+            "保留既有用户数据与设置"
           ],
           "icon": "https://cdn.jsdelivr.net/gh/huoguotiankong/asset-core-7f3@main/apps/video/18av/assets/icon.svg?v=10104"
         }
@@ -747,8 +747,8 @@
       "schema": 4,
       "id": "51chigua",
       "name": "51吃瓜",
-      "versionPolicy": "remote-stable-localfirst-test-v1",
-      "updatedAt": "2026-08-25 23:31",
+      "versionPolicy": "tiankong-two-channel-v1",
+      "updatedAt": "2026-12-05 23:42",
       "channels": [
         {
           "channel": "stable",
@@ -780,25 +780,20 @@
           "label": "测试版",
           "id": "51chigua-test",
           "name": "51吃瓜",
-          "version": "0.1.1-test.1",
+          "version": "0.2.0-test.1",
+          "baseVersion": "0.1.0",
           "build": 10201,
-          "displayVersion": "Test 0.1.1-test.1 · Local-First",
-          "path": "apps/video/51chigua/51chigua_remote_test_localfirst_v1_b10201.txt",
-          "mode": "remote-local-first",
-          "updatedAt": "2026-08-25",
+          "displayVersion": "测试版 0.2.0-test.1 · Tiankong 本地优先",
+          "path": "apps/video/51chigua/51chigua_local_test_0_2_0_test_1.txt",
+          "mode": "local",
+          "updatedAt": "2026-12-05",
           "recommended": false,
-          "desc": "Local-First 基础实机已通过：设备诊断显示 Build10201、本地 Runtime 已就绪、Source 9bfc77fe270c、18源、68653 bytes。当前只确认交付/Runtime 基础闭环，未扩大宣称完整业务回归。",
+          "desc": "Tiankong 本地优先迁移测试版：程序代码打包至 hiker://files/tiankong/51吃瓜/main.js，日常启动不依赖 GitHub，与正式版同名可直接覆盖升级或回退。",
           "highlights": [
-            "用户实机确认 Local-First Runtime ready",
-            "Source 9bfc77fe270c · 18源 · 68653 bytes",
-            "10 层 Stable 业务链原顺序冻结",
-            "11 个代码单元 + 7 个 SVG = 18 源完整本地闭包",
-            "历史 Bootstrap lazyRule 点击重入改走本地 Shim",
-            "搜索/分类/收藏/历史/评论等仓库 SVG 本地化",
-            "图片 AES 继续使用海阔内置 crypto-java.js",
-            "最终 Runtime 保留私人仓库/Remote Manager 硬门禁",
-            "完整图片/搜索/评论/播放业务回归尚未宣称通过",
-            "Stable 0.1.0 / Latest 不变"
+            "本地优先零 GitHub 启动",
+            "独立目录 hiker://files/tiankong/51吃瓜/",
+            "与正式版同名可互相覆盖升级/回退",
+            "保留既有用户数据与设置"
           ],
           "icon": "https://51cg1.com/favicon.ico"
         }
@@ -843,8 +838,8 @@
       "schema": 4,
       "id": "acfun",
       "name": "ACFun",
-      "versionPolicy": "stable-localfirst-test-native-candidate-web-v3",
-      "updatedAt": "2026-08-25 20:17",
+      "versionPolicy": "tiankong-two-channel-v1",
+      "updatedAt": "2026-12-05 23:42",
       "channels": [
         {
           "channel": "stable",
@@ -870,44 +865,21 @@
           "channel": "test",
           "label": "测试版",
           "id": "acfun-test",
-          "name": "ACFun·测试版",
-          "version": "0.5.0-test.3",
+          "name": "ACFun",
+          "version": "0.6.0-test.1",
           "baseVersion": "0.4.9",
-          "targetVersion": "0.5.0",
-          "build": 50003,
-          "displayVersion": "Test 0.5.0-test.3 · Build 50003 · Isolated Local-First",
-          "path": "apps/video/acfun/acfun_remote_test_localfirst_v3_b50003.txt",
-          "importRef": "3d6b51dd97def4a3c30a73cb1d024aba589fe160",
-          "mode": "remote-local-first",
-          "updatedAt": "2026-08-25",
+          "build": 6001,
+          "displayVersion": "测试版 0.6.0-test.1 · Tiankong 本地优先",
+          "path": "apps/video/acfun/acfun_local_test_0_6_0_test_1.txt",
+          "mode": "local",
+          "updatedAt": "2026-12-05",
           "recommended": false,
-          "desc": "针对 Test50001/50002 相同行848错误的隔离验证版：规则标题改为 ACFun·测试版、主模块改为 acfun50003、本地目录改为 b50003，彻底避开旧 ACFun 私有 KV 与 page module 缓存；业务仍来自 Stable0.4.9。",
+          "desc": "Tiankong 本地优先迁移测试版：程序代码打包至 hiker://files/tiankong/ACFun/main.js，日常启动不依赖 GitHub，与正式版同名可直接覆盖升级或回退。",
           "highlights": [
-            "独立规则标题 ACFun·测试版",
-            "全新 page module acfun50003",
-            "全新 b50003 本地目录",
-            "继续使用文件型 Storage Guard",
-            "Stable0.4.9 八模块业务基线不变",
-            "Test50001/50002 冻结保留",
-            "Candidate/Web 不变"
-          ],
-          "icon": "https://cdn.jsdelivr.net/gh/huoguotiankong/asset-core-7f3@main/apps/tools/rule-repo/assets/acfun.svg"
-        },
-        {
-          "channel": "web",
-          "label": "网页版",
-          "id": "acfun-web",
-          "name": "ACFun·网页版",
-          "version": "1.2.0-web3",
-          "build": 11003,
-          "displayVersion": "Web 1.2.0-web3 · Build 11003 · Native Shell 1.2",
-          "path": "apps/video/acfun/acfun_remote_web_v120.txt",
-          "mode": "remote",
-          "updatedAt": "2026-08-23",
-          "recommended": false,
-          "desc": "独立网页终端兜底，保持不变。",
-          "highlights": [
-            "与 Stable/Test 隔离"
+            "本地优先零 GitHub 启动",
+            "独立目录 hiker://files/tiankong/ACFun/",
+            "与正式版同名可互相覆盖升级/回退",
+            "保留既有用户数据与设置"
           ],
           "icon": "https://cdn.jsdelivr.net/gh/huoguotiankong/asset-core-7f3@main/apps/tools/rule-repo/assets/acfun.svg"
         }
@@ -917,8 +889,8 @@
       "schema": 4,
       "id": "hanime1",
       "name": "Hanime1",
-      "versionPolicy": "remote-stable-20101-local-first-test",
-      "updatedAt": "2026-08-25 18:24",
+      "versionPolicy": "tiankong-two-channel-v1",
+      "updatedAt": "2026-12-05 23:42",
       "legacy": {
         "version": "1.2.1",
         "build": 12100,
@@ -951,25 +923,20 @@
           "label": "测试版",
           "id": "hanime1-test",
           "name": "Hanime1",
-          "version": "2.0.2-test.1",
+          "version": "2.1.0-test.1",
           "baseVersion": "2.0.1",
-          "targetVersion": "2.0.2",
-          "build": 20101,
-          "displayVersion": "Test 2.0.2-test.1 · Build20101 · Local-First",
-          "path": "apps/video/hanime1/hanime1_remote_test_localfirst_v1_b20101.txt",
-          "importRef": "c26431aa3372bdba46f38523155a031d25f76d09",
-          "mode": "remote-local-first",
-          "updatedAt": "2026-08-25",
+          "build": 21001,
+          "displayVersion": "测试版 2.1.0-test.1 · Tiankong 本地优先",
+          "path": "apps/video/hanime1/hanime1_local_test_2_1_0_test_1.txt",
+          "mode": "local",
+          "updatedAt": "2026-12-05",
           "recommended": false,
-          "desc": "从 Stable 2.0.1 原业务链本地化：91 个历史模块首次按原顺序生成 base/mid/upper 三个本地 bundle，后续正常启动只读本地 Entry + 3 bundle，不再走 Remote Manager/Bootstrap/recovery loader。",
+          "desc": "Tiankong 本地优先迁移测试版：程序代码打包至 hiker://files/tiankong/Hanime1/main.js，日常启动不依赖 GitHub，与正式版同名可直接覆盖升级或回退。",
           "highlights": [
-            "业务基线严格来自 Stable 2.0.1 / Test40",
-            "91 模块顺序冻结到 immutable source ref",
-            "首次安装构建 3 个本地 bundle",
-            "正常启动不访问 GitHub/CDN",
-            "设置页移除远程 Bootstrap 更新回调",
-            "更新继续由“我的规则仓库”统一管理",
-            "Stable 2.0.1 不变"
+            "本地优先零 GitHub 启动",
+            "独立目录 hiker://files/tiankong/Hanime1/",
+            "与正式版同名可互相覆盖升级/回退",
+            "保留既有用户数据与设置"
           ],
           "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/hanime1/assets/hanime1_official.svg"
         }
@@ -1030,8 +997,8 @@
       "schema": 4,
       "id": "javbus",
       "name": "JavBus",
-      "versionPolicy": "remote-stable-localfirst-test-v2",
-      "updatedAt": "2026-08-25 20:42",
+      "versionPolicy": "tiankong-two-channel-v1",
+      "updatedAt": "2026-12-05 23:42",
       "channels": [
         {
           "channel": "stable",
@@ -1060,27 +1027,20 @@
           "label": "测试版",
           "id": "javbus-test",
           "name": "JavBus",
-          "version": "2.0.1-test.1",
+          "version": "2.1.0-test.1",
           "baseVersion": "2.0.0",
-          "baseBuild": 20005,
-          "targetVersion": "2.0.1",
-          "build": 20101,
-          "displayVersion": "Test 2.0.1-test.1 · Local-First",
-          "path": "apps/video/javbus/javbus_remote_test_localfirst_v1_b20101.txt",
-          "mode": "remote-local-first",
-          "updatedAt": "2026-08-25",
+          "build": 21001,
+          "displayVersion": "测试版 2.1.0-test.1 · Tiankong 本地优先",
+          "path": "apps/video/javbus/javbus_local_test_2_1_0_test_1.txt",
+          "mode": "local",
+          "updatedAt": "2026-12-05",
           "recommended": false,
-          "desc": "从 Stable 2.0.0 重新 rebase；首次安装完整本地 Runtime，后续正常启动使用本地 Entry + require(file://)，不加载 Remote Manager/远程 Runtime。",
+          "desc": "Tiankong 本地优先迁移测试版：程序代码打包至 hiker://files/tiankong/JavBus/main.js，日常启动不依赖 GitHub，与正式版同名可直接覆盖升级或回退。",
           "highlights": [
-            "业务/API/UI/收藏严格继承 Stable 2.0.0",
-            "alpha3 已实机验证的磁力 Parser/AJAX 主链不修改",
-            "Core / Compat / Runtime / alpha2-alpha4 / Stable Patch 完整本地化",
-            "Shared JAV Playback 1.0.0-test.4 与 123AV 图标进入本地包",
-            "播放 lazyRule 点击时重新进入本地 javbus，不再抓远程 Playback Manager",
-            "domains.json 本地化；普通启动不再每 6 小时读取 GitHub 控制面",
-            "设置页保留手动同步域名列表",
-            "旧 alpha4 保留为 Stable 晋级来源与历史对照",
-            "Stable 2.0.0 / Latest 不变"
+            "本地优先零 GitHub 启动",
+            "独立目录 hiker://files/tiankong/JavBus/",
+            "与正式版同名可互相覆盖升级/回退",
+            "保留既有用户数据与设置"
           ],
           "icon": "https://www.javbus.com/favicon.ico"
         }
@@ -1090,8 +1050,8 @@
       "schema": 4,
       "id": "javdb-v3",
       "name": "JavDB v3",
-      "versionPolicy": "remote-stable-localfirst-product-ui-test-local-lineage-v3",
-      "updatedAt": "2026-09-22 16:30",
+      "versionPolicy": "tiankong-two-channel-v1",
+      "updatedAt": "2026-12-05 23:42",
       "channels": [
         {
           "channel": "stable",
@@ -1121,53 +1081,20 @@
           "label": "测试版",
           "id": "javdb-v3-test",
           "name": "JavDB v3",
-          "version": "3.9.50-test.1",
+          "version": "3.9.50-test.2",
           "baseVersion": "3.9.42",
-          "targetVersion": "3.9.50",
-          "build": 2026092204,
-          "displayVersion": "Test 3.9.50-test.1 · VIP Live HLS No-Preload",
-          "path": "cloud/javdb/v3.9.50-test.1/javdb_v3.9.50_test1_livehls.txt",
-          "mode": "flattened-local-first-direct-over-3.9.44",
-          "updatedAt": "2026-09-22",
-          "recommended": false,
-          "desc": "根据 3.9.49 实机反馈撤销 VIP 后台 m3u8 缓存换链：播放页仍保持快速进入，普通 VIP HLS 始终走实时直链，并使用 #noPre# 禁止海阔提前预解析时效性地址；长按保留原始线路与本地索引备用线路做 A/B。",
-          "highlights": [
-            "彻底移除 Test49 的后台 cacheM3u8 预热和 updateItem 自动换链，避免远端签名分片被旧本地索引锁死",
-            "VIP HLS 正常点击改为实时直链 + #noPre#，不再预解析/预加载时效地址",
-            "播放页面继续沿用扁平 Local-First 结构，保持 Test49 已确认的快速进入速度",
-            "长按提供 原始VIP播放，可直接比较海阔默认预加载行为",
-            "长按保留 本地索引播放（备用），仅手动触发，不再自动替换正常播放线路",
-            "磁链大小 / 高清 / 4K / 字幕与长按 调用115 全部保留",
-            "Stable 3.9.42 / Latest 均未修改；重点验证拖动 10/30/60 分钟后能否快速恢复而不是长期卡死"
-          ],
-          "icon": "https://javdb.com/favicon.ico"
-        },
-        {
-          "channel": "local",
-          "label": "本地版",
-          "id": "javdb-v3-local",
-          "name": "JavDB v3 本地版",
-          "version": "3.9.41-local",
-          "baseVersion": "3.9.41",
-          "derivedFromChannel": "stable",
-          "derivedFromVersion": "3.9.41",
-          "build": 2026082103,
-          "displayVersion": "Local 3.9.41 · Pure Local",
-          "codec": "javdb_local_build",
-          "meta": "cloud/javdb/v3.9.41/release_meta.json",
-          "runtime": "cloud/javdb/v3.9.41/runtime.js",
-          "localTitle": "JavDB v3 本地版",
-          "localRuleVersion": 2026082103,
-          "stripAuthor": true,
+          "build": 2026120501,
+          "displayVersion": "测试版 3.9.50-test.2 · Tiankong 本地优先",
+          "path": "apps/video/javdb/javdb_local_test_v3950_t2.txt",
           "mode": "local",
-          "updatedAt": "2026-08-21",
+          "updatedAt": "2026-12-05",
           "recommended": false,
-          "desc": "纯本地完整代码 · 导入后不依赖私人 GitHub 运行",
+          "desc": "Tiankong 本地优先迁移测试版：程序代码打包至 hiker://files/tiankong/JavDB v3/main.js，日常启动不依赖 GitHub，与正式版同名可直接覆盖升级或回退。",
           "highlights": [
-            "基于 Stable 3.9.41 派生",
-            "规则名 JavDB v3 本地版",
-            "可与正式/测试版同时保留",
-            "导入时执行最终规则隐私扫描"
+            "本地优先零 GitHub 启动",
+            "独立目录 hiker://files/tiankong/JavDB v3/",
+            "与正式版同名可互相覆盖升级/回退",
+            "保留既有用户数据与设置"
           ],
           "icon": "https://javdb.com/favicon.ico"
         }
@@ -1177,8 +1104,8 @@
       "schema": 4,
       "id": "javmenu",
       "name": "JavMenu",
-      "versionPolicy": "remote-test-v1",
-      "updatedAt": "2026-08-24 00:40",
+      "versionPolicy": "tiankong-two-channel-v1",
+      "updatedAt": "2026-12-05 23:42",
       "cloudSnapshot": "apps/video/javmenu/channels_v3_b10103.json",
       "channels": [
         {
@@ -1186,24 +1113,20 @@
           "label": "测试版",
           "id": "javmenu-test",
           "name": "JavMenu",
-          "version": "0.1.0-test.3",
-          "build": 10103,
-          "displayVersion": "Test 0.1.0-test.3 · Build 10103",
-          "path": "apps/video/javmenu/javmenu_remote_test_v3_b10103.txt",
-          "mode": "remote",
-          "updatedAt": "2026-08-24",
+          "version": "0.2.0-test.1",
+          "baseVersion": "0.1.0-test.3",
+          "build": 10201,
+          "displayVersion": "测试版 0.2.0-test.1 · Tiankong 本地优先",
+          "path": "apps/video/javmenu/javmenu_local_test_0_2_0_test_1.txt",
+          "mode": "local",
+          "updatedAt": "2026-12-05",
           "recommended": true,
-          "desc": "JavMenu Test3 为 Test2 解析回归的恢复版：不再锁死 .video-list-item，恢复真实详情链接广覆盖识别；同一影片多个链接合并后择优取标题/封面，主动过滤 watermark/logo/loading；保留 Test2 已修复的图标、分类、女优、详情演员/标签与试看媒体过滤。",
+          "desc": "Tiankong 本地优先迁移测试版：程序代码打包至 hiker://files/tiankong/JavMenu/main.js，日常启动不依赖 GitHub，与正式版同名可直接覆盖升级或回退。",
           "highlights": [
-            "冻结 Test2 单选择器回归",
-            "影片详情链接多结构识别",
-            "同影片重复 Anchor 合并",
-            "多图片 / srcset / background-image 择优封面",
-            "watermark / logo / loading 过滤",
-            "保留 Test2 分类与女优页",
-            "保留演员 / 标签语义过滤",
-            "保留正式播放与试看隔离",
-            "解析诊断增加 detailAnchors / images 统计"
+            "本地优先零 GitHub 启动",
+            "独立目录 hiker://files/tiankong/JavMenu/",
+            "与正式版同名可互相覆盖升级/回退",
+            "保留既有用户数据与设置"
           ],
           "icon": "https://cdn.jsdelivr.net/gh/huoguotiankong/asset-core-7f3@main/apps/video/javmenu/assets/icon.svg?v=10103"
         }
@@ -1213,8 +1136,8 @@
       "schema": 4,
       "id": "madou",
       "name": "麻豆传媒",
-      "versionPolicy": "remote-stable-test-v1",
-      "updatedAt": "2026-08-25 07:53",
+      "versionPolicy": "tiankong-two-channel-v1",
+      "updatedAt": "2026-12-05 23:42",
       "channels": [
         {
           "channel": "stable",
@@ -1244,25 +1167,20 @@
           "label": "测试版",
           "id": "madou-test",
           "name": "麻豆传媒",
-          "version": "0.1.1-test.1",
+          "version": "0.2.0-test.1",
           "baseVersion": "0.1.0",
-          "targetVersion": "0.1.1",
           "build": 10201,
-          "displayVersion": "Test 0.1.1-test.1 · Build 10201 · Local-First",
-          "path": "apps/video/madou/madou_remote_test_v14_b10201.txt",
-          "mode": "remote-local-first-native-require",
-          "updatedAt": "2026-08-25",
+          "displayVersion": "测试版 0.2.0-test.1 · Tiankong 本地优先",
+          "path": "apps/video/madou/madou_local_test_0_2_0_test_1.txt",
+          "mode": "local",
+          "updatedAt": "2026-12-05",
           "recommended": false,
-          "desc": "从 Stable 0.1.0 rebase，只迁移 Local-First 交付/点击重载架构；业务、存储和播放合同保持不变。",
+          "desc": "Tiankong 本地优先迁移测试版：程序代码打包至 hiker://files/tiankong/麻豆传媒/main.js，日常启动不依赖 GitHub，与正式版同名可直接覆盖升级或回退。",
           "highlights": [
-            "Local Module Manager 2.2.0 + require(file://)",
-            "正常二次启动直接读取 Build10201 本地包",
-            "Test10 Performance 源与快捷 SVG 本地化",
-            "旧 lazyRule Bootstrap 回调改走固定本地 Action Bootstrap",
-            "保留 Test12 私有文件存储救援",
-            "保留 Test13 直链优先 + video:// 播放",
-            "Stable 0.1.0 不动",
-            "等待实机验证"
+            "本地优先零 GitHub 启动",
+            "独立目录 hiker://files/tiankong/麻豆传媒/",
+            "与正式版同名可互相覆盖升级/回退",
+            "保留既有用户数据与设置"
           ],
           "icon": "https://cdn.jsdelivr.net/gh/huoguotiankong/asset-core-7f3@main/apps/video/madou/assets/icon.svg"
         }
@@ -1272,8 +1190,8 @@
       "schema": 4,
       "id": "mdai",
       "name": "麻豆AI",
-      "versionPolicy": "stable-test-local-lineage-v1",
-      "updatedAt": "2026-08-27 00:24",
+      "versionPolicy": "tiankong-two-channel-v1",
+      "updatedAt": "2026-12-05 23:42",
       "channels": [
         {
           "channel": "stable",
@@ -1300,51 +1218,20 @@
           "label": "测试版",
           "id": "mdai-test",
           "name": "麻豆AI",
-          "version": "2.9.0-test.2",
+          "version": "2.9.0-local.1",
           "baseVersion": "2.8.0",
-          "targetVersion": "2.9.0",
-          "build": 29002,
-          "displayVersion": "Test 2.9.0-test.2 · UI + Comments",
-          "path": "apps/video/mdai/mdai_remote_test_v11.txt",
-          "mode": "remote-local-first-native-require",
-          "updatedAt": "2026-08-27",
-          "recommended": false,
-          "desc": "开发指南 2.12 重构版 · 修复短剧详情选集 sel 作用域回归",
-          "highlights": [
-            "从 Stable 2.8.0 重建显式 Core/Community/UI/Page 模块",
-            "首页重新按发现 Feed + 片库 Catalog 分工",
-            "视频详情简介/评论同页 Tab，帖子正文/评论同页 Tab",
-            "评论只读浏览，无账号、发评和回复写操作",
-            "搜索改 idle/hot/history/result 状态机",
-            "沿用 Stable 已验证 PlaybackAdapter",
-            "Test2 修复短剧选集范围变量作用域",
-            "Local Module Manager 2.2.0 + require(file://)"
-          ],
-          "icon": "https://cdn.jsdelivr.net/gh/huoguotiankong/asset-core-7f3@main/apps/video/mdai/assets/mdai_official.png"
-        },
-        {
-          "channel": "local",
-          "label": "本地版",
-          "id": "mdai-local",
-          "name": "麻豆AI 本地版",
-          "version": "2.6.3-local.1",
-          "baseVersion": "2.6.3",
-          "derivedFromChannel": "stable",
-          "derivedFromVersion": "2.6.3",
-          "build": 26302,
-          "displayVersion": "Local 2.6.3 · Pure Local",
-          "path": "mdai.txt",
-          "codec": "javdb_retitle_remote",
-          "forcedTitle": "麻豆AI 本地版",
-          "forcedRuleVersion": 2026082207,
+          "build": 29100,
+          "displayVersion": "测试版 2.9.0-local.1 · Tiankong 本地优先",
+          "path": "apps/video/mdai/mdai_local_test_2_9_0_local_1.txt",
           "mode": "local",
-          "updatedAt": "2026-08-22",
+          "updatedAt": "2026-12-05",
           "recommended": false,
-          "desc": "原完整本地版 · 暂保持 2.6.3 派生基线，可与 Remote Stable/Test 独立并存",
+          "desc": "Tiankong 本地优先迁移测试版：程序代码打包至 hiker://files/tiankong/麻豆AI/main.js，日常启动不依赖 GitHub，与正式版同名可直接覆盖升级或回退。",
           "highlights": [
-            "导入输出程序名固定为 麻豆AI 本地版",
-            "完整业务代码内置",
-            "本轮 2.9 不重打 Local"
+            "本地优先零 GitHub 启动",
+            "独立目录 hiker://files/tiankong/麻豆AI/",
+            "与正式版同名可互相覆盖升级/回退",
+            "保留既有用户数据与设置"
           ],
           "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/mdai/assets/mdai_official.png"
         }
@@ -1354,8 +1241,8 @@
       "schema": 4,
       "id": "myav",
       "name": "MyAv",
-      "versionPolicy": "remote-stable-localfirst-test-v2",
-      "updatedAt": "2026-09-25 01:25",
+      "versionPolicy": "tiankong-two-channel-v1",
+      "updatedAt": "2026-12-05 23:42",
       "channels": [
         {
           "channel": "stable",
@@ -1385,27 +1272,20 @@
           "label": "测试版",
           "id": "myav-test",
           "name": "MyAv",
-          "version": "0.1.1-test.5",
+          "version": "0.2.0-test.1",
           "baseVersion": "0.1.0",
-          "baseBuild": 10112,
-          "targetVersion": "0.1.1",
-          "build": 10205,
-          "displayVersion": "Test 0.1.1-test.5 · 自定义搜索图标化",
-          "path": "apps/video/myav/myav_remote_test_v5_b10205.txt",
-          "mode": "remote-local-first-overlay",
-          "updatedAt": "2026-09-25",
+          "build": 10201,
+          "displayVersion": "测试版 0.2.0-test.1 · Tiankong 本地优先",
+          "path": "apps/video/myav/myav_local_test_0_2_0_test_1.txt",
+          "mode": "local",
+          "updatedAt": "2026-12-05",
           "recommended": false,
-          "desc": "继承 Test4 页面型搜索适配与 Test3 已验证磁链调用；参照 JavDB v3 将自定义搜索移动到快捷操作下方，并增加站点图标和配置管理。",
+          "desc": "Tiankong 本地优先迁移测试版：程序代码打包至 hiker://files/tiankong/MyAv/main.js，日常启动不依赖 GitHub，与正式版同名可直接覆盖升级或回退。",
           "highlights": [
-            "自定义搜索从影片资料底部移动到快捷操作图标组之后",
-            "站点默认使用 icon_round_small_4 图标卡，可切换 icon_small_4",
-            "新增 显示名@@小程序名@@图片链接 配置格式",
-            "图片链接留空时优先自动读取目标小程序 icon",
-            "旧版 显示名|规则名 与现有 myav_external_search_targets_v1 配置继续兼容",
-            "管理页支持添加、修改、删除、排序、清空和展示样式切换",
-            "MyAv 搜索页的自定义搜索目标同步使用图标卡",
-            "115 / 迅雷 / PikPak / 光鸭 / 123 磁链调用完全继承已验证 Test3",
-            "Stable / Latest 不变，等待实机截图验收"
+            "本地优先零 GitHub 启动",
+            "独立目录 hiker://files/tiankong/MyAv/",
+            "与正式版同名可互相覆盖升级/回退",
+            "保留既有用户数据与设置"
           ],
           "icon": "https://thumbsnap.com/i/uc3CZiMx.jpg"
         }
@@ -1415,8 +1295,8 @@
       "schema": 5,
       "id": "pornhub",
       "name": "Pornhub",
-      "versionPolicy": "remote-stable-standalone-localfirst-v2-test",
-      "updatedAt": "2026-08-26 08:02",
+      "versionPolicy": "tiankong-two-channel-v1",
+      "updatedAt": "2026-12-05 23:42",
       "channels": [
         {
           "channel": "stable",
@@ -1448,28 +1328,22 @@
           "label": "测试版",
           "id": "pornhub-test",
           "name": "Pornhub",
-          "version": "0.2.0-test.2",
+          "version": "0.3.0-test.1",
           "baseVersion": "0.1.0",
-          "baseBuild": 10108,
-          "targetVersion": "0.2.0",
-          "build": 20002,
-          "displayVersion": "Test 0.2.0-test.2 · Device Fix 2",
-          "path": "apps/video/pornhub/pornhub_remote_test_v4_b20002.txt",
-          "mode": "remote-local-first",
-          "updatedAt": "2026-08-26",
+          "build": 10301,
+          "displayVersion": "测试版 0.3.0-test.1 · Tiankong 本地优先",
+          "path": "apps/video/pornhub/pornhub_local_test_0_3_0_test_1.txt",
+          "mode": "local",
+          "updatedAt": "2026-12-05",
           "recommended": false,
-          "desc": "V2 Test1 实机确认分类/详情跨页参数未反解码，导致标题显示 %E7... 且请求 URL 失效；Test2 修复统一参数恢复边界，并重做创作者中心排版。等待实机复测。",
+          "desc": "Tiankong 本地优先迁移测试版：程序代码打包至 hiker://files/tiankong/Pornhub/main.js，日常启动不依赖 GitHub，与正式版同名可直接覆盖升级或回退。",
           "highlights": [
-            "修复 hiker://page 参数在实机仍为 percent-encoded 的问题",
-            "分类名称和分类 URL 进入 Provider 前统一恢复",
-            "视频详情 URL 进入 Detail Provider 前统一恢复",
-            "创作者中心改为演员 / 频道 / 模特 / 用户四宫格图标入口",
-            "人物结果改为 icon_2_round 双列圆图卡片，不再使用长单列 avatar",
-            "新增频道与模特本地图标，首装一起进入本地 Runtime 资产闭包",
-            "Provider / Parser / Session / Playback 业务模型保持 V2 Test1 不变",
-            "Stable 0.1.0 / Build10108 与 Latest 继续完全不动"
+            "本地优先零 GitHub 启动",
+            "独立目录 hiker://files/tiankong/Pornhub/",
+            "与正式版同名可互相覆盖升级/回退",
+            "保留既有用户数据与设置"
           ],
-          "icon": "https://www.pornhub.com/favicon.ico"
+          "icon": "https://cdn.jsdelivr.net/gh/huoguotiankong/asset-core-7f3@main/apps/video/pornhub/assets/icon.svg?v=2026082355"
         }
       ]
     },
@@ -1477,35 +1351,28 @@
       "schema": 4,
       "id": "tangtoutiao",
       "name": "汤头条",
-      "versionPolicy": "test-first-local-first-v2",
-      "updatedAt": "2026-08-25 19:11",
+      "versionPolicy": "tiankong-two-channel-v1",
+      "updatedAt": "2026-12-05 23:42",
       "channels": [
         {
           "channel": "test",
           "label": "测试版",
           "id": "tangtoutiao-test",
           "name": "汤头条",
-          "version": "0.1.0-test.21",
-          "baseVersion": "0.1.0-test.20",
-          "targetVersion": "0.1.0",
-          "build": 10121,
-          "displayVersion": "Test 0.1.0-test.21 · Build 10121 · Local-First",
-          "path": "apps/video/tangtoutiao/tangtoutiao_remote_test_v21_b10121.txt",
-          "importRef": "3958f5816d9c49ae546cb79e93bf26b87dd54f6c",
-          "mode": "remote-local-first",
-          "updatedAt": "2026-08-25",
+          "version": "0.2.0-test.1",
+          "baseVersion": "0.1.0-test.21",
+          "build": 10201,
+          "displayVersion": "测试版 0.2.0-test.1 · Tiankong 本地优先",
+          "path": "apps/video/tangtoutiao/tangtoutiao_local_test_0_2_0_test_1.txt",
+          "mode": "local",
+          "updatedAt": "2026-12-05",
           "recommended": true,
-          "desc": "在 Test20 当前唯一业务基线上只迁移代码交付/启动：25 个既有模块保持原顺序，再追加 1 个 Local-First 设置覆盖层；首次安装后正常启动直接加载本地 26 模块，不再经过 Remote Manager/Bootstrap。",
+          "desc": "Tiankong 本地优先迁移测试版：程序代码打包至 hiker://files/tiankong/汤头条/main.js，日常启动不依赖 GitHub，与正式版同名可直接覆盖升级或回退。",
           "highlights": [
-            "Test20 业务链原样保留，不重写 Provider/播放/图片/内容协议",
-            "Local Module Manager 2.2.0 + native require(file://)",
-            "正常启动不访问 GitHub/CDN 程序代码",
-            "Test16 封面链保持不变",
-            "Test10/Test15 免费长视频与官方试看保持不变",
-            "Test20 小说/有声/社区/漫画内容契约保持不变",
-            "短视频约 2–3 秒仍为已知未解决问题",
-            "Test19 继续作为已知可启动恢复点",
-            "无 Stable，Test21 实机通过前不建立正式版"
+            "本地优先零 GitHub 启动",
+            "独立目录 hiker://files/tiankong/汤头条/",
+            "与正式版同名可互相覆盖升级/回退",
+            "保留既有用户数据与设置"
           ],
           "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/tangtoutiao/assets/icon.svg"
         }
@@ -1515,32 +1382,58 @@
       "schema": 4,
       "id": "tangxincyuan",
       "name": "溏心次元",
-      "versionPolicy": "remote-test-v1",
-      "updatedAt": "2026-08-23 22:05",
+      "versionPolicy": "tiankong-two-channel-v1",
+      "updatedAt": "2026-12-05 23:42",
       "channels": [
         {
           "channel": "test",
           "label": "测试版",
           "id": "tangxincyuan-test",
           "name": "溏心次元",
-          "version": "0.1.0-test.5",
-          "build": 10105,
-          "displayVersion": "Test 0.1.0-test.5 · Shell 1.0.0-test.6 · Build 10105",
-          "path": "apps/video/tangxincyuan/tangxincyuan_remote_test_v6_b10105.txt",
-          "mode": "remote",
-          "updatedAt": "2026-08-23",
+          "version": "0.2.0-test.1",
+          "baseVersion": "0.1.0-test.5",
+          "build": 10201,
+          "displayVersion": "测试版 0.2.0-test.1 · Tiankong 本地优先",
+          "path": "apps/video/tangxincyuan/tangxincyuan_local_test_0_2_0_test_1.txt",
+          "mode": "local",
+          "updatedAt": "2026-12-05",
           "recommended": true,
-          "desc": "Test5 根据实机结果调整验证链：X5 已能通过官网安全验证，但 getCookie 仍为空，因此不再把 Cookie 可见性作为唯一成功条件；新增 fetchCodeByWebView 浏览器源码传输兜底。",
+          "desc": "Tiankong 本地优先迁移测试版：程序代码打包至 hiker://files/tiankong/溏心次元/main.js，日常启动不依赖 GitHub，与正式版同名可直接覆盖升级或回退。",
           "highlights": [
-            "X5 验证后不再强制要求 getCookie 成功",
-            "fetchCodeByWebView 渲染源码兜底",
-            "普通请求命中 Challenge 时自动转浏览器源码",
-            "原生 Cookie / 浏览器源码双传输诊断",
-            "首页/分类/搜索/详情统一复用传输层",
-            "不伪造 clearance、不破解验证码",
-            "CDN Direct 4.0 / Build10105"
+            "本地优先零 GitHub 启动",
+            "独立目录 hiker://files/tiankong/溏心次元/",
+            "与正式版同名可互相覆盖升级/回退",
+            "保留既有用户数据与设置"
           ],
           "icon": "https://cdn.jsdelivr.net/gh/huoguotiankong/asset-core-7f3@main/apps/video/tangxincyuan/assets/icon.svg?v=202608235"
+        }
+      ]
+    },
+    "apps/video/xchina/channels.json": {
+      "schema": 4,
+      "id": "xchina",
+      "name": "小黄书",
+      "versionPolicy": "tiankong-two-channel-v1",
+      "updatedAt": "2026-12-05 23:42",
+      "channels": [
+        {
+          "channel": "test",
+          "label": "测试版",
+          "id": "xchina-test",
+          "name": "小黄书",
+          "version": "0.2.0-test.1",
+          "build": 10201,
+          "displayVersion": "测试版 0.2.0-test.1 · Tiankong 本地优先",
+          "path": "apps/video/xchina/xchina_local_test_0_2_0_test_1.txt",
+          "mode": "local",
+          "updatedAt": "2026-12-05",
+          "recommended": true,
+          "desc": "Tiankong 本地优先迁移测试版：程序打包至 hiker://files/tiankong/小黄书/main.js，待真机验收通过后晋级正式版。",
+          "highlights": [
+            "本地优先零 GitHub 启动",
+            "独立目录 hiker://files/tiankong/小黄书/"
+          ],
+          "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/xchina/assets/icon.png"
         }
       ]
     },
@@ -1587,30 +1480,28 @@
       "schema": 4,
       "id": "yeshe",
       "name": "夜社短剧",
-      "versionPolicy": "remote-test-v1",
-      "updatedAt": "2026-08-29 23:52",
+      "versionPolicy": "tiankong-two-channel-v1",
+      "updatedAt": "2026-12-05 23:42",
       "channels": [
         {
           "channel": "test",
           "label": "测试版",
           "id": "yeshe-test",
           "name": "夜社短剧",
-          "version": "0.1.0-test.6",
-          "build": 10106,
-          "displayVersion": "Test 0.1.0-test.6 · Build 10106",
-          "path": "apps/video/yeshe/yeshe_remote_test_v6_b10106.txt",
-          "mode": "remote",
-          "updatedAt": "2026-08-29",
+          "version": "0.2.0-test.1",
+          "baseVersion": "0.1.0-test.6",
+          "build": 10201,
+          "displayVersion": "测试版 0.2.0-test.1 · Tiankong 本地优先",
+          "path": "apps/video/yeshe/yeshe_local_test_0_2_0_test_1.txt",
+          "mode": "local",
+          "updatedAt": "2026-12-05",
           "recommended": true,
-          "desc": "Test6 根据实机确认修正媒体语义：有声和写真虽然是分类名称，但站内实际按视频播放，因此统一进入视频详情/播放链；漫画继续图片阅读，并把漫画详情与图片阅读拆成两个独立页面。",
+          "desc": "Tiankong 本地优先迁移测试版：程序代码打包至 hiker://files/tiankong/夜社短剧/main.js，日常启动不依赖 GitHub，与正式版同名可直接覆盖升级或回退。",
           "highlights": [
-            "有声分类改为视频详情与视频播放，不再按音频处理",
-            "写真分类改为视频详情与视频播放，不再按图片图集处理",
-            "动漫/视频/有声/写真统一使用 Video Detail Adapter",
-            "只有漫画使用 Comic/Image Adapter，小说使用 Text Adapter",
-            "漫画详情取消三张超大 inline 预览图，只保留紧凑信息与“开始阅读”",
-            "新增 yesheReader 独立纵向阅读页，图片按原比例连续滚动，返回一次回详情",
-            "漫画图片列表继续复用当前 Referer/User-Agent Header"
+            "本地优先零 GitHub 启动",
+            "独立目录 hiker://files/tiankong/夜社短剧/",
+            "与正式版同名可互相覆盖升级/回退",
+            "保留既有用户数据与设置"
           ],
           "icon": "https://cdn.jsdelivr.net/gh/huoguotiankong/asset-core-7f3@c5ef26fb06a13904b6ce9830a179cacdbfa8cb04/apps/video/yeshe/assets/icon_v1.svg"
         }

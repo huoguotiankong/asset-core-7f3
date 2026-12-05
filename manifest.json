@@ -2,7 +2,7 @@
   "schema": 8,
   "revision": "202609152300",
   "name": "天空的海阔云仓库",
-  "updated": "2026-12-05 23:39",
+  "updated": "2026-12-05 23:42",
   "taxonomy": {
     "categories": [
       {
@@ -143,7 +143,7 @@
         "版本"
       ],
       "mode": "remote",
-      "updatedAt": "2026-08-27",
+      "updatedAt": "2026-12-05",
       "sort": 20,
       "featured": true,
       "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/mdai/assets/mdai_official.png"
@@ -172,7 +172,7 @@
         "界面"
       ],
       "mode": "remote",
-      "updatedAt": "2026-08-23",
+      "updatedAt": "2026-12-05",
       "sort": 25,
       "featured": true,
       "icon": "https://cdn.jsdelivr.net/gh/huoguotiankong/asset-core-7f3@main/apps/video/madou/assets/icon.svg?v=2026082401"
@@ -203,7 +203,7 @@
         "界面"
       ],
       "mode": "remote",
-      "updatedAt": "2026-08-22",
+      "updatedAt": "2026-12-05",
       "sort": 30,
       "featured": true,
       "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/hanime1/assets/hanime1_official.svg"
@@ -232,7 +232,7 @@
         "界面"
       ],
       "mode": "remote",
-      "updatedAt": "2026-08-23",
+      "updatedAt": "2026-12-05",
       "sort": 40,
       "featured": true,
       "icon": "https://cdn.jsdelivr.net/gh/huoguotiankong/asset-core-7f3@main/apps/tools/rule-repo/assets/acfun.svg"
@@ -290,7 +290,7 @@
         "界面"
       ],
       "mode": "remote",
-      "updatedAt": "2026-08-23",
+      "updatedAt": "2026-12-05",
       "sort": 45,
       "featured": true,
       "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/tangtoutiao/assets/icon.svg"
@@ -318,7 +318,7 @@
         "界面"
       ],
       "mode": "remote",
-      "updatedAt": "2026-08-25",
+      "updatedAt": "2026-12-05",
       "sort": 50,
       "featured": true,
       "icon": "https://www.javbus.com/favicon.ico"
@@ -347,7 +347,7 @@
         "界面"
       ],
       "mode": "remote",
-      "updatedAt": "2026-08-25",
+      "updatedAt": "2026-12-05",
       "sort": 55,
       "featured": true,
       "icon": "https://thumbsnap.com/i/uc3CZiMx.jpg"
@@ -378,7 +378,7 @@
         "评论"
       ],
       "mode": "remote",
-      "updatedAt": "2026-08-25",
+      "updatedAt": "2026-12-05",
       "sort": 57,
       "featured": true,
       "icon": "https://www.pornhub.com/favicon.ico"
@@ -408,7 +408,7 @@
         "界面"
       ],
       "mode": "remote",
-      "updatedAt": "2026-08-29",
+      "updatedAt": "2026-12-05",
       "sort": 60,
       "featured": true,
       "icon": "https://javdb.com/favicon.ico"
@@ -435,7 +435,7 @@
         "界面"
       ],
       "mode": "remote",
-      "updatedAt": "2026-08-23",
+      "updatedAt": "2026-12-05",
       "sort": 58,
       "featured": true,
       "icon": "https://51cg1.com/favicon.ico"
@@ -524,7 +524,7 @@
         "界面"
       ],
       "mode": "remote",
-      "updatedAt": "2026-08-23",
+      "updatedAt": "2026-12-05",
       "sort": 59.5,
       "featured": true,
       "icon": "https://cdn.jsdelivr.net/gh/huoguotiankong/asset-core-7f3@main/apps/video/tangxincyuan/assets/icon.svg?v=202608235"
@@ -553,7 +553,7 @@
         "界面"
       ],
       "mode": "remote",
-      "updatedAt": "2026-08-24",
+      "updatedAt": "2026-12-05",
       "sort": 59.8,
       "featured": true,
       "icon": "https://cdn.jsdelivr.net/gh/huoguotiankong/asset-core-7f3@main/apps/video/javmenu/assets/icon.svg?v=10103"
@@ -583,7 +583,7 @@
         "版本"
       ],
       "mode": "remote",
-      "updatedAt": "2026-08-24",
+      "updatedAt": "2026-12-05",
       "sort": 59.7,
       "featured": true,
       "icon": "https://cdn.jsdelivr.net/gh/huoguotiankong/asset-core-7f3@main/apps/video/18av/assets/icon.svg?v=10104"
@@ -614,7 +614,7 @@
         "界面"
       ],
       "mode": "remote",
-      "updatedAt": "2026-08-29",
+      "updatedAt": "2026-12-05",
       "sort": 46,
       "featured": true,
       "icon": "https://cdn.jsdelivr.net/gh/huoguotiankong/asset-core-7f3@c5ef26fb06a13904b6ce9830a179cacdbfa8cb04/apps/video/yeshe/assets/icon_v1.svg"
@@ -625,7 +625,7 @@
       "version": "Test 0.1.0-test.6 · Build 10106",
       "desc": "Test6 测试入口；先以单版本卡片接入规则仓库，避免首页同步加载额外 channels 元数据。小说、漫画、套图/自拍、视频及 X5 live Cookie 逻辑保持 Test6 不变。",
       "path": "apps/video/xchina/xchina_remote_test_v6_b10106.txt",
-      "entryType": "single",
+      "entryType": "channel-group",
       "category": "video",
       "categoryName": "视频",
       "subCategory": "综合内容",
@@ -641,10 +641,11 @@
         "界面"
       ],
       "mode": "remote",
-      "updatedAt": "2026-09-15",
+      "updatedAt": "2026-12-05",
       "sort": 59.75,
       "featured": false,
-      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/xchina/assets/icon.png"
+      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/xchina/assets/icon.png",
+      "channelsPath": "apps/video/xchina/channels.json"
     }
   ]
 }

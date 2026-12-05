@@ -2,22 +2,55 @@
   "schema": 4,
   "id": "51chigua",
   "name": "51吃瓜",
-  "versionPolicy": "remote-stable-localfirst-test-v1",
-  "updatedAt": "2026-08-25 23:31",
+  "versionPolicy": "tiankong-two-channel-v1",
+  "updatedAt": "2026-12-05 23:42",
   "channels": [
     {
-      "channel":"stable","label":"正式版","id":"51chigua","name":"51吃瓜","version":"0.1.0","build":10106,
-      "displayVersion":"Stable 0.1.0 · Build 10106","path":"apps/video/51chigua/51chigua_remote_stable_v1_b10106.txt","mode":"remote","updatedAt":"2026-08-23","recommended":true,
-      "desc":"首个正式版，由已实机验证的 Test5 原样晋级。保留加密封面、图文详情、DPlayer/HLS 播放、真实评论 JSON、官方评论头像、独立搜索、分类中心、本地收藏和历史。",
-      "highlights":["Test5 原样晋级，无业务逻辑变化","加密封面与正文图片解密","DPlayer/HLS 原生播放","/comments/<postId>.json 真实评论","评论统一 51CG 官方头像","独立搜索页","分类中心与快捷分类","本地收藏与历史"],
-      "icon":"https://51cg1.com/favicon.ico"
+      "channel": "stable",
+      "label": "正式版",
+      "id": "51chigua",
+      "name": "51吃瓜",
+      "version": "0.1.0",
+      "build": 10106,
+      "displayVersion": "Stable 0.1.0 · Build 10106",
+      "path": "apps/video/51chigua/51chigua_remote_stable_v1_b10106.txt",
+      "mode": "remote",
+      "updatedAt": "2026-08-23",
+      "recommended": true,
+      "desc": "首个正式版，由已实机验证的 Test5 原样晋级。保留加密封面、图文详情、DPlayer/HLS 播放、真实评论 JSON、官方评论头像、独立搜索、分类中心、本地收藏和历史。",
+      "highlights": [
+        "Test5 原样晋级，无业务逻辑变化",
+        "加密封面与正文图片解密",
+        "DPlayer/HLS 原生播放",
+        "/comments/<postId>.json 真实评论",
+        "评论统一 51CG 官方头像",
+        "独立搜索页",
+        "分类中心与快捷分类",
+        "本地收藏与历史"
+      ],
+      "icon": "https://51cg1.com/favicon.ico"
     },
     {
-      "channel":"test","label":"测试版","id":"51chigua-test","name":"51吃瓜","version":"0.1.1-test.1","build":10201,
-      "displayVersion":"Test 0.1.1-test.1 · Local-First","path":"apps/video/51chigua/51chigua_remote_test_localfirst_v1_b10201.txt","mode":"remote-local-first","updatedAt":"2026-08-25","recommended":false,
-      "desc":"Local-First 基础实机已通过：设备诊断显示 Build10201、本地 Runtime 已就绪、Source 9bfc77fe270c、18源、68653 bytes。当前只确认交付/Runtime 基础闭环，未扩大宣称完整业务回归。",
-      "highlights":["用户实机确认 Local-First Runtime ready","Source 9bfc77fe270c · 18源 · 68653 bytes","10 层 Stable 业务链原顺序冻结","11 个代码单元 + 7 个 SVG = 18 源完整本地闭包","历史 Bootstrap lazyRule 点击重入改走本地 Shim","搜索/分类/收藏/历史/评论等仓库 SVG 本地化","图片 AES 继续使用海阔内置 crypto-java.js","最终 Runtime 保留私人仓库/Remote Manager 硬门禁","完整图片/搜索/评论/播放业务回归尚未宣称通过","Stable 0.1.0 / Latest 不变"],
-      "icon":"https://51cg1.com/favicon.ico"
+      "channel": "test",
+      "label": "测试版",
+      "id": "51chigua-test",
+      "name": "51吃瓜",
+      "version": "0.2.0-test.1",
+      "baseVersion": "0.1.0",
+      "build": 10201,
+      "displayVersion": "测试版 0.2.0-test.1 · Tiankong 本地优先",
+      "path": "apps/video/51chigua/51chigua_local_test_0_2_0_test_1.txt",
+      "mode": "local",
+      "updatedAt": "2026-12-05",
+      "recommended": false,
+      "desc": "Tiankong 本地优先迁移测试版：程序代码打包至 hiker://files/tiankong/51吃瓜/main.js，日常启动不依赖 GitHub，与正式版同名可直接覆盖升级或回退。",
+      "highlights": [
+        "本地优先零 GitHub 启动",
+        "独立目录 hiker://files/tiankong/51吃瓜/",
+        "与正式版同名可互相覆盖升级/回退",
+        "保留既有用户数据与设置"
+      ],
+      "icon": "https://51cg1.com/favicon.ico"
     }
   ]
 }

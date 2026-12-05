@@ -2,8 +2,8 @@
   "schema": 5,
   "id": "pornhub",
   "name": "Pornhub",
-  "versionPolicy": "remote-stable-standalone-localfirst-v2-test",
-  "updatedAt": "2026-08-26 08:02",
+  "versionPolicy": "tiankong-two-channel-v1",
+  "updatedAt": "2026-12-05 23:42",
   "channels": [
     {
       "channel": "stable",
@@ -35,28 +35,22 @@
       "label": "测试版",
       "id": "pornhub-test",
       "name": "Pornhub",
-      "version": "0.2.0-test.2",
+      "version": "0.3.0-test.1",
       "baseVersion": "0.1.0",
-      "baseBuild": 10108,
-      "targetVersion": "0.2.0",
-      "build": 20002,
-      "displayVersion": "Test 0.2.0-test.2 · Device Fix 2",
-      "path": "apps/video/pornhub/pornhub_remote_test_v4_b20002.txt",
-      "mode": "remote-local-first",
-      "updatedAt": "2026-08-26",
+      "build": 10301,
+      "displayVersion": "测试版 0.3.0-test.1 · Tiankong 本地优先",
+      "path": "apps/video/pornhub/pornhub_local_test_0_3_0_test_1.txt",
+      "mode": "local",
+      "updatedAt": "2026-12-05",
       "recommended": false,
-      "desc": "V2 Test1 实机确认分类/详情跨页参数未反解码，导致标题显示 %E7... 且请求 URL 失效；Test2 修复统一参数恢复边界，并重做创作者中心排版。等待实机复测。",
+      "desc": "Tiankong 本地优先迁移测试版：程序代码打包至 hiker://files/tiankong/Pornhub/main.js，日常启动不依赖 GitHub，与正式版同名可直接覆盖升级或回退。",
       "highlights": [
-        "修复 hiker://page 参数在实机仍为 percent-encoded 的问题",
-        "分类名称和分类 URL 进入 Provider 前统一恢复",
-        "视频详情 URL 进入 Detail Provider 前统一恢复",
-        "创作者中心改为演员 / 频道 / 模特 / 用户四宫格图标入口",
-        "人物结果改为 icon_2_round 双列圆图卡片，不再使用长单列 avatar",
-        "新增频道与模特本地图标，首装一起进入本地 Runtime 资产闭包",
-        "Provider / Parser / Session / Playback 业务模型保持 V2 Test1 不变",
-        "Stable 0.1.0 / Build10108 与 Latest 继续完全不动"
+        "本地优先零 GitHub 启动",
+        "独立目录 hiker://files/tiankong/Pornhub/",
+        "与正式版同名可互相覆盖升级/回退",
+        "保留既有用户数据与设置"
       ],
-      "icon": "https://www.pornhub.com/favicon.ico"
+      "icon": "https://cdn.jsdelivr.net/gh/huoguotiankong/asset-core-7f3@main/apps/video/pornhub/assets/icon.svg?v=2026082355"
     }
   ]
 }
