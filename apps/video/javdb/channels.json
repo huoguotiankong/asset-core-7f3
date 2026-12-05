@@ -3,7 +3,7 @@
   "id": "javdb-v3",
   "name": "JavDB v3",
   "versionPolicy": "tiankong-two-channel-v1",
-  "updatedAt": "2026-12-05 23:42",
+  "updatedAt": "2026-12-06 00:02",
   "channels": [
     {
       "channel": "stable",
@@ -33,20 +33,20 @@
       "label": "测试版",
       "id": "javdb-v3-test",
       "name": "JavDB v3",
-      "version": "3.9.50-test.2",
+      "version": "3.9.50-test.3",
       "baseVersion": "3.9.42",
-      "build": 2026120501,
-      "displayVersion": "测试版 3.9.50-test.2 · Tiankong 本地优先",
-      "path": "apps/video/javdb/javdb_local_test_v3950_t2.txt",
+      "build": 2026120502,
+      "displayVersion": "测试版 3.9.50-test.3 · Tiankong 本地优先",
+      "path": "apps/video/javdb/javdb_local_test_v3950_t3.txt",
       "mode": "local",
-      "updatedAt": "2026-12-05",
+      "updatedAt": "2026-12-06",
       "recommended": false,
-      "desc": "Tiankong 本地优先迁移测试版：程序代码打包至 hiker://files/tiankong/JavDB v3/main.js，日常启动不依赖 GitHub，与正式版同名可直接覆盖升级或回退。",
+      "desc": "修复含空格目录路径 URI 报错与内置核心未解压问题；基于最新 3.9.50-test.1（VIP Live HLS No-Preload + UI7 + JAV Playback 1.1.0-test.1）构建，100% 本地运行。",
       "highlights": [
-        "本地优先零 GitHub 启动",
-        "独立目录 hiker://files/tiankong/JavDB v3/",
-        "与正式版同名可互相覆盖升级/回退",
-        "保留既有用户数据与设置"
+        "修复 JavDB v3 目录含空格导致安装状态无法确认",
+        "核心 26 个文件与自定义页预解压内联，零 GitHub 运行依赖",
+        "保留 VIP Live HLS No-Preload、磁链 115 长按与全部页面",
+        "与正式版同名可互相覆盖升级/回退，保留用户数据"
       ],
       "icon": "https://javdb.com/favicon.ico"
     }
