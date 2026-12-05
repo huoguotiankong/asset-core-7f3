@@ -70,6 +70,26 @@
       "icon": "https://cdn.jsdelivr.net/gh/huoguotiankong/asset-core-7f3@main/apps/tools/rule-repo/assets/icon.svg"
     },
     {
+      "id": "jav-playback",
+      "name": "JAV 聚合播放引擎",
+      "category": "工具",
+      "subCategory": "共享脚本",
+      "type": "tool",
+      "mode": "local",
+      "version": "2.0.0-test.1",
+      "build": 20001,
+      "updatedAt": "2026-12-06",
+      "path": "shared/jav-playback/jav_playback_local_test_v200_t1.txt",
+      "channelsPath": "shared/jav-playback/channels.json",
+      "icon": "https://missav.live/favicon.ico",
+      "desc": "通用可独立更新的 JAV 多源聚合播放脚本（11 源），更新后 JavDB v3 / JavBus / JavMenu 等全部 JAV 小程序无需更新即可共享生效。",
+      "tags": [
+        "共享脚本",
+        "JAV播放",
+        "本地优先"
+      ]
+    },
+    {
       "id": "rule-repo-test-upgrade",
       "name": "规则仓库 RC25 升级",
       "version": "Test 3.5.6-rc25 · Build415",
@@ -647,5 +667,6 @@
       "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/xchina/assets/icon.png",
       "channelsPath": "apps/video/xchina/channels.json"
     }
-  ]
+  ],
+  "updatedAt": "2026-12-06 00:26"
 }
