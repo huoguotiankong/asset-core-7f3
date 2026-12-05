@@ -4,8 +4,8 @@
   "sourceMode": "worktree",
   "revision": "202609152300",
   "updated": "2026-12-05 23:42",
-  "indexUpdatedAt": "2026-12-06 00:52",
-  "manifestSha256": "c9cc658fbd281e5b6bb4d055f8c6648f7a3f6d83f064945439881a28e5aac427",
+  "indexUpdatedAt": "2026-12-06 01:04",
+  "manifestSha256": "5ebc8548faf640f4485dc19f38db862322d68e2261482e2b84a0d4e6f31bf72e",
   "channelCount": 20,
   "manifest": {
     "schema": 8,
@@ -415,9 +415,9 @@
       {
         "id": "javdb-v3",
         "name": "JavDB v3",
-        "version": "Stable 3.9.42 / Test 3.9.45-test.7 / Local 3.9.41",
-        "desc": "Stable 3.9.42 继续冻结；Test 3.9.45-test.7 / Build2026082904 修正资讯对象字段显示和正文图文顺序，并将资讯从更多页移到首页内容频道最后。",
-        "path": "cloud/javdb/v3.9.42/javdb_v3.9.42_cloud.txt",
+        "version": "4.0.0",
+        "desc": "Tiankong 本地优先正式版 V4.0.0：完整 3.9.59 基线 + APK 1.9.39–1.9.43 新特性 + 更多播放直连共享「JAV 聚合播放引擎」。",
+        "path": "apps/video/javdb/javdb_local_v400.txt",
         "entryType": "channel-group",
         "channelsPath": "apps/video/javdb/channels.json",
         "category": "video",
@@ -436,11 +436,12 @@
           "版本",
           "界面"
         ],
-        "mode": "remote",
-        "updatedAt": "2026-12-05",
+        "mode": "local",
+        "updatedAt": "2026-12-06",
         "sort": 60,
         "featured": true,
-        "icon": "https://javdb.com/favicon.ico"
+        "icon": "https://javdb.com/favicon.ico",
+        "build": 2026120604
       },
       {
         "id": "51chigua",
@@ -677,7 +678,7 @@
         "channelsPath": "apps/video/xchina/channels.json"
       }
     ],
-    "updatedAt": "2026-12-06 00:52"
+    "updatedAt": "2026-12-06 01:04"
   },
   "channels": {
     "apps/tools/rule-repo/channels.json": {
@@ -1072,28 +1073,26 @@
       "id": "javdb-v3",
       "name": "JavDB v3",
       "versionPolicy": "tiankong-two-channel-v1",
-      "updatedAt": "2026-12-06 00:52",
+      "updatedAt": "2026-12-06 01:04",
       "channels": [
         {
           "channel": "stable",
           "label": "正式版",
           "id": "javdb-v3",
           "name": "JavDB v3",
-          "version": "3.9.42",
-          "build": 2026082301,
-          "displayVersion": "Stable 3.9.42 · Remote",
-          "path": "cloud/javdb/v3.9.42/javdb_v3.9.42_cloud.txt",
-          "mode": "remote",
-          "updatedAt": "2026-08-23",
+          "version": "4.0.0",
+          "build": 2026120604,
+          "displayVersion": "正式版 4.0.0 · Tiankong 本地优先（1.9.39–1.9.43 全量特性）",
+          "path": "apps/video/javdb/javdb_local_v400.txt",
+          "mode": "local",
+          "updatedAt": "2026-12-06",
           "recommended": true,
-          "desc": "远程代码正式版 · 当前业务稳定基线；已确认存在 GitHub Raw 单点启动风险",
+          "desc": "Tiankong 本地优先正式版（由实机验收通过的 4.0.0-test.3 原样晋级）：完整合入 3.9.59 基线与官方 APK 1.9.39–1.9.43 新特性（LTX/破解可播、封面首种/破解标签、高级组合搜索、看短评上周/上月热评、关注动态与预设标签管理、磁链 ED2K），更多播放直连可独立更新的「JAV 聚合播放引擎」。",
           "highlights": [
-            "APP 分类/排行/演员补齐与映射修正",
-            "首页/我的/更多 UI 收敛",
-            "共享 JAV Playback Stable",
-            "Shell 直接依赖 GitHub Raw runtime，网络异常时可能报 JDBCLOUD 未定义",
-            "Stable 3.9.41 完整保留可回退",
-            "当前 Product/UI 大改继续只在 Test 验证，Stable 不变"
+            "本地优先零 GitHub 启动，独立目录 hiker://files/tiankong/JavDB v3/",
+            "完整合入 3.9.59 基线 + APK 1.9.39–1.9.43 全部新特性",
+            "更多播放直连共享「JAV 聚合播放引擎」，增删播放源免升级小程序",
+            "保留原 Stable 3.9.42 历史文件可回退，不清除账号与收藏数据"
           ],
           "icon": "https://javdb.com/favicon.ico"
         },

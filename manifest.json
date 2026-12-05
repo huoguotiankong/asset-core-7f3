@@ -406,9 +406,9 @@
     {
       "id": "javdb-v3",
       "name": "JavDB v3",
-      "version": "Stable 3.9.42 / Test 3.9.45-test.7 / Local 3.9.41",
-      "desc": "Stable 3.9.42 继续冻结；Test 3.9.45-test.7 / Build2026082904 修正资讯对象字段显示和正文图文顺序，并将资讯从更多页移到首页内容频道最后。",
-      "path": "cloud/javdb/v3.9.42/javdb_v3.9.42_cloud.txt",
+      "version": "4.0.0",
+      "desc": "Tiankong 本地优先正式版 V4.0.0：完整 3.9.59 基线 + APK 1.9.39–1.9.43 新特性 + 更多播放直连共享「JAV 聚合播放引擎」。",
+      "path": "apps/video/javdb/javdb_local_v400.txt",
       "entryType": "channel-group",
       "channelsPath": "apps/video/javdb/channels.json",
       "category": "video",
@@ -427,11 +427,12 @@
         "版本",
         "界面"
       ],
-      "mode": "remote",
-      "updatedAt": "2026-12-05",
+      "mode": "local",
+      "updatedAt": "2026-12-06",
       "sort": 60,
       "featured": true,
-      "icon": "https://javdb.com/favicon.ico"
+      "icon": "https://javdb.com/favicon.ico",
+      "build": 2026120604
     },
     {
       "id": "51chigua",
@@ -668,5 +669,5 @@
       "channelsPath": "apps/video/xchina/channels.json"
     }
   ],
-  "updatedAt": "2026-12-06 00:52"
+  "updatedAt": "2026-12-06 01:04"
 }
