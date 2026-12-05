@@ -2,7 +2,7 @@
   "schema": 8,
   "revision": "202609152300",
   "name": "天空的海阔云仓库",
-  "updated": "2026-12-05 22:56",
+  "updated": "2026-12-05 23:04",
   "taxonomy": {
     "categories": [
       {
@@ -94,9 +94,9 @@
     {
       "id": "huangdou",
       "name": "黄豆短剧",
-      "version": "Stable 1.9.0 / Test 1.9.1-test.3 / Local 1.8.2",
-      "desc": "Test 1.9.1-test.3 / Build19103 已获用户实机确认正常。测试版采用 Local Module Manager 2.2.0 + require(file://) 的 Local-First 运行链；Stable 1.9.0 和纯本地 1.8.2 保持不变。",
-      "path": "apps/video/huangdou/huangdou_remote_v2.txt",
+      "version": "Stable 2.0.0",
+      "desc": "黄豆短剧 V2.0.0 正式版（Build 20000）：已完成 Tiankong 本地优先迁移，程序代码与图标全部本地化运行，保留全部原有功能与用户数据。",
+      "path": "apps/video/huangdou/huangdou_local_v200.txt",
       "entryType": "channel-group",
       "channelsPath": "apps/video/huangdou/channels.json",
       "category": "video",
@@ -114,8 +114,8 @@
         "界面",
         "版本"
       ],
-      "mode": "remote",
-      "updatedAt": "2026-08-25",
+      "mode": "local",
+      "updatedAt": "2026-12-05",
       "sort": 10,
       "featured": true,
       "icon": "https://d3rorc0p4i1kyz.cloudfront.net/assets/sites/4/logo/195feebd61ee417086f0287acde8671a.png"
