@@ -3,25 +3,26 @@
   "id": "rule-repo",
   "name": "我的规则仓库",
   "versionPolicy": "tiankong-two-channel-v1",
-  "updatedAt": "2026-12-05 23:27",
+  "updatedAt": "2026-12-05 23:39",
   "channels": [
     {
       "channel": "stable",
       "label": "正式版",
       "id": "rule-repo",
       "name": "我的规则仓库",
-      "version": "4.0.1",
-      "build": 501,
-      "displayVersion": "正式版 4.0.1 · Build 501",
-      "path": "apps/tools/rule-repo/rule_repo_local_v401.txt",
+      "version": "4.0.2",
+      "build": 503,
+      "displayVersion": "正式版 4.0.2 · Build 503",
+      "path": "apps/tools/rule-repo/rule_repo_local_v402.txt",
       "mode": "local",
       "updatedAt": "2026-12-05",
       "recommended": true,
-      "desc": "当前正式版（本地优先运行 + Tiankong Design System 现代应用商店 UI）。",
+      "desc": "正式版 4.0.2：集成跨上下文文件缓存同步（catalog-cache.json）、严格双通道管理、Tiankong Design System 现代应用商店 UI 与精简本地核心。",
       "highlights": [
+        "跨上下文文件缓存同步（彻底修复同步刷新）",
         "本地优先零联网启动",
-        "Tiankong Design System UI",
-        "集中索引同步"
+        "Tiankong Design System 现代 UI",
+        "严格正式/测试双通道同名互覆盖"
       ],
       "icon": "https://cdn.jsdelivr.net/gh/huoguotiankong/asset-core-7f3@main/apps/tools/rule-repo/assets/icon.svg"
     },

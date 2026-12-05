@@ -2,7 +2,7 @@
   "schema": 8,
   "revision": "202609152300",
   "name": "天空的海阔云仓库",
-  "updated": "2026-12-05 23:27",
+  "updated": "2026-12-05 23:39",
   "taxonomy": {
     "categories": [
       {
@@ -47,9 +47,9 @@
     {
       "id": "rule-repo",
       "name": "我的规则仓库",
-      "version": "Stable 4.0.1",
+      "version": "Stable 4.0.2",
       "desc": "Tiankong 规则仓库 V4.0.0 正式版（Build 500）：本地优先运行、集中版本索引同步、现代应用商店 UI 与安全覆盖升级，保留 V3.5.5 救援恢复入口。",
-      "path": "apps/tools/rule-repo/rule_repo_local_v401.txt",
+      "path": "apps/tools/rule-repo/rule_repo_local_v402.txt",
       "entryType": "channel-group",
       "channelsPath": "apps/tools/rule-repo/channels.json",
       "category": "tools",
