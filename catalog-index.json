@@ -1,10 +1,10 @@
 {
   "schema": 2,
-  "sourceCommit": "107a23e2cb70966927c0d061c2a354712ebf4238",
+  "sourceCommit": "76d7c39a541bcb177b899df65be8cdd35fa82f87",
   "sourceMode": "public-actions",
   "revision": "202609152300",
   "updated": "2026-12-06 19:03",
-  "indexUpdatedAt": "2026-12-06 22:28",
+  "indexUpdatedAt": "2026-12-06 22:33",
   "manifestSha256": "524728652483fb435dda950660aacaac630b3f063585c81fb1cff51486c520ce",
   "channelCount": 22,
   "manifest": {
@@ -1450,7 +1450,7 @@
       "id": "pornhub",
       "name": "Pornhub",
       "versionPolicy": "tiankong-two-channel-v1",
-      "updatedAt": "2026-12-05 23:42",
+      "updatedAt": "2026-12-06 22:33",
       "channels": [
         {
           "channel": "stable",
@@ -1482,20 +1482,20 @@
           "label": "测试版",
           "id": "pornhub-test",
           "name": "Pornhub",
-          "version": "0.3.0-test.1",
+          "version": "0.3.0-test.2",
           "baseVersion": "0.1.0",
-          "build": 10301,
-          "displayVersion": "测试版 0.3.0-test.1 · Tiankong 本地优先",
-          "path": "apps/video/pornhub/pornhub_local_test_0_3_0_test_1.txt",
+          "build": 10302,
+          "displayVersion": "测试版 0.3.0-test.2 · 账号会话修复",
+          "path": "apps/video/pornhub/pornhub_local_test_0_3_0_test_2.txt",
           "mode": "local",
-          "updatedAt": "2026-12-05",
+          "updatedAt": "2026-12-06",
           "recommended": false,
-          "desc": "Tiankong 本地优先迁移测试版：程序代码打包至 hiker://files/tiankong/Pornhub/main.js，日常启动不依赖 GitHub，与正式版同名可直接覆盖升级或回退。",
+          "desc": "账号会话修复测试版：不再从页面猜测用户名，会话变化后需重新同步并手动确认；保留原有本地收藏与历史。尚未真机验收。",
           "highlights": [
-            "本地优先零 GitHub 启动",
-            "独立目录 hiker://files/tiankong/Pornhub/",
-            "与正式版同名可互相覆盖升级/回退",
-            "保留既有用户数据与设置"
+            "禁止自动沿用不匹配的账号身份",
+            "通过官方 X5 登录并手动绑定用户名",
+            "账号操作从本地核心加载",
+            "保留本地收藏和历史；仍需真机验收"
           ],
           "icon": "https://cdn.jsdelivr.net/gh/huoguotiankong/asset-core-7f3@main/apps/video/pornhub/assets/icon.svg?v=2026082355"
         }
