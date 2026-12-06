@@ -2,7 +2,7 @@
   "schema": 8,
   "revision": "202609152300",
   "name": "天空的海阔云仓库",
-  "updated": "2026-12-06 18:13",
+  "updated": "2026-12-06 18:43",
   "taxonomy": {
     "categories": [
       {
@@ -143,9 +143,9 @@
     {
       "id": "huangguo",
       "name": "黄果短剧",
-      "version": "Stable 2.0.0",
-      "desc": "黄果短剧 V2.0.0 正式版（Build 20006）：免费官网 huangguoai.com 全集免费直连播放，本地高清 PNG 图标，完整 TOP 20 榜单、全部评论翻页、专题与续播记忆。",
-      "path": "apps/video/huangguo/huangguo_local_v200.txt",
+      "version": "Stable 2.0.1",
+      "desc": "黄果短剧 V2.0.1 正式版（Build 20008）：免费官网 huangguoai.com 全集免费直连播放，AES 封面解密、本地高清 PNG 图标、完整 TOP 20 三大榜单、全子页面下拉翻页与无限评论。",
+      "path": "apps/video/huangguo/huangguo_local_v201.txt",
       "entryType": "channel-group",
       "channelsPath": "apps/video/huangguo/channels.json",
       "category": "video",
@@ -172,9 +172,9 @@
     {
       "id": "mdai",
       "name": "麻豆AI",
-      "version": "Stable 2.8.0 / Test 3.0.0-test.1",
-      "desc": "Test 2.9.0-test.2 / Build29002 按开发指南 2.12 从 Stable 2.8.0 重建显式 Core/Community/UI/Page 模块：发现 Feed + 片库 Catalog、视频/帖子只读评论、详情简介/评论同页 Tab、搜索状态机；Test2 已修复短剧详情选集 sel/count/rk 作用域回归。Stable 2.8.0 与 Local 2.6.3 保持不变。",
-      "path": "apps/video/mdai/mdai_remote_v2.txt",
+      "version": "Stable 3.0.0",
+      "desc": "麻豆AI V3.0.0 正式版（Build 30003）：全面重构本地优先架构，接入实时后端 mdaiapi + SPA 自动探测、XOR-100 加密封面解密、本地 .m3u8 强制 HLS 流畅播放、原创短剧剧场、社区吃瓜与全子页面下拉翻页。",
+      "path": "apps/video/mdai/mdai_local_v300.txt",
       "entryType": "channel-group",
       "channelsPath": "apps/video/mdai/channels.json",
       "category": "video",
@@ -191,7 +191,7 @@
         "界面",
         "版本"
       ],
-      "mode": "remote",
+      "mode": "local",
       "updatedAt": "2026-12-06",
       "sort": 20,
       "featured": true,
@@ -467,9 +467,9 @@
     {
       "id": "51chigua",
       "name": "51吃瓜",
-      "version": "Stable 0.3.0",
-      "desc": "51吃瓜 V0.3.0 正式版（Build 10304）：本地优先零广告纯图阅读，AES 封面解密、原生 HLS 视频播放、28 个官方分类、本地 PNG 图标与无限翻页真实评论。",
-      "path": "apps/video/51chigua/51chigua_local_v030.txt",
+      "version": "Stable 0.3.1",
+      "desc": "51吃瓜 V0.3.1 正式版（Build 10306）：本地优先零广告纯图阅读，BlogPosting AES 封面、纯正文实拍图集（全屏连看）、高对比原生 HLS 视频、28 官方分类全页下拉翻页与无限评论。",
+      "path": "apps/video/51chigua/51chigua_local_v031.txt",
       "entryType": "channel-group",
       "channelsPath": "apps/video/51chigua/channels.json",
       "category": "video",

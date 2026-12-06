@@ -3,27 +3,30 @@
   "id": "mdai",
   "name": "麻豆AI",
   "versionPolicy": "tiankong-two-channel-v1",
-  "updatedAt": "2026-12-06 18:33",
+  "updatedAt": "2026-12-06 18:43",
   "channels": [
     {
       "channel": "stable",
       "label": "正式版",
       "id": "mdai",
       "name": "麻豆AI",
-      "version": "2.8.0",
-      "build": 28003,
-      "displayVersion": "Stable 2.8.0 · Remote",
-      "path": "apps/video/mdai/mdai_remote_v2.txt",
-      "mode": "remote",
-      "updatedAt": "2026-08-23",
+      "version": "3.0.0",
+      "baseVersion": "3.0.0-test.2",
+      "targetVersion": "3.0.0",
+      "build": 30003,
+      "displayVersion": "Stable 3.0.0 · Build 30003",
+      "path": "apps/video/mdai/mdai_local_v300.txt",
+      "mode": "local",
+      "updatedAt": "2026-12-06",
       "recommended": true,
-      "desc": "2.8 产品级 UI 重构正式版 · 当前稳定恢复基线",
+      "desc": "麻豆AI V3.0.0 正式版（Build 30003）：全面重构本地优先架构，接入实时后端 mdaiapi + SPA 自动探测、XOR-100 加密封面解密、本地 .m3u8 强制 HLS 流畅播放、原创短剧剧场、社区吃瓜与全子页面下拉翻页。",
       "highlights": [
-        "Stable 2.8.0 保持冻结",
-        "真实 PNG 官方图标已固化",
-        "正式/测试同名覆盖"
+        "官方实时后端 + SPA 自动探测永不失联",
+        "纯 Java XOR-100 (2020-zq3-888) 封面解密 + 7 枚本地 PNG 图标",
+        "官方 gwbe 解码 + 本地 cache_play.m3u8 强制 HLS 稳定播放",
+        "完整视频/短剧剧场/社区吃瓜/实时热搜四大模块与全页翻页"
       ],
-      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/mdai/assets/mdai_official.png"
+      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/mdai/assets/v3/logo.png"
     },
     {
       "channel": "test",
