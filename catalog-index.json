@@ -1,10 +1,10 @@
 {
   "schema": 2,
-  "sourceCommit": "31b966eedf0ccd67baf7686c5799bf7aff99572c",
+  "sourceCommit": "4bdbd22a8dc6afa188244036c170f1b7fda2f9be",
   "sourceMode": "public-actions",
   "revision": "202609152300",
   "updated": "2026-12-06 19:03",
-  "indexUpdatedAt": "2026-12-06 19:03",
+  "indexUpdatedAt": "2026-12-06 21:33",
   "manifestSha256": "524728652483fb435dda950660aacaac630b3f063585c81fb1cff51486c520ce",
   "channelCount": 22,
   "manifest": {
@@ -1567,30 +1567,30 @@
       "id": "xchina",
       "name": "小黄书",
       "versionPolicy": "tiankong-two-channel-v1",
-      "updatedAt": "2026-12-06 19:03",
+      "updatedAt": "2026-12-06 21:33",
       "channels": [
         {
           "channel": "test",
           "label": "测试版",
           "id": "xchina-test",
           "name": "小黄书",
-          "version": "1.0.0-test.3",
-          "build": 10003,
-          "displayVersion": "Test 1.0.0-test.3 · Build 10003",
-          "path": "apps/video/xchina/xchina_local_test_v100_t3.txt",
+          "version": "1.0.0-test.4",
+          "build": 10004,
+          "displayVersion": "Test 1.0.0-test.4 · Build 10004",
+          "path": "apps/video/xchina/xchina_local_test_v100_t4.txt",
           "mode": "local",
           "updatedAt": "2026-12-06",
           "recommended": true,
-          "desc": "小黄书 V1.0.0-test.3（Build 10003）：彻底适配新版免 CF 镜像 xchina01.com！解决视频/分类空白、封面不显示（移除破坏 Glide 的 @headers=，改用纯明文 WebP/JPG）及漫画误抓广告图问题，直连 720p HLS 正片播放并实时同步 68+ 官方分类。",
+          "desc": "小黄书 V1.0.0-test.4（Build 10004）：修复套图/自拍 403 空白图并支持配套 MP4 短视频；重构小说目录页、56章正文阅读器、有声版 MP3 与阅读进度；优化视频 HLS 极速起播（预解析 master->index 写入本地 cache_play.m3u8）；修复「我的」页顶部卡片重叠。",
           "highlights": [
-            "彻底移除旧版 Test9~Test19 补丁叠床，单文件纯净本地闭包（零 GitHub 运行期依赖）",
-            "完整五大板块：视频（直连 + 嗅探 + 原网页三兜底）、套图/自拍（pics:// 全屏连看 + 3 种图片请求头一键切换）、漫画（litu100.xyz）、小说（纯净阅读器）、模特（代表作预览 + 全部作品翻页 + 本地关注）",
-            "内置 100+ 官方分组分类、全子页面 &p=fypage 下拉翻页、广告/VPN 标签与段落自动净化",
-            "8 枚 96x96 本地落盘 PNG 图标 + 琥珀金 Tiankong UI，遇到 Cloudflare 防护自动提供一键验证入口并共享 Cookie",
+            "修复套图与业余自拍封面/详情空白：仅为 img.xchina01.com 智能附加 Accept: image/* 请求头，r2/upload 保持明文直连，并新增套图配套 MP4 短视频播放",
+            "彻底重构小说板块：支持书目封面与元数据、56+ 章节分组目录、完整正文阅读器、有声小说 MP3 收听、自动记忆阅读进度及上一章/下一章切换",
+            "视频首次起播提速：点击播放时通过暖连接预解析 master.m3u8 -> index.m3u8 并补全 AES 密钥绝对地址，写入本地 cache_play.m3u8 直连首帧",
+            "修复「我的」页顶部文字与图标重叠，改用 icon_1_left_pic 清晰排版",
             "仅发布测试版通道，等待真机验收"
           ],
           "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/xchina/assets/v1/logo.png",
-          "baseVersion": "1.0.0-test.2"
+          "baseVersion": "1.0.0-test.3"
         }
       ]
     },
