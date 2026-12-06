@@ -1,10 +1,10 @@
 {
   "schema": 2,
-  "sourceCommit": "2c3ca1b5a247f1edca046dd5cff927d1885be24a",
+  "sourceCommit": "1d7484b1076bdd02bac96e57c7d82ee57bb1e92d",
   "sourceMode": "public-actions",
   "revision": "202609152300",
   "updated": "2026-12-05 23:42",
-  "indexUpdatedAt": "2026-12-06 01:20",
+  "indexUpdatedAt": "2026-12-06 11:16",
   "manifestSha256": "5ebc8548faf640f4485dc19f38db862322d68e2261482e2b84a0d4e6f31bf72e",
   "channelCount": 20,
   "manifest": {
@@ -739,27 +739,27 @@
       "id": "18av",
       "name": "18AV",
       "versionPolicy": "tiankong-two-channel-v1",
-      "updatedAt": "2026-12-05 23:42",
+      "updatedAt": "2026-12-06 11:16",
       "channels": [
         {
           "channel": "test",
           "label": "测试版",
           "id": "18av-test",
           "name": "18AV",
-          "version": "0.2.0-test.1",
+          "version": "0.2.0-test.2",
           "baseVersion": "0.1.0-test.4",
-          "build": 10201,
-          "displayVersion": "测试版 0.2.0-test.1 · Tiankong 本地优先",
-          "path": "apps/video/18av/18av_local_test_0_2_0_test_1.txt",
+          "build": 10202,
+          "displayVersion": "测试版 0.2.0-test.2 · Tiankong 完整本地闭包",
+          "path": "apps/video/18av/18av_local_test_0_2_0_test_2.txt",
           "mode": "local",
-          "updatedAt": "2026-12-05",
+          "updatedAt": "2026-12-06",
           "recommended": true,
-          "desc": "Tiankong 本地优先迁移测试版：程序代码打包至 hiker://files/tiankong/18AV/main.js，日常启动不依赖 GitHub，与正式版同名可直接覆盖升级或回退。",
+          "desc": "消除 0.2.0-test.1 运行期远程拉取 core.js/runtime.js 残留：完整内联 Test3 核心与运行时并保留 Test4 全部补丁，重写全部延迟回调为本地读取，支持从 0.2.0-test.1 无损备份升级。",
           "highlights": [
-            "本地优先零 GitHub 启动",
-            "独立目录 hiker://files/tiankong/18AV/",
-            "与正式版同名可互相覆盖升级/回退",
-            "保留既有用户数据与设置"
+            "完整本地闭包，彻底移除运行期 GitHub eval/require 依赖",
+            "保留 Test4 全部补丁与阅读字号/设置本地回调",
+            "支持识别旧版 0.2.0-test.1 自动备份并覆盖升级",
+            "独立目录 hiker://files/tiankong/18AV/main.js"
           ],
           "icon": "https://cdn.jsdelivr.net/gh/huoguotiankong/asset-core-7f3@main/apps/video/18av/assets/icon.svg?v=10104"
         }
