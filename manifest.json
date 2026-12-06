@@ -673,9 +673,9 @@
     {
       "id": "xchina",
       "name": "小黄书",
-      "version": "Test 1.0.0-test.3",
-      "desc": "小黄书 V1.0.0-test.1（Build 10001）：从头重写的本地优先全能版，完整覆盖视频/套图/漫画/小说/模特五大板块，本地 PNG 图标、全页翻页与一键 Cloudflare 验证。",
-      "path": "apps/video/xchina/xchina_local_test_v100_t3.txt",
+      "version": "Stable 1.0.0",
+      "desc": "小黄书 V1.0.0（Build 10006）正式版：直连免 CF 镜像 xchina01.com，极速 HLS 视频播放、套图/自拍（含配套 MP4）、小说目录/正文阅读器与有声版 MP3、人气模特与 68+ 实时分类。",
+      "path": "apps/video/xchina/xchina_local_v100.txt",
       "entryType": "channel-group",
       "category": "video",
       "categoryName": "视频",
@@ -697,7 +697,35 @@
       "featured": false,
       "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/xchina/assets/v1/logo.png",
       "channelsPath": "apps/video/xchina/channels.json"
+    },
+    {
+      "id": "txvlog",
+      "name": "糖心Vlog",
+      "version": "Test 1.0.0-test.1",
+      "desc": "完整保留毛玻璃大轮播 Hero、抖音式竖屏 Vlog 播放器与女优/排行/暗网/社区/写真/短剧全套精美 UI，本地优先零 GitHub 依赖并彻底修复全站视频多线路播放。",
+      "path": "apps/video/txvlog/txvlog_local_test_v100_t1.txt",
+      "entryType": "channel-group",
+      "channelsPath": "apps/video/txvlog/channels.json",
+      "category": "video",
+      "categoryName": "视频",
+      "subCategory": "综合内容",
+      "tags": [
+        "本地",
+        "测试",
+        "视频",
+        "短剧",
+        "写真",
+        "社区",
+        "搜索",
+        "分类",
+        "界面"
+      ],
+      "mode": "local",
+      "updatedAt": "2026-12-06",
+      "sort": 47,
+      "featured": true,
+      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/txvlog/assets/v1/logo.png"
     }
   ],
-  "updatedAt": "2026-12-06 11:18"
+  "updatedAt": "2026-12-06 23:52"
 }
