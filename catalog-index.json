@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "sourceCommit": "",
-  "sourceMode": "worktree",
+  "sourceCommit": "2c3ca1b5a247f1edca046dd5cff927d1885be24a",
+  "sourceMode": "public-actions",
   "revision": "202609152300",
   "updated": "2026-12-05 23:42",
   "indexUpdatedAt": "2026-12-06 01:20",
