@@ -2,7 +2,7 @@
   "schema": 8,
   "revision": "202609152300",
   "name": "天空的海阔云仓库",
-  "updated": "2026-12-06 16:40",
+  "updated": "2026-12-06 17:12",
   "taxonomy": {
     "categories": [
       {
@@ -143,9 +143,9 @@
     {
       "id": "huangguo",
       "name": "黄果短剧",
-      "version": "Test 2.0.0-test.1",
-      "desc": "黄果短剧 V2.0.0-test.1（Build 20001）：全面适配新版 V2 官网与本地优先运行，修复封面 XOR 解密与选集播放，完整还原首页、片库、榜单、专题、今日更新、标签与搜索。",
-      "path": "apps/video/huangguo/huangguo_local_test_v200_t1.txt",
+      "version": "Test 2.0.0-test.2",
+      "desc": "黄果短剧 V2.0.0-test.2（Build 20002）：免费官网 huangguoai.com 全集免费直连播放 + 本地高清 PNG 图标彻底修复不显示 + APK 级续播/标签广场/热搜/短评。",
+      "path": "apps/video/huangguo/huangguo_local_test_v200_t2.txt",
       "entryType": "channel-group",
       "channelsPath": "apps/video/huangguo/channels.json",
       "category": "video",
@@ -167,7 +167,7 @@
       "updatedAt": "2026-12-06",
       "sort": 11,
       "featured": true,
-      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/huangguo/assets/v1/logo.svg"
+      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/huangguo/assets/v2/logo.png"
     },
     {
       "id": "mdai",
