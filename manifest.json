@@ -725,7 +725,36 @@
       "sort": 47,
       "featured": true,
       "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/txvlog/assets/v1/logo.png"
+    },
+    {
+      "id": "oneapp",
+      "name": "ONE一个",
+      "version": "Test 1.0.0-test.1",
+      "desc": "结合一个APP杂志UI与v2.5全能引擎：日更/发现/图集/写真/漫画/原生专辑/多线路MP4视频点播与评论二级回复，零GitHub依赖。",
+      "path": "apps/video/oneapp/oneapp_local_test_v100_t1.txt",
+      "entryType": "channel-group",
+      "channelsPath": "apps/video/oneapp/channels.json",
+      "category": "video",
+      "categoryName": "视频",
+      "subCategory": "综合内容",
+      "tags": [
+        "本地",
+        "测试",
+        "视频",
+        "图文",
+        "图集",
+        "写真",
+        "漫画",
+        "专辑",
+        "搜索",
+        "界面"
+      ],
+      "mode": "local",
+      "updatedAt": "2026-12-07",
+      "sort": 48,
+      "featured": true,
+      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/oneapp/assets/v1/logo.png"
     }
   ],
-  "updatedAt": "2026-12-07 00:12"
+  "updatedAt": "2026-12-07 00:17"
 }
