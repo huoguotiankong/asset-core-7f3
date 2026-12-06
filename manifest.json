@@ -2,7 +2,7 @@
   "schema": 8,
   "revision": "202609152300",
   "name": "天空的海阔云仓库",
-  "updated": "2026-12-06 18:03",
+  "updated": "2026-12-06 18:06",
   "taxonomy": {
     "categories": [
       {
@@ -467,9 +467,9 @@
     {
       "id": "51chigua",
       "name": "51吃瓜",
-      "version": "Stable 0.1.0 / Test 0.3.0-test.3",
-      "desc": "Stable 0.1.0 / Build10106 已晋级；保留图片解密、图文详情、HLS 播放、评论楼中楼、搜索、分类、本地收藏和历史。",
-      "path": "apps/video/51chigua/51chigua_remote_stable_v1_b10106.txt",
+      "version": "Stable 0.3.0",
+      "desc": "51吃瓜 V0.3.0 正式版（Build 10304）：本地优先零广告纯图阅读，AES 封面解密、原生 HLS 视频播放、28 个官方分类、本地 PNG 图标与无限翻页真实评论。",
+      "path": "apps/video/51chigua/51chigua_local_v030.txt",
       "entryType": "channel-group",
       "channelsPath": "apps/video/51chigua/channels.json",
       "category": "video",
@@ -485,7 +485,7 @@
         "版本",
         "界面"
       ],
-      "mode": "remote",
+      "mode": "local",
       "updatedAt": "2026-12-06",
       "sort": 58,
       "featured": true,
