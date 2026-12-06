@@ -3,7 +3,7 @@
   "id": "hanime1",
   "name": "Hanime1",
   "versionPolicy": "tiankong-two-channel-v1",
-  "updatedAt": "2026-12-05 23:42",
+  "updatedAt": "2026-12-06 11:25",
   "legacy": {
     "version": "1.2.1",
     "build": 12100,
@@ -36,20 +36,20 @@
       "label": "测试版",
       "id": "hanime1-test",
       "name": "Hanime1",
-      "version": "2.1.0-test.1",
+      "version": "2.1.0-test.2",
       "baseVersion": "2.0.1",
-      "build": 21001,
-      "displayVersion": "测试版 2.1.0-test.1 · Tiankong 本地优先",
-      "path": "apps/video/hanime1/hanime1_local_test_2_1_0_test_1.txt",
+      "build": 21002,
+      "displayVersion": "测试版 2.1.0-test.2 · Tiankong 90 模块完整本地闭包",
+      "path": "apps/video/hanime1/hanime1_local_test_2_1_0_test_2.txt",
       "mode": "local",
-      "updatedAt": "2026-12-05",
+      "updatedAt": "2026-12-06",
       "recommended": false,
-      "desc": "Tiankong 本地优先迁移测试版：程序代码打包至 hiker://files/tiankong/Hanime1/main.js，日常启动不依赖 GitHub，与正式版同名可直接覆盖升级或回退。",
+      "desc": "彻底替换 2.1.0-test.1 的 1.1 KB 远程加载壳：完整内联 2.0.1 恢复链全部 90 个模块至 hiker://files/tiankong/Hanime1/main.js，消除运行期 GitHub require/bootstrap 依赖，支持从 2.1.0-test.1 备份升级。",
       "highlights": [
-        "本地优先零 GitHub 启动",
-        "独立目录 hiker://files/tiankong/Hanime1/",
-        "与正式版同名可互相覆盖升级/回退",
-        "保留既有用户数据与设置"
+        "完整内联 90 个模块（~434 KB），零 GitHub 运行期代码加载",
+        "保留全部视频/漫画/评论/回复/账号/片单功能",
+        "支持识别旧版 2.1.0-test.1 自动备份并覆盖升级",
+        "独立目录 hiker://files/tiankong/Hanime1/main.js，与正式版同名可互切"
       ],
       "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/hanime1/assets/hanime1_official.svg"
     }
