@@ -2,7 +2,7 @@
   "schema": 8,
   "revision": "202609152300",
   "name": "天空的海阔云仓库",
-  "updated": "2026-12-06 18:06",
+  "updated": "2026-12-06 18:13",
   "taxonomy": {
     "categories": [
       {
@@ -172,7 +172,7 @@
     {
       "id": "mdai",
       "name": "麻豆AI",
-      "version": "Stable 2.8.0 / Test 2.9.0-test.2 / Local 2.6.3",
+      "version": "Stable 2.8.0 / Test 3.0.0-test.1",
       "desc": "Test 2.9.0-test.2 / Build29002 按开发指南 2.12 从 Stable 2.8.0 重建显式 Core/Community/UI/Page 模块：发现 Feed + 片库 Catalog、视频/帖子只读评论、详情简介/评论同页 Tab、搜索状态机；Test2 已修复短剧详情选集 sel/count/rk 作用域回归。Stable 2.8.0 与 Local 2.6.3 保持不变。",
       "path": "apps/video/mdai/mdai_remote_v2.txt",
       "entryType": "channel-group",
@@ -192,10 +192,10 @@
         "版本"
       ],
       "mode": "remote",
-      "updatedAt": "2026-12-05",
+      "updatedAt": "2026-12-06",
       "sort": 20,
       "featured": true,
-      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/mdai/assets/mdai_official.png"
+      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/mdai/assets/v3/logo.png"
     },
     {
       "id": "madou",

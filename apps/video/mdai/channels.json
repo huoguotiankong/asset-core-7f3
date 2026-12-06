@@ -3,7 +3,7 @@
   "id": "mdai",
   "name": "麻豆AI",
   "versionPolicy": "tiankong-two-channel-v1",
-  "updatedAt": "2026-12-05 23:42",
+  "updatedAt": "2026-12-06 18:13",
   "channels": [
     {
       "channel": "stable",
@@ -30,22 +30,23 @@
       "label": "测试版",
       "id": "mdai-test",
       "name": "麻豆AI",
-      "version": "2.9.0-local.1",
-      "baseVersion": "2.8.0",
-      "build": 29100,
-      "displayVersion": "测试版 2.9.0-local.1 · Tiankong 本地优先",
-      "path": "apps/video/mdai/mdai_local_test_2_9_0_local_1.txt",
+      "version": "3.0.0-test.1",
+      "baseVersion": "2.9.0-local.1",
+      "build": 30001,
+      "displayVersion": "Test 3.0.0-test.1 · Build 30001",
+      "path": "apps/video/mdai/mdai_local_test_v300_t1.txt",
       "mode": "local",
-      "updatedAt": "2026-12-05",
+      "updatedAt": "2026-12-06",
       "recommended": false,
-      "desc": "Tiankong 本地优先迁移测试版：程序代码打包至 hiker://files/tiankong/麻豆AI/main.js，日常启动不依赖 GitHub，与正式版同名可直接覆盖升级或回退。",
+      "desc": "麻豆AI V3.0.0-test.1（Build 30001）：彻底修复首页打不开（迁移至新后端 mdaiapi.2346dv1m.work/api/v1 并内置 SPA 自动探测），新增 XOR-100（2020-zq3-888）新版加密封面解密，全面重构 UI 与短剧剧场/社区吃瓜/多维筛选/实时热搜/无限评论。",
       "highlights": [
-        "本地优先零 GitHub 启动",
-        "独立目录 hiker://files/tiankong/麻豆AI/",
-        "与正式版同名可互相覆盖升级/回退",
-        "保留既有用户数据与设置"
+        "修复首页打不开：切换至官方最新 API 后端 mdaiapi.2346dv1m.work/api/v1，并支持从 mdcmai4.xyz 自动探测轮换接口",
+        "新增纯 Java XOR-100（2020-zq3-888）封面解密，兼容 coverEncrypted/jhimage/hr-ai 加密图与相对路径代理图",
+        "7 枚 96x96 本地落盘 PNG 图标 + 全新蓝紫赛博 AI 视觉风格（零 GitHub 运行期依赖）",
+        "完整四大模块：视频首页与多维筛选（排序+时间）、原创短剧剧场（全集选集+续播记忆）、社区吃瓜（纯图连看+视频+评论）、实时热搜榜与历史",
+        "保留既有收藏与观看历史，仅更新测试版通道，正式版 Stable 2.8.0 保持不动"
       ],
-      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/mdai/assets/mdai_official.png"
+      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/mdai/assets/v3/logo.png"
     }
   ]
 }
