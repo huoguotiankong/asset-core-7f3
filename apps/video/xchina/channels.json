@@ -3,26 +3,30 @@
   "id": "xchina",
   "name": "小黄书",
   "versionPolicy": "tiankong-two-channel-v1",
-  "updatedAt": "2026-12-05 23:42",
+  "updatedAt": "2026-12-06 18:47",
   "channels": [
     {
       "channel": "test",
       "label": "测试版",
       "id": "xchina-test",
       "name": "小黄书",
-      "version": "0.2.0-test.1",
-      "build": 10201,
-      "displayVersion": "测试版 0.2.0-test.1 · Tiankong 本地优先",
-      "path": "apps/video/xchina/xchina_local_test_0_2_0_test_1.txt",
+      "version": "1.0.0-test.1",
+      "build": 10001,
+      "displayVersion": "Test 1.0.0-test.1 · Build 10001",
+      "path": "apps/video/xchina/xchina_local_test_v100_t1.txt",
       "mode": "local",
-      "updatedAt": "2026-12-05",
+      "updatedAt": "2026-12-06",
       "recommended": true,
-      "desc": "Tiankong 本地优先迁移测试版：程序打包至 hiker://files/tiankong/小黄书/main.js，待真机验收通过后晋级正式版。",
+      "desc": "小黄书 V1.0.0-test.1（Build 10001）：彻底抛弃旧版 8 层补丁叠床架构，从头重写！完整覆盖视频、套图、自拍、漫画（litu100.xyz）、小说与模特五大板块，全子页面支持下拉翻页（&p=fypage），8 枚本地高清 PNG 图标 + 琥珀金 UI + 一键 Cloudflare 验证复用。",
       "highlights": [
-        "本地优先零 GitHub 启动",
-        "独立目录 hiker://files/tiankong/小黄书/"
+        "彻底移除旧版 Test9~Test19 补丁叠床，单文件纯净本地闭包（零 GitHub 运行期依赖）",
+        "完整五大板块：视频（直连 + 嗅探 + 原网页三兜底）、套图/自拍（pics:// 全屏连看 + 3 种图片请求头一键切换）、漫画（litu100.xyz）、小说（纯净阅读器）、模特（代表作预览 + 全部作品翻页 + 本地关注）",
+        "内置 100+ 官方分组分类、全子页面 &p=fypage 下拉翻页、广告/VPN 标签与段落自动净化",
+        "8 枚 96x96 本地落盘 PNG 图标 + 琥珀金 Tiankong UI，遇到 Cloudflare 防护自动提供一键验证入口并共享 Cookie",
+        "仅发布测试版通道，等待真机验收"
       ],
-      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/xchina/assets/icon.png"
+      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/xchina/assets/v1/logo.png",
+      "baseVersion": "0.2.0-test.1"
     }
   ]
 }
