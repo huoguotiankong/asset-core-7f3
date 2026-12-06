@@ -1,17 +1,17 @@
 {
   "schema": 2,
-  "sourceCommit": "1279a2e859a4ef677cd78a3aac3e2fa23febb6ce",
+  "sourceCommit": "ee9c844b9872bc2b00d1286e696f9877870b4b9c",
   "sourceMode": "public-actions",
   "revision": "202609152300",
-  "updated": "2026-12-06 16:40",
-  "indexUpdatedAt": "2026-12-06 16:40",
-  "manifestSha256": "b0b30815de8b798f237b6d192fb35af605557aef69146da747405a3dc63e8094",
+  "updated": "2026-12-06 17:12",
+  "indexUpdatedAt": "2026-12-06 17:12",
+  "manifestSha256": "993a964460bc697d5e81cd5d77e8bed037fa7332493b5c8521a7b86e09d9dbfa",
   "channelCount": 22,
   "manifest": {
     "schema": 8,
     "revision": "202609152300",
     "name": "天空的海阔云仓库",
-    "updated": "2026-12-06 16:40",
+    "updated": "2026-12-06 17:12",
     "taxonomy": {
       "categories": [
         {
@@ -152,9 +152,9 @@
       {
         "id": "huangguo",
         "name": "黄果短剧",
-        "version": "Test 2.0.0-test.1",
-        "desc": "黄果短剧 V2.0.0-test.1（Build 20001）：全面适配新版 V2 官网与本地优先运行，修复封面 XOR 解密与选集播放，完整还原首页、片库、榜单、专题、今日更新、标签与搜索。",
-        "path": "apps/video/huangguo/huangguo_local_test_v200_t1.txt",
+        "version": "Test 2.0.0-test.2",
+        "desc": "黄果短剧 V2.0.0-test.2（Build 20002）：免费官网 huangguoai.com 全集免费直连播放 + 本地高清 PNG 图标彻底修复不显示 + APK 级续播/标签广场/热搜/短评。",
+        "path": "apps/video/huangguo/huangguo_local_test_v200_t2.txt",
         "entryType": "channel-group",
         "channelsPath": "apps/video/huangguo/channels.json",
         "category": "video",
@@ -176,7 +176,7 @@
         "updatedAt": "2026-12-06",
         "sort": 11,
         "featured": true,
-        "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/huangguo/assets/v1/logo.svg"
+        "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/huangguo/assets/v2/logo.png"
       },
       {
         "id": "mdai",
@@ -1093,32 +1093,32 @@
       "id": "huangguo",
       "name": "黄果短剧",
       "versionPolicy": "test-first-v1",
-      "updatedAt": "2026-12-06 16:40",
+      "updatedAt": "2026-12-06 17:12",
       "channels": [
         {
           "channel": "test",
           "label": "测试版",
           "id": "huangguo-test",
           "name": "黄果短剧",
-          "version": "2.0.0-test.1",
-          "baseVersion": "0.1.0-test.5",
+          "version": "2.0.0-test.2",
+          "baseVersion": "2.0.0-test.1",
           "targetVersion": "2.0.0",
-          "build": 20001,
-          "displayVersion": "Test 2.0.0-test.1 · Build 20001",
-          "path": "apps/video/huangguo/huangguo_local_test_v200_t1.txt",
+          "build": 20002,
+          "displayVersion": "Test 2.0.0-test.2 · Build 20002",
+          "path": "apps/video/huangguo/huangguo_local_test_v200_t2.txt",
           "mode": "local",
           "updatedAt": "2026-12-06",
           "recommended": true,
-          "desc": "黄果短剧 V2.0.0-test.1（Build 20001）：全面适配新版 V2 官网并完成本地优先重构，修复封面解密与选集列表失效，完整还原首页推荐、片库、榜单、专题、今日更新、标签与搜索，全新芒果金视觉设计。",
+          "desc": "黄果短剧 V2.0.0-test.2（Build 20002）：切换至免费官网 huangguoai.com（全集免费直连播放，无需金币/登录），彻底修复分类与快捷入口图标不显示（改用本地落盘高清 PNG 图标），并对照官方 APK 新增续播进度、标签广场、4 大片库专区、实时热搜与热门短评。",
           "highlights": [
-            "纯 Java XOR-100（2019ysapp7527）封面解密，彻底修复新版官网详情页及列表封面破图",
-            "全新 V2 详情与选集解析：清晰标识免费集与金币试看集，支持选集分段与正倒序切换",
-            "直连新版 /h5/m3u8/ 播放链路并自动携带 Referer 与官网登录 Cookie",
-            "完整还原官网全部板块：精选首页（Hero+5频道）、片库（最新/最热/原创）、三大榜单、8大专题、今日更新、标签探索与站内搜索",
-            "全新芒果金 Tiankong UI，全部图标本地 SVG 内联，零 GitHub 运行期依赖",
+            "切换至免费官网 https://huangguoai.com（含官方 /go-home/ 7 条备用线路自动探测），全集免费播放",
+            "直连官方 POST /api/videos/<id>/episodes/<ep>/playback（GET /m3m/play 兜底），自动携带 CDN 鉴权头，支持 H.264/HEVC 切换",
+            "纯 Java AES-128-CBC（f5d965df75336270 / 97b60394abc2fbe1）解密官网高清封面，明文图自动直通",
+            "彻底修复图标不显示：8 枚 96x96 高清 PNG 图标首次运行自动写入本地 icons/*.png（彻底替代 Glide 不兼容的 data:image/svg+xml）",
+            "对照官方 APK 新增：单剧续播进度记忆、20+ 官方标签广场、4 大片库专区 + 三列/双列切换、实时热搜词与详情页热门短评",
             "仅发布测试版通道，等待真机验收"
           ],
-          "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/huangguo/assets/v1/logo.svg"
+          "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/huangguo/assets/v2/logo.png"
         }
       ]
     },
