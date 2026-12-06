@@ -2,7 +2,7 @@
   "schema": 8,
   "revision": "202609152300",
   "name": "天空的海阔云仓库",
-  "updated": "2026-12-06 17:38",
+  "updated": "2026-12-06 17:46",
   "taxonomy": {
     "categories": [
       {
@@ -143,9 +143,9 @@
     {
       "id": "huangguo",
       "name": "黄果短剧",
-      "version": "Test 2.0.0-test.5",
-      "desc": "黄果短剧 V2.0.0-test.2（Build 20002）：免费官网 huangguoai.com 全集免费直连播放 + 本地高清 PNG 图标彻底修复不显示 + APK 级续播/标签广场/热搜/短评。",
-      "path": "apps/video/huangguo/huangguo_local_test_v200_t5.txt",
+      "version": "Stable 2.0.0",
+      "desc": "黄果短剧 V2.0.0 正式版（Build 20006）：免费官网 huangguoai.com 全集免费直连播放，本地高清 PNG 图标，完整 TOP 20 榜单、全部评论翻页、专题与续播记忆。",
+      "path": "apps/video/huangguo/huangguo_local_v200.txt",
       "entryType": "channel-group",
       "channelsPath": "apps/video/huangguo/channels.json",
       "category": "video",
