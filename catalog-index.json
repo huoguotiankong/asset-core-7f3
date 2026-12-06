@@ -1,17 +1,17 @@
 {
   "schema": 2,
-  "sourceCommit": "abcadfa24dccdd0a22d63b70ebf38f1318f83ec9",
+  "sourceCommit": "e4dfec63fc7c8af7d8c0cd86aa16f918ad460aa9",
   "sourceMode": "public-actions",
   "revision": "202609152300",
-  "updated": "2026-12-06 17:38",
-  "indexUpdatedAt": "2026-12-06 17:38",
-  "manifestSha256": "72df012b56d81ef4cd9c9152de8020c00d2ef781aa136d6fa82c3b22467bc060",
+  "updated": "2026-12-06 17:46",
+  "indexUpdatedAt": "2026-12-06 17:46",
+  "manifestSha256": "809293d9dc04192bc51dad2a1e56fde983b568d93fe879f8ba4b0531e7a00963",
   "channelCount": 22,
   "manifest": {
     "schema": 8,
     "revision": "202609152300",
     "name": "天空的海阔云仓库",
-    "updated": "2026-12-06 17:38",
+    "updated": "2026-12-06 17:46",
     "taxonomy": {
       "categories": [
         {
@@ -152,9 +152,9 @@
       {
         "id": "huangguo",
         "name": "黄果短剧",
-        "version": "Test 2.0.0-test.5",
-        "desc": "黄果短剧 V2.0.0-test.2（Build 20002）：免费官网 huangguoai.com 全集免费直连播放 + 本地高清 PNG 图标彻底修复不显示 + APK 级续播/标签广场/热搜/短评。",
-        "path": "apps/video/huangguo/huangguo_local_test_v200_t5.txt",
+        "version": "Stable 2.0.0",
+        "desc": "黄果短剧 V2.0.0 正式版（Build 20006）：免费官网 huangguoai.com 全集免费直连播放，本地高清 PNG 图标，完整 TOP 20 榜单、全部评论翻页、专题与续播记忆。",
+        "path": "apps/video/huangguo/huangguo_local_v200.txt",
         "entryType": "channel-group",
         "channelsPath": "apps/video/huangguo/channels.json",
         "category": "video",
@@ -1093,8 +1093,31 @@
       "id": "huangguo",
       "name": "黄果短剧",
       "versionPolicy": "test-first-v1",
-      "updatedAt": "2026-12-06 17:38",
+      "updatedAt": "2026-12-06 17:46",
       "channels": [
+        {
+          "channel": "stable",
+          "label": "正式版",
+          "id": "huangguo-stable",
+          "name": "黄果短剧",
+          "version": "2.0.0",
+          "baseVersion": "2.0.0-test.5",
+          "targetVersion": "2.0.0",
+          "build": 20006,
+          "displayVersion": "Stable 2.0.0 · Build 20006",
+          "path": "apps/video/huangguo/huangguo_local_v200.txt",
+          "mode": "local",
+          "updatedAt": "2026-12-06",
+          "recommended": true,
+          "desc": "黄果短剧 V2.0.0 正式版（Build 20006）：经真机验收晋级。直连免费官网 huangguoai.com（全集免费播放 + H.264/HEVC 切换）、AES-128-CBC 封面解密、本地高清 PNG 图标、完整 TOP 20 三大榜单、12 大专题、20+ 标签广场、无限翻页评论与单剧续播记忆。",
+          "highlights": [
+            "直连免费官网 https://huangguoai.com 及 7 条官方备用线路，全集免费播放",
+            "纯 Java AES-128-CBC 封面解密 + 8 枚本地高清 PNG 图标（零 GitHub 运行期依赖）",
+            "完整 TOP 20 三大榜单（热播/推荐/潜力）、4 大片库专区、12 大专题与 20+ 标签广场",
+            "支持无限翻页「全部评论」（含置顶、点赞与楼中楼回复）与单剧续播进度记忆"
+          ],
+          "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/huangguo/assets/v2/logo.png"
+        },
         {
           "channel": "test",
           "label": "测试版",
@@ -1108,7 +1131,7 @@
           "path": "apps/video/huangguo/huangguo_local_test_v200_t5.txt",
           "mode": "local",
           "updatedAt": "2026-12-06",
-          "recommended": true,
+          "recommended": false,
           "desc": "黄果短剧 V2.0.0-test.5（Build 20005）：修复排行榜 3 大榜单仅显示 4 部的问题，完整解析 .hg-rank-item 呈现全部 TOP 20 排名（含剧集、评分、热度与剧情简介）。",
           "highlights": [
             "切换至免费官网 https://huangguoai.com（含官方 /go-home/ 7 条备用线路自动探测），全集免费播放",
