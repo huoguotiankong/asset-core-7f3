@@ -1,11 +1,11 @@
 {
   "schema": 2,
-  "sourceCommit": "7cedc2cc60400332fe00346aa1883717f4c45fc5",
+  "sourceCommit": "6d3a22fd924e95dcb9521530c013c1d61ddfd346",
   "sourceMode": "public-actions",
   "revision": "202609152300",
   "updated": "2026-12-06 19:03",
-  "indexUpdatedAt": "2026-12-06 23:52",
-  "manifestSha256": "18a2a1c43433fe31d463779b4a25db6c9f71d17d59c90b3ef70a165877898174",
+  "indexUpdatedAt": "2026-12-07 00:01",
+  "manifestSha256": "efc3418504dd9401afbb387c95895c39635c82fbd7a18a923a44030f142486ac",
   "channelCount": 23,
   "manifest": {
     "schema": 8,
@@ -710,9 +710,9 @@
       {
         "id": "txvlog",
         "name": "糖心Vlog",
-        "version": "Test 1.0.0-test.1",
+        "version": "Test 1.0.0-test.2",
         "desc": "完整保留毛玻璃大轮播 Hero、抖音式竖屏 Vlog 播放器与女优/排行/暗网/社区/写真/短剧全套精美 UI，本地优先零 GitHub 依赖并彻底修复全站视频多线路播放。",
-        "path": "apps/video/txvlog/txvlog_local_test_v100_t1.txt",
+        "path": "apps/video/txvlog/txvlog_local_test_v100_t2.txt",
         "entryType": "channel-group",
         "channelsPath": "apps/video/txvlog/channels.json",
         "category": "video",
@@ -730,13 +730,13 @@
           "界面"
         ],
         "mode": "local",
-        "updatedAt": "2026-12-06",
+        "updatedAt": "2026-12-07",
         "sort": 47,
         "featured": true,
         "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/txvlog/assets/v1/logo.png"
       }
     ],
-    "updatedAt": "2026-12-06 23:52"
+    "updatedAt": "2026-12-07 00:01"
   },
   "channels": {
     "apps/tools/rule-repo/channels.json": {
@@ -1596,21 +1596,21 @@
       "id": "txvlog",
       "name": "糖心Vlog",
       "versionPolicy": "tiankong-two-channel-v1",
-      "updatedAt": "2026-12-06 23:46",
+      "updatedAt": "2026-12-07 00:01",
       "channels": [
         {
           "channel": "test",
           "label": "测试版",
           "id": "txvlog-test",
           "name": "糖心Vlog",
-          "version": "1.0.0-test.1",
-          "build": 10001,
-          "displayVersion": "测试版 1.0.0-test.1 · Build 10001 · 本地优先播放修复版",
-          "path": "apps/video/txvlog/txvlog_local_test_v100_t1.txt",
+          "version": "1.0.0-test.2",
+          "build": 10002,
+          "displayVersion": "测试版 1.0.0-test.2 · Build 10002 · 本地优先播放修复版",
+          "path": "apps/video/txvlog/txvlog_local_test_v100_t2.txt",
           "mode": "local",
-          "updatedAt": "2026-12-06",
+          "updatedAt": "2026-12-07",
           "recommended": true,
-          "desc": "完整保留毛玻璃大轮播 Hero、抖音式竖屏 Vlog 刷视频播放器、女优/排行/暗网/社区/写真/短剧全套精美 UI，改为单文件本地优先架构（786 KB → 110 KB 零 GitHub 依赖）并彻底修复全站视频播放：修正本地 m3u8 真实 file:// 路径、支持过期自动重拉、免费片多线路直播与 VIP/金币片高清试看多线路播放。",
+          "desc": "移除原附件 TX.mark 作者名校验限制，完整保留毛玻璃大轮播 Hero、抖音式竖屏 Vlog 播放器与全站多线路播放（免费片直播 + VIP/金币片高清试看）。",
           "highlights": [
             "完整保留原版毛玻璃 x5_webview_single 大轮播搜索栏、详情 Hero 卡片与竖屏滑动 Vlog 播放器",
             "彻底修复全站视频播放：将失效的 hiker://files/ 修正为真实 file:// 本地 cache_play.m3u8 路径，并支持播放地址过期自动重拉",
