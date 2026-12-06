@@ -1,10 +1,10 @@
 {
   "schema": 2,
-  "sourceCommit": "5782f7b9d34e6b51c0e6391d44f9e7b68a0b80b4",
+  "sourceCommit": "38e2b2e3ce02bfde25808609b14669ef7f7f5833",
   "sourceMode": "public-actions",
   "revision": "202609152300",
   "updated": "2026-12-06 19:03",
-  "indexUpdatedAt": "2026-12-06 21:54",
+  "indexUpdatedAt": "2026-12-06 22:10",
   "manifestSha256": "524728652483fb435dda950660aacaac630b3f063585c81fb1cff51486c520ce",
   "channelCount": 22,
   "manifest": {
@@ -984,7 +984,7 @@
       "id": "hanime1",
       "name": "Hanime1",
       "versionPolicy": "tiankong-two-channel-v1",
-      "updatedAt": "2026-12-06 11:25",
+      "updatedAt": "2026-12-06 22:10",
       "legacy": {
         "version": "1.2.1",
         "build": 12100,
@@ -1017,22 +1017,23 @@
           "label": "测试版",
           "id": "hanime1-test",
           "name": "Hanime1",
-          "version": "2.1.0-test.2",
+          "version": "2.2.0-test.1",
           "baseVersion": "2.0.1",
-          "build": 21002,
-          "displayVersion": "测试版 2.1.0-test.2 · Tiankong 90 模块完整本地闭包",
-          "path": "apps/video/hanime1/hanime1_local_test_2_1_0_test_2.txt",
+          "build": 22001,
+          "displayVersion": "测试版 2.2.0-test.1 · Build 22001 · Han1mePlus 增强版",
+          "path": "apps/video/hanime1/hanime1_local_test_2_2_0_test_1.txt",
           "mode": "local",
           "updatedAt": "2026-12-06",
           "recommended": false,
-          "desc": "彻底替换 2.1.0-test.1 的 1.1 KB 远程加载壳：完整内联 2.0.1 恢复链全部 90 个模块至 hiker://files/tiankong/Hanime1/main.js，消除运行期 GitHub require/bootstrap 依赖，支持从 2.1.0-test.1 备份升级。",
+          "desc": "参考 com.liar.han1meplus.apk 全面升级 UI 与功能：10 枚本地 96x96 玫红 PNG 图标替换旧版远程 SVG；内置 4 站镜像切换（hanime1.me/com/hanimeone.me/hanime169.net）；完整同步 7 大类 235+ 官方标签与多维高级筛选；新增 6 个月新番预告月历、本地搜索历史、默认画质偏好、本地收藏/稍后再看与观影统计中心。",
           "highlights": [
-            "完整内联 90 个模块（~434 KB），零 GitHub 运行期代码加载",
-            "保留全部视频/漫画/评论/回复/账号/片单功能",
-            "支持识别旧版 2.1.0-test.1 自动备份并覆盖升级",
-            "独立目录 hiker://files/tiankong/Hanime1/main.js，与正式版同名可互切"
+            "官方 Han1mePlus PNG 图标 + 10 枚本地 96x96 玫红 PNG 导航图标，彻底消除远程 GitHub SVG 加载依赖",
+            "同步 Han1mePlus 完整筛选词库：10 类型 / 10 排序 / 9 时长 / 7 时间段 / 7 大类 235+ 官方标签（支持多选与宽泛/精确匹配切换）",
+            "新增 6 个月新番预告月历切换、首页快捷导航栏、本地搜索历史与热门标签直达",
+            "新增「观影统计与本地片库」子页面（无需登录即可本地收藏、稍后再看、统计最常看 TOP10 标签）与默认画质偏好（1080P/720P/480P）",
+            "支持 4 站镜像一键切换（hanime1.me / hanime1.com / hanimeone.me / hanime169.net），完整保留账号、漫画、评论与 Cloudflare 验证能力"
           ],
-          "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/hanime1/assets/hanime1_official.svg"
+          "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/hanime1/assets/v2/logo.png"
         }
       ]
     },
