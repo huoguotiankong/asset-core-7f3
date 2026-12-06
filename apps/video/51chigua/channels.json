@@ -3,7 +3,7 @@
   "id": "51chigua",
   "name": "51吃瓜",
   "versionPolicy": "tiankong-two-channel-v1",
-  "updatedAt": "2026-12-05 23:42",
+  "updatedAt": "2026-12-06 17:52",
   "channels": [
     {
       "channel": "stable",
@@ -35,22 +35,23 @@
       "label": "测试版",
       "id": "51chigua-test",
       "name": "51吃瓜",
-      "version": "0.2.0-test.1",
-      "baseVersion": "0.1.0",
-      "build": 10201,
-      "displayVersion": "测试版 0.2.0-test.1 · Tiankong 本地优先",
-      "path": "apps/video/51chigua/51chigua_local_test_0_2_0_test_1.txt",
+      "version": "0.3.0-test.1",
+      "baseVersion": "0.1.1-test.5",
+      "build": 10301,
+      "displayVersion": "Test 0.3.0-test.1 · Build 10301",
+      "path": "apps/video/51chigua/51chigua_local_test_v030_t1.txt",
       "mode": "local",
-      "updatedAt": "2026-12-05",
+      "updatedAt": "2026-12-06",
       "recommended": false,
-      "desc": "Tiankong 本地优先迁移测试版：程序代码打包至 hiker://files/tiankong/51吃瓜/main.js，日常启动不依赖 GitHub，与正式版同名可直接覆盖升级或回退。",
+      "desc": "51吃瓜 V0.3.0-test.1（Build 10301）：基于最新 Test5 封面协议全面重写，彻底修复首页封面与二级页误抓广告GIF/表情包问题（仅提取 .post-content 正文实拍原图并支持全屏连看），内置 7 枚本地高清 PNG 图标与 28 个官方分类、原生 HLS 视频与无限翻页真实评论。",
       "highlights": [
-        "本地优先零 GitHub 启动",
-        "独立目录 hiker://files/tiankong/51吃瓜/",
-        "与正式版同名可互相覆盖升级/回退",
-        "保留既有用户数据与设置"
+        "合入 Test5 BlogPosting + [a-z]-bg-loader-url 封面协议 + 纯 Java AES-128-CBC 解密，彻底修复列表封面破图",
+        "二级详情页严格限定 .post-content 作用域，提取 [a-z]-image-loader-url 实拍原图，彻底过滤广告 GIF、表情包与主题图标，支持 pics:// 全屏图集连看",
+        "内置 7 枚 96x96 本地落盘 PNG 图标（零 GitHub 依赖、100% Glide 兼容）与全新西瓜红 Tiankong UI",
+        "完整收录 28 个官方分组分类、原生 DPlayer HLS 播放、/comments/<id>.json 无限翻页评论（含楼中楼回复）",
+        "仅更新测试版通道，正式版 Stable 0.1.0 保持不动"
       ],
-      "icon": "https://51cg1.com/favicon.ico"
+      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/51chigua/assets/v3/logo.png"
     }
   ]
 }
