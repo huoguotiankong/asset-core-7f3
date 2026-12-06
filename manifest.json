@@ -701,9 +701,9 @@
     {
       "id": "txvlog",
       "name": "糖心Vlog",
-      "version": "Test 1.0.0-test.2",
+      "version": "Stable 1.0.0",
       "desc": "完整保留毛玻璃大轮播 Hero、抖音式竖屏 Vlog 播放器与女优/排行/暗网/社区/写真/短剧全套精美 UI，本地优先零 GitHub 依赖并彻底修复全站视频多线路播放。",
-      "path": "apps/video/txvlog/txvlog_local_test_v100_t2.txt",
+      "path": "apps/video/txvlog/txvlog_local_v100.txt",
       "entryType": "channel-group",
       "channelsPath": "apps/video/txvlog/channels.json",
       "category": "video",
@@ -727,5 +727,5 @@
       "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/txvlog/assets/v1/logo.png"
     }
   ],
-  "updatedAt": "2026-12-07 00:01"
+  "updatedAt": "2026-12-07 00:12"
 }
