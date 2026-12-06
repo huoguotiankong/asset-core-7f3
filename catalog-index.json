@@ -1,17 +1,17 @@
 {
   "schema": 2,
-  "sourceCommit": "03a18ed36b1601a1d72f46413ca4736c5798a3f0",
+  "sourceCommit": "18bb1b21ff8629519f017f8479f49ef8e8a1ed84",
   "sourceMode": "public-actions",
   "revision": "202609152300",
-  "updated": "2026-12-06 18:00",
-  "indexUpdatedAt": "2026-12-06 18:00",
-  "manifestSha256": "76335a491f01b1051fe0508c44bcdac36a1e654cf026f0af3edc90c676c5dbe8",
+  "updated": "2026-12-06 18:03",
+  "indexUpdatedAt": "2026-12-06 18:03",
+  "manifestSha256": "5097e5f70212cb9d536cf7bb1d127c57ef1674b64aab0fc70a6f07d3a0215e46",
   "channelCount": 22,
   "manifest": {
     "schema": 8,
     "revision": "202609152300",
     "name": "天空的海阔云仓库",
-    "updated": "2026-12-06 18:00",
+    "updated": "2026-12-06 18:03",
     "taxonomy": {
       "categories": [
         {
@@ -476,7 +476,7 @@
       {
         "id": "51chigua",
         "name": "51吃瓜",
-        "version": "Stable 0.1.0 / Test 0.3.0-test.2",
+        "version": "Stable 0.1.0 / Test 0.3.0-test.3",
         "desc": "Stable 0.1.0 / Build10106 已晋级；保留图片解密、图文详情、HLS 播放、评论楼中楼、搜索、分类、本地收藏和历史。",
         "path": "apps/video/51chigua/51chigua_remote_stable_v1_b10106.txt",
         "entryType": "channel-group",
@@ -800,7 +800,7 @@
       "id": "51chigua",
       "name": "51吃瓜",
       "versionPolicy": "tiankong-two-channel-v1",
-      "updatedAt": "2026-12-06 18:00",
+      "updatedAt": "2026-12-06 18:03",
       "channels": [
         {
           "channel": "stable",
@@ -832,15 +832,15 @@
           "label": "测试版",
           "id": "51chigua-test",
           "name": "51吃瓜",
-          "version": "0.3.0-test.2",
-          "baseVersion": "0.3.0-test.1",
-          "build": 10302,
-          "displayVersion": "Test 0.3.0-test.2 · Build 10302",
-          "path": "apps/video/51chigua/51chigua_local_test_v030_t2.txt",
+          "version": "0.3.0-test.3",
+          "baseVersion": "0.3.0-test.2",
+          "build": 10303,
+          "displayVersion": "Test 0.3.0-test.3 · Build 10303",
+          "path": "apps/video/51chigua/51chigua_local_test_v030_t3.txt",
           "mode": "local",
           "updatedAt": "2026-12-06",
           "recommended": false,
-          "desc": "51吃瓜 V0.3.0-test.2（Build 10302）：修复点击「立即播放现场视频」无反应的问题（为带鉴权参数的 HLS 播放直链补充 #isVideo=true# 标记，并兼容 <video>/<source> 兜底）。",
+          "desc": "51吃瓜 V0.3.0-test.3（Build 10303）：修复“立即播放现场视频”白字白底看不见的问题（改用高对比西瓜红文字）、精简三栏“原网页”按钮不截断、净化正文末尾的51吃瓜最新地址/APP/QQ群推广段落与实体乱码。",
           "highlights": [
             "合入 Test5 BlogPosting + [a-z]-bg-loader-url 封面协议 + 纯 Java AES-128-CBC 解密，彻底修复列表封面破图",
             "二级详情页严格限定 .post-content 作用域，提取 [a-z]-image-loader-url 实拍原图，彻底过滤广告 GIF、表情包与主题图标，支持 pics:// 全屏图集连看",
