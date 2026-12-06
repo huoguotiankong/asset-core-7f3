@@ -1,11 +1,11 @@
 {
   "schema": 2,
-  "sourceCommit": "282522d7929e2a74dad79762bdc3e220582486db",
+  "sourceCommit": "099013c0f4a4aa1d5f36bbb1b05395cefe92fb26",
   "sourceMode": "public-actions",
   "revision": "202609152300",
   "updated": "2026-12-06 19:03",
-  "indexUpdatedAt": "2026-12-07 00:17",
-  "manifestSha256": "aa070175b1ed43f259728e6f7f58df6ae01e400ad078677f3e9f2401a58b59d1",
+  "indexUpdatedAt": "2026-12-07 00:26",
+  "manifestSha256": "411bc47b9f335f8a6f65cad4f1fcebae4b3e05f9fb07ccd9c2469a83de67e1df",
   "channelCount": 24,
   "manifest": {
     "schema": 8,
@@ -738,9 +738,9 @@
       {
         "id": "oneapp",
         "name": "ONE一个",
-        "version": "Test 1.0.0-test.1",
+        "version": "Test 1.0.0-test.2",
         "desc": "结合一个APP杂志UI与v2.5全能引擎：日更/发现/图集/写真/漫画/原生专辑/多线路MP4视频点播与评论二级回复，零GitHub依赖。",
-        "path": "apps/video/oneapp/oneapp_local_test_v100_t1.txt",
+        "path": "apps/video/oneapp/oneapp_local_test_v100_t2.txt",
         "entryType": "channel-group",
         "channelsPath": "apps/video/oneapp/channels.json",
         "category": "video",
@@ -765,7 +765,7 @@
         "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/oneapp/assets/v1/logo.png"
       }
     ],
-    "updatedAt": "2026-12-07 00:17"
+    "updatedAt": "2026-12-07 00:26"
   },
   "channels": {
     "apps/tools/rule-repo/channels.json": {
@@ -1507,21 +1507,21 @@
       "id": "oneapp",
       "name": "ONE一个",
       "versionPolicy": "tiankong-two-channel-v1",
-      "updatedAt": "2026-12-07 00:17",
+      "updatedAt": "2026-12-07 00:26",
       "channels": [
         {
           "channel": "test",
           "label": "测试版",
           "id": "oneapp-test",
           "name": "ONE一个",
-          "version": "1.0.0-test.1",
-          "build": 10001,
-          "displayVersion": "测试版 1.0.0-test.1 · Build 10001 · 杂志UI+v2.5全能版",
-          "path": "apps/video/oneapp/oneapp_local_test_v100_t1.txt",
+          "version": "1.0.0-test.2",
+          "build": 10002,
+          "displayVersion": "测试版 1.0.0-test.2 · Build 10002 · 修复 Rhino AES & POST 编码",
+          "path": "apps/video/oneapp/oneapp_local_test_v100_t2.txt",
           "mode": "local",
           "updatedAt": "2026-12-07",
           "recommended": true,
-          "desc": "结合「一个APP」高颜值杂志 UI 与「ONE一个全能书源」v2.5 AES-128-CBC 引擎：9 域名种子自动鉴权、加密图床自动替换为明文原图、多线路高清 MP4/HLS 直连播放、日更杂志流+日期切换、发现（图集/图文/阅读/影视/电台/写真/漫画/原生专辑）、点播（最新/热门/ONE直播/日本/国产/欧美）与评论二级回复。",
+          "desc": "修复 test.1 在海阔 Rhino 引擎中未加 Packages.javax/android 前缀及 POST 缺 rejectCoding:true 导致所有接口返回空内容的问题。",
           "highlights": [
             "保留原版高颜值日更杂志流与往期日期切换，替换外部图床图标为本地 96x96 晴空蓝/樱花粉 PNG 图标",
             "内置 9 API 种子池 + AES-128-CBC 自动鉴权与 401 自动续期，加密图床自动替换为明文原图",
