@@ -1,17 +1,17 @@
 {
   "schema": 2,
-  "sourceCommit": "18bb1b21ff8629519f017f8479f49ef8e8a1ed84",
+  "sourceCommit": "0b99010f56c00abb1b78994c41a120386b2a9efd",
   "sourceMode": "public-actions",
   "revision": "202609152300",
-  "updated": "2026-12-06 18:03",
-  "indexUpdatedAt": "2026-12-06 18:03",
-  "manifestSha256": "5097e5f70212cb9d536cf7bb1d127c57ef1674b64aab0fc70a6f07d3a0215e46",
+  "updated": "2026-12-06 18:06",
+  "indexUpdatedAt": "2026-12-06 18:06",
+  "manifestSha256": "f6d28b7ce2ca8f53e5c3bfe8592c9dbefa1fda010df7e7ae9bbc58bcd40aba34",
   "channelCount": 22,
   "manifest": {
     "schema": 8,
     "revision": "202609152300",
     "name": "天空的海阔云仓库",
-    "updated": "2026-12-06 18:03",
+    "updated": "2026-12-06 18:06",
     "taxonomy": {
       "categories": [
         {
@@ -476,9 +476,9 @@
       {
         "id": "51chigua",
         "name": "51吃瓜",
-        "version": "Stable 0.1.0 / Test 0.3.0-test.3",
-        "desc": "Stable 0.1.0 / Build10106 已晋级；保留图片解密、图文详情、HLS 播放、评论楼中楼、搜索、分类、本地收藏和历史。",
-        "path": "apps/video/51chigua/51chigua_remote_stable_v1_b10106.txt",
+        "version": "Stable 0.3.0",
+        "desc": "51吃瓜 V0.3.0 正式版（Build 10304）：本地优先零广告纯图阅读，AES 封面解密、原生 HLS 视频播放、28 个官方分类、本地 PNG 图标与无限翻页真实评论。",
+        "path": "apps/video/51chigua/51chigua_local_v030.txt",
         "entryType": "channel-group",
         "channelsPath": "apps/video/51chigua/channels.json",
         "category": "video",
@@ -494,7 +494,7 @@
           "版本",
           "界面"
         ],
-        "mode": "remote",
+        "mode": "local",
         "updatedAt": "2026-12-06",
         "sort": 58,
         "featured": true,
@@ -800,32 +800,30 @@
       "id": "51chigua",
       "name": "51吃瓜",
       "versionPolicy": "tiankong-two-channel-v1",
-      "updatedAt": "2026-12-06 18:03",
+      "updatedAt": "2026-12-06 18:06",
       "channels": [
         {
           "channel": "stable",
           "label": "正式版",
           "id": "51chigua",
           "name": "51吃瓜",
-          "version": "0.1.0",
-          "build": 10106,
-          "displayVersion": "Stable 0.1.0 · Build 10106",
-          "path": "apps/video/51chigua/51chigua_remote_stable_v1_b10106.txt",
-          "mode": "remote",
-          "updatedAt": "2026-08-23",
+          "version": "0.3.0",
+          "baseVersion": "0.3.0-test.3",
+          "targetVersion": "0.3.0",
+          "build": 10304,
+          "displayVersion": "Stable 0.3.0 · Build 10304",
+          "path": "apps/video/51chigua/51chigua_local_v030.txt",
+          "mode": "local",
+          "updatedAt": "2026-12-06",
           "recommended": true,
-          "desc": "首个正式版，由已实机验证的 Test5 原样晋级。保留加密封面、图文详情、DPlayer/HLS 播放、真实评论 JSON、官方评论头像、独立搜索、分类中心、本地收藏和历史。",
+          "desc": "51吃瓜 V0.3.0 正式版（Build 10304）：经真机验收晋级。Tiankong 本地优先架构，完整修复首页加密封面、二级页纯正文实拍图集（零广告GIF/表情包，支持全屏连看）、高对比原生 HLS 视频播放、7 枚本地 PNG 图标、28 个官方分类与无限翻页真实评论。",
           "highlights": [
-            "Test5 原样晋级，无业务逻辑变化",
-            "加密封面与正文图片解密",
-            "DPlayer/HLS 原生播放",
-            "/comments/<postId>.json 真实评论",
-            "评论统一 51CG 官方头像",
-            "独立搜索页",
-            "分类中心与快捷分类",
-            "本地收藏与历史"
+            "BlogPosting + [a-z]-bg-loader-url 精确封面匹配 + 纯 Java AES-128-CBC 解密",
+            "二级详情页严格提取 .post-content 实拍原图，彻底净化广告 GIF、表情包与推广段落，支持 pics:// 全屏连看",
+            "高对比度原生 DPlayer HLS 视频播放 + /comments/<id>.json 无限翻页评论（含楼中楼回复）",
+            "7 枚 96x96 本地落盘 PNG 图标、28 个官方分组分类、零 GitHub 运行期依赖"
           ],
-          "icon": "https://51cg1.com/favicon.ico"
+          "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/51chigua/assets/v3/logo.png"
         },
         {
           "channel": "test",
