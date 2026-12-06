@@ -1,10 +1,10 @@
 {
   "schema": 2,
-  "sourceCommit": "4bdbd22a8dc6afa188244036c170f1b7fda2f9be",
+  "sourceCommit": "4df13255e7cdc3d2eceee3cdacd80be0d9475803",
   "sourceMode": "public-actions",
   "revision": "202609152300",
   "updated": "2026-12-06 19:03",
-  "indexUpdatedAt": "2026-12-06 21:33",
+  "indexUpdatedAt": "2026-12-06 21:45",
   "manifestSha256": "524728652483fb435dda950660aacaac630b3f063585c81fb1cff51486c520ce",
   "channelCount": 22,
   "manifest": {
@@ -1567,30 +1567,29 @@
       "id": "xchina",
       "name": "小黄书",
       "versionPolicy": "tiankong-two-channel-v1",
-      "updatedAt": "2026-12-06 21:33",
+      "updatedAt": "2026-12-06 21:45",
       "channels": [
         {
           "channel": "test",
           "label": "测试版",
           "id": "xchina-test",
           "name": "小黄书",
-          "version": "1.0.0-test.4",
-          "build": 10004,
-          "displayVersion": "Test 1.0.0-test.4 · Build 10004",
-          "path": "apps/video/xchina/xchina_local_test_v100_t4.txt",
+          "version": "1.0.0-test.5",
+          "build": 10005,
+          "displayVersion": "Test 1.0.0-test.5 · Build 10005",
+          "path": "apps/video/xchina/xchina_local_test_v100_t5.txt",
           "mode": "local",
           "updatedAt": "2026-12-06",
           "recommended": true,
-          "desc": "小黄书 V1.0.0-test.4（Build 10004）：修复套图/自拍 403 空白图并支持配套 MP4 短视频；重构小说目录页、56章正文阅读器、有声版 MP3 与阅读进度；优化视频 HLS 极速起播（预解析 master->index 写入本地 cache_play.m3u8）；修复「我的」页顶部卡片重叠。",
+          "desc": "小黄书 V1.0.0-test.5（Build 10005）：修复模特主页进入的老/高清套图（/photos2/ 等多目录路径）显示 0 张图问题，并按当前图集 ID 精准过滤底部相关推荐缩略图。",
           "highlights": [
-            "修复套图与业余自拍封面/详情空白：仅为 img.xchina01.com 智能附加 Accept: image/* 请求头，r2/upload 保持明文直连，并新增套图配套 MP4 短视频播放",
-            "彻底重构小说板块：支持书目封面与元数据、56+ 章节分组目录、完整正文阅读器、有声小说 MP3 收听、自动记忆阅读进度及上一章/下一章切换",
-            "视频首次起播提速：点击播放时通过暖连接预解析 master.m3u8 -> index.m3u8 并补全 AES 密钥绝对地址，写入本地 cache_play.m3u8 直连首帧",
-            "修复「我的」页顶部文字与图标重叠，改用 icon_1_left_pic 清晰排版",
+            "支持 /photos/、/photos2/、/amateurs/ 等全部图床分目录路径，彻底修复模特主页套图「未解析到正文图片」问题",
+            "按当前图集 ID 精准提取本套图实拍原图，避免混入页面底部相关推荐封面",
+            "保留套图 Accept: image/* 请求头、配套短视频 MP4、小说完整章节+有声版 MP3、视频 HLS 本地 cache_play.m3u8 极速起播及我的页清晰排版",
             "仅发布测试版通道，等待真机验收"
           ],
           "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/xchina/assets/v1/logo.png",
-          "baseVersion": "1.0.0-test.3"
+          "baseVersion": "1.0.0-test.4"
         }
       ]
     },
