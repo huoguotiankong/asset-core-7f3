@@ -2,7 +2,7 @@
   "schema": 8,
   "revision": "202609152300",
   "name": "天空的海阔云仓库",
-  "updated": "2026-12-06 17:52",
+  "updated": "2026-12-06 18:00",
   "taxonomy": {
     "categories": [
       {
@@ -467,7 +467,7 @@
     {
       "id": "51chigua",
       "name": "51吃瓜",
-      "version": "Stable 0.1.0 / Test 0.3.0-test.1",
+      "version": "Stable 0.1.0 / Test 0.3.0-test.2",
       "desc": "Stable 0.1.0 / Build10106 已晋级；保留图片解密、图文详情、HLS 播放、评论楼中楼、搜索、分类、本地收藏和历史。",
       "path": "apps/video/51chigua/51chigua_remote_stable_v1_b10106.txt",
       "entryType": "channel-group",
