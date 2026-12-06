@@ -1,17 +1,17 @@
 {
   "schema": 2,
-  "sourceCommit": "f33fa64f9a87c014bf0ab7845a382d5d1a34631d",
+  "sourceCommit": "31b966eedf0ccd67baf7686c5799bf7aff99572c",
   "sourceMode": "public-actions",
   "revision": "202609152300",
-  "updated": "2026-12-06 18:52",
-  "indexUpdatedAt": "2026-12-06 18:52",
-  "manifestSha256": "b5d61a63c0273aeaccaa6a86d149032fb218196a15ac271fb5606234878ce052",
+  "updated": "2026-12-06 19:03",
+  "indexUpdatedAt": "2026-12-06 19:03",
+  "manifestSha256": "524728652483fb435dda950660aacaac630b3f063585c81fb1cff51486c520ce",
   "channelCount": 22,
   "manifest": {
     "schema": 8,
     "revision": "202609152300",
     "name": "天空的海阔云仓库",
-    "updated": "2026-12-06 18:52",
+    "updated": "2026-12-06 19:03",
     "taxonomy": {
       "categories": [
         {
@@ -682,9 +682,9 @@
       {
         "id": "xchina",
         "name": "小黄书",
-        "version": "Test 1.0.0-test.2",
+        "version": "Test 1.0.0-test.3",
         "desc": "小黄书 V1.0.0-test.1（Build 10001）：从头重写的本地优先全能版，完整覆盖视频/套图/漫画/小说/模特五大板块，本地 PNG 图标、全页翻页与一键 Cloudflare 验证。",
-        "path": "apps/video/xchina/xchina_local_test_v100_t2.txt",
+        "path": "apps/video/xchina/xchina_local_test_v100_t3.txt",
         "entryType": "channel-group",
         "category": "video",
         "categoryName": "视频",
@@ -1567,21 +1567,21 @@
       "id": "xchina",
       "name": "小黄书",
       "versionPolicy": "tiankong-two-channel-v1",
-      "updatedAt": "2026-12-06 18:52",
+      "updatedAt": "2026-12-06 19:03",
       "channels": [
         {
           "channel": "test",
           "label": "测试版",
           "id": "xchina-test",
           "name": "小黄书",
-          "version": "1.0.0-test.2",
-          "build": 10002,
-          "displayVersion": "Test 1.0.0-test.2 · Build 10002",
-          "path": "apps/video/xchina/xchina_local_test_v100_t2.txt",
+          "version": "1.0.0-test.3",
+          "build": 10003,
+          "displayVersion": "Test 1.0.0-test.3 · Build 10003",
+          "path": "apps/video/xchina/xchina_local_test_v100_t3.txt",
           "mode": "local",
           "updatedAt": "2026-12-06",
           "recommended": true,
-          "desc": "小黄书 V1.0.0-test.2（Build 10002）：修复浏览器免验证但小程序触发人机验证的问题（补齐夸克/Chrome 完整浏览器头、新增 xchina001.ink 备用镜像、内置 fetchCodeByWebView 无感内核回退与首页 .html 精确路径）。",
+          "desc": "小黄书 V1.0.0-test.3（Build 10003）：彻底适配新版免 CF 镜像 xchina01.com！解决视频/分类空白、封面不显示（移除破坏 Glide 的 @headers=，改用纯明文 WebP/JPG）及漫画误抓广告图问题，直连 720p HLS 正片播放并实时同步 68+ 官方分类。",
           "highlights": [
             "彻底移除旧版 Test9~Test19 补丁叠床，单文件纯净本地闭包（零 GitHub 运行期依赖）",
             "完整五大板块：视频（直连 + 嗅探 + 原网页三兜底）、套图/自拍（pics:// 全屏连看 + 3 种图片请求头一键切换）、漫画（litu100.xyz）、小说（纯净阅读器）、模特（代表作预览 + 全部作品翻页 + 本地关注）",
@@ -1590,7 +1590,7 @@
             "仅发布测试版通道，等待真机验收"
           ],
           "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/xchina/assets/v1/logo.png",
-          "baseVersion": "1.0.0-test.1"
+          "baseVersion": "1.0.0-test.2"
         }
       ]
     },
