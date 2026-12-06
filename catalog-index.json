@@ -1,17 +1,17 @@
 {
   "schema": 2,
-  "sourceCommit": "4322bae32d21f3eedf411a36abe2623b1b6db4e0",
+  "sourceCommit": "1279a2e859a4ef677cd78a3aac3e2fa23febb6ce",
   "sourceMode": "public-actions",
   "revision": "202609152300",
-  "updated": "2026-12-05 23:42",
-  "indexUpdatedAt": "2026-12-06 11:25",
-  "manifestSha256": "65d6e77c4e1652fab65b263d749a66a5e9b0d6067c7ca3d3837f113d2cac3544",
-  "channelCount": 21,
+  "updated": "2026-12-06 16:40",
+  "indexUpdatedAt": "2026-12-06 16:40",
+  "manifestSha256": "b0b30815de8b798f237b6d192fb35af605557aef69146da747405a3dc63e8094",
+  "channelCount": 22,
   "manifest": {
     "schema": 8,
     "revision": "202609152300",
     "name": "天空的海阔云仓库",
-    "updated": "2026-12-05 23:42",
+    "updated": "2026-12-06 16:40",
     "taxonomy": {
       "categories": [
         {
@@ -148,6 +148,35 @@
         "sort": 10,
         "featured": true,
         "icon": "https://d3rorc0p4i1kyz.cloudfront.net/assets/sites/4/logo/195feebd61ee417086f0287acde8671a.png"
+      },
+      {
+        "id": "huangguo",
+        "name": "黄果短剧",
+        "version": "Test 2.0.0-test.1",
+        "desc": "黄果短剧 V2.0.0-test.1（Build 20001）：全面适配新版 V2 官网与本地优先运行，修复封面 XOR 解密与选集播放，完整还原首页、片库、榜单、专题、今日更新、标签与搜索。",
+        "path": "apps/video/huangguo/huangguo_local_test_v200_t1.txt",
+        "entryType": "channel-group",
+        "channelsPath": "apps/video/huangguo/channels.json",
+        "category": "video",
+        "categoryName": "视频",
+        "subCategory": "短剧",
+        "tags": [
+          "测试",
+          "本地",
+          "短剧",
+          "专题",
+          "搜索",
+          "收藏",
+          "历史",
+          "标签",
+          "界面",
+          "版本"
+        ],
+        "mode": "local",
+        "updatedAt": "2026-12-06",
+        "sort": 11,
+        "featured": true,
+        "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/huangguo/assets/v1/logo.svg"
       },
       {
         "id": "mdai",
@@ -1056,6 +1085,40 @@
             "新增设置内「封面图片线路切换」与 7 条最新备用域名自动探测"
           ],
           "icon": "https://d3rorc0p4i1kyz.cloudfront.net/assets/sites/4/logo/195feebd61ee417086f0287acde8671a.png"
+        }
+      ]
+    },
+    "apps/video/huangguo/channels.json": {
+      "schema": 4,
+      "id": "huangguo",
+      "name": "黄果短剧",
+      "versionPolicy": "test-first-v1",
+      "updatedAt": "2026-12-06 16:40",
+      "channels": [
+        {
+          "channel": "test",
+          "label": "测试版",
+          "id": "huangguo-test",
+          "name": "黄果短剧",
+          "version": "2.0.0-test.1",
+          "baseVersion": "0.1.0-test.5",
+          "targetVersion": "2.0.0",
+          "build": 20001,
+          "displayVersion": "Test 2.0.0-test.1 · Build 20001",
+          "path": "apps/video/huangguo/huangguo_local_test_v200_t1.txt",
+          "mode": "local",
+          "updatedAt": "2026-12-06",
+          "recommended": true,
+          "desc": "黄果短剧 V2.0.0-test.1（Build 20001）：全面适配新版 V2 官网并完成本地优先重构，修复封面解密与选集列表失效，完整还原首页推荐、片库、榜单、专题、今日更新、标签与搜索，全新芒果金视觉设计。",
+          "highlights": [
+            "纯 Java XOR-100（2019ysapp7527）封面解密，彻底修复新版官网详情页及列表封面破图",
+            "全新 V2 详情与选集解析：清晰标识免费集与金币试看集，支持选集分段与正倒序切换",
+            "直连新版 /h5/m3u8/ 播放链路并自动携带 Referer 与官网登录 Cookie",
+            "完整还原官网全部板块：精选首页（Hero+5频道）、片库（最新/最热/原创）、三大榜单、8大专题、今日更新、标签探索与站内搜索",
+            "全新芒果金 Tiankong UI，全部图标本地 SVG 内联，零 GitHub 运行期依赖",
+            "仅发布测试版通道，等待真机验收"
+          ],
+          "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/huangguo/assets/v1/logo.svg"
         }
       ]
     },
