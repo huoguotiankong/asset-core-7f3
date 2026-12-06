@@ -278,10 +278,11 @@
         "界面"
       ],
       "mode": "remote",
-      "updatedAt": "2026-08-23",
+      "updatedAt": "2026-12-06",
       "sort": 41,
       "featured": false,
-      "icon": "https://cdn.jsdelivr.net/gh/huoguotiankong/asset-core-7f3@main/apps/tools/rule-repo/assets/acfun.svg"
+      "icon": "https://cdn.jsdelivr.net/gh/huoguotiankong/asset-core-7f3@main/apps/tools/rule-repo/assets/acfun.svg",
+      "channelsPath": "apps/video/acfun/channels_web.json"
     },
     {
       "id": "tangtoutiao",
@@ -669,5 +670,5 @@
       "channelsPath": "apps/video/xchina/channels.json"
     }
   ],
-  "updatedAt": "2026-12-06 01:04"
+  "updatedAt": "2026-12-06 11:18"
 }
