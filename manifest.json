@@ -2,7 +2,7 @@
   "schema": 8,
   "revision": "202609152300",
   "name": "天空的海阔云仓库",
-  "updated": "2026-12-06 18:52",
+  "updated": "2026-12-06 19:03",
   "taxonomy": {
     "categories": [
       {
@@ -673,9 +673,9 @@
     {
       "id": "xchina",
       "name": "小黄书",
-      "version": "Test 1.0.0-test.2",
+      "version": "Test 1.0.0-test.3",
       "desc": "小黄书 V1.0.0-test.1（Build 10001）：从头重写的本地优先全能版，完整覆盖视频/套图/漫画/小说/模特五大板块，本地 PNG 图标、全页翻页与一键 Cloudflare 验证。",
-      "path": "apps/video/xchina/xchina_local_test_v100_t2.txt",
+      "path": "apps/video/xchina/xchina_local_test_v100_t3.txt",
       "entryType": "channel-group",
       "category": "video",
       "categoryName": "视频",
