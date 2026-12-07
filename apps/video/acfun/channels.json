@@ -3,7 +3,7 @@
   "id": "acfun",
   "name": "ACFun",
   "versionPolicy": "tiankong-two-channel-v1",
-  "updatedAt": "2026-12-05 23:42",
+  "updatedAt": "2026-12-07 20:04",
   "channels": [
     {
       "channel": "stable",
@@ -30,22 +30,22 @@
       "label": "测试版",
       "id": "acfun-test",
       "name": "ACFun",
-      "version": "0.6.0-test.1",
+      "version": "2.0.0-test.1",
       "baseVersion": "0.4.9",
-      "build": 6001,
-      "displayVersion": "测试版 0.6.0-test.1 · Tiankong 本地优先",
-      "path": "apps/video/acfun/acfun_local_test_0_6_0_test_1.txt",
+      "build": 20001,
+      "displayVersion": "测试版 2.0.0-test.1 · Build 20001 · 全新重写",
+      "path": "apps/video/acfun/acfun_local_test_v200_t1.txt",
       "mode": "local",
-      "updatedAt": "2026-12-05",
+      "updatedAt": "2026-12-07",
       "recommended": false,
-      "desc": "Tiankong 本地优先迁移测试版：程序代码打包至 hiker://files/tiankong/ACFun/main.js，日常启动不依赖 GitHub，与正式版同名可直接覆盖升级或回退。",
+      "desc": "基于 ACFun 2.0.0 APK 协议从头重写：CloudFront 实时线路自动发现、全新 /api/v2/m3u8/play 本地 HLS 极速播放、XOR-100 图片与小说解码、8 枚本地 PNG 图标樱花红全新 UI，零 GitHub 运行期依赖。",
       "highlights": [
-        "本地优先零 GitHub 启动",
-        "独立目录 hiker://files/tiankong/ACFun/",
-        "与正式版同名可互相覆盖升级/回退",
-        "保留既有用户数据与设置"
+        "ACFun 2.0.0 原生协议 + CloudFront 6 线路自动容灾",
+        "全新 v2/m3u8/play 本地 HLS 极速起播",
+        "精选/里番/动漫/视频/漫画/小说/有声/社区/全站5类搜索",
+        "8 枚本地高清 PNG 图标 · 樱花红全新 UI"
       ],
-      "icon": "https://cdn.jsdelivr.net/gh/huoguotiankong/asset-core-7f3@main/apps/tools/rule-repo/assets/acfun.svg"
+      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/acfun/assets/v2/logo.png"
     }
   ]
 }

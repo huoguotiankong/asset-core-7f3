@@ -260,16 +260,16 @@
     {
       "id": "acfun",
       "name": "ACFun",
-      "version": "Stable 0.4.9 / Test 1.0.0-alpha11 / Web 1.2.0-web3",
-      "desc": "正式版、原生协议研究 Test 与网页兜底 Web 三线并存；Web3 保留海阔原生首页/分类/搜索/详情与 APP 风格 Flutter H5 终端。",
-      "path": "apps/video/acfun/acfun_remote_v5.txt",
+      "version": "Test 2.0.0-test.1",
+      "desc": "基于 ACFun 2.0.0 APK 协议从头重写：CloudFront 实时线路、全新 v2/m3u8/play 本地 HLS 极速播放、XOR-100 封面与小说解码、精选/里番/动漫/视频/漫画/小说/有声/社区与全站 5 类搜索，本地优先零 GitHub 依赖。",
+      "path": "apps/video/acfun/acfun_local_test_v200_t1.txt",
       "entryType": "channel-group",
       "channelsPath": "apps/video/acfun/channels.json",
       "category": "video",
       "categoryName": "视频",
       "subCategory": "综合视频",
       "tags": [
-        "远程",
+        "本地",
         "测试",
         "视频",
         "漫画",
@@ -280,38 +280,11 @@
         "版本",
         "界面"
       ],
-      "mode": "remote",
-      "updatedAt": "2026-12-05",
+      "mode": "local",
+      "updatedAt": "2026-12-07",
       "sort": 40,
       "featured": true,
-      "icon": "https://cdn.jsdelivr.net/gh/huoguotiankong/asset-core-7f3@main/apps/tools/rule-repo/assets/acfun.svg"
-    },
-    {
-      "id": "acfun-web",
-      "name": "ACFun·网页版",
-      "version": "Web 1.2.0-web3 · Build 11003",
-      "desc": "ACFun 网页兜底 Web3；主界面为海阔原生 UI，最终视频/漫画终端使用 APP 风格 Flutter H5。",
-      "path": "apps/video/acfun/acfun_remote_web_v120.txt",
-      "entryType": "single",
-      "category": "video",
-      "categoryName": "视频",
-      "subCategory": "综合视频",
-      "tags": [
-        "远程",
-        "视频",
-        "漫画",
-        "搜索",
-        "收藏",
-        "评论",
-        "版本",
-        "界面"
-      ],
-      "mode": "remote",
-      "updatedAt": "2026-12-06",
-      "sort": 41,
-      "featured": false,
-      "icon": "https://cdn.jsdelivr.net/gh/huoguotiankong/asset-core-7f3@main/apps/tools/rule-repo/assets/acfun.svg",
-      "channelsPath": "apps/video/acfun/channels_web.json"
+      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/acfun/assets/v2/logo.png"
     },
     {
       "id": "tangtoutiao",
@@ -756,5 +729,5 @@
       "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/oneapp/assets/v1/logo.png"
     }
   ],
-  "updatedAt": "2026-12-07 19:35"
+  "updatedAt": "2026-12-07 20:04"
 }

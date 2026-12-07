@@ -1,12 +1,12 @@
 {
   "schema": 2,
-  "sourceCommit": "dda36d1d299055ac11328b15bd08bb6fbcdee84e",
-  "sourceMode": "public-actions",
+  "sourceCommit": "",
+  "sourceMode": "worktree",
   "revision": "202609152300",
   "updated": "2026-12-06 19:03",
-  "indexUpdatedAt": "2026-12-07 19:35",
-  "manifestSha256": "479121be6db17ffcc73ed600723b5ae242224310fee56c74bfe7b06bd1345f4f",
-  "channelCount": 24,
+  "indexUpdatedAt": "2026-12-07 20:04",
+  "manifestSha256": "f870872eaa8742d58831088cb2808d2e9c56af89f8d45a803002920e9af8190d",
+  "channelCount": 23,
   "manifest": {
     "schema": 8,
     "revision": "202609152300",
@@ -269,16 +269,16 @@
       {
         "id": "acfun",
         "name": "ACFun",
-        "version": "Stable 0.4.9 / Test 1.0.0-alpha11 / Web 1.2.0-web3",
-        "desc": "正式版、原生协议研究 Test 与网页兜底 Web 三线并存；Web3 保留海阔原生首页/分类/搜索/详情与 APP 风格 Flutter H5 终端。",
-        "path": "apps/video/acfun/acfun_remote_v5.txt",
+        "version": "Test 2.0.0-test.1",
+        "desc": "基于 ACFun 2.0.0 APK 协议从头重写：CloudFront 实时线路、全新 v2/m3u8/play 本地 HLS 极速播放、XOR-100 封面与小说解码、精选/里番/动漫/视频/漫画/小说/有声/社区与全站 5 类搜索，本地优先零 GitHub 依赖。",
+        "path": "apps/video/acfun/acfun_local_test_v200_t1.txt",
         "entryType": "channel-group",
         "channelsPath": "apps/video/acfun/channels.json",
         "category": "video",
         "categoryName": "视频",
         "subCategory": "综合视频",
         "tags": [
-          "远程",
+          "本地",
           "测试",
           "视频",
           "漫画",
@@ -289,38 +289,11 @@
           "版本",
           "界面"
         ],
-        "mode": "remote",
-        "updatedAt": "2026-12-05",
+        "mode": "local",
+        "updatedAt": "2026-12-07",
         "sort": 40,
         "featured": true,
-        "icon": "https://cdn.jsdelivr.net/gh/huoguotiankong/asset-core-7f3@main/apps/tools/rule-repo/assets/acfun.svg"
-      },
-      {
-        "id": "acfun-web",
-        "name": "ACFun·网页版",
-        "version": "Web 1.2.0-web3 · Build 11003",
-        "desc": "ACFun 网页兜底 Web3；主界面为海阔原生 UI，最终视频/漫画终端使用 APP 风格 Flutter H5。",
-        "path": "apps/video/acfun/acfun_remote_web_v120.txt",
-        "entryType": "single",
-        "category": "video",
-        "categoryName": "视频",
-        "subCategory": "综合视频",
-        "tags": [
-          "远程",
-          "视频",
-          "漫画",
-          "搜索",
-          "收藏",
-          "评论",
-          "版本",
-          "界面"
-        ],
-        "mode": "remote",
-        "updatedAt": "2026-12-06",
-        "sort": 41,
-        "featured": false,
-        "icon": "https://cdn.jsdelivr.net/gh/huoguotiankong/asset-core-7f3@main/apps/tools/rule-repo/assets/acfun.svg",
-        "channelsPath": "apps/video/acfun/channels_web.json"
+        "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/acfun/assets/v2/logo.png"
       },
       {
         "id": "tangtoutiao",
@@ -765,7 +738,7 @@
         "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/oneapp/assets/v1/logo.png"
       }
     ],
-    "updatedAt": "2026-12-07 19:35"
+    "updatedAt": "2026-12-07 20:04"
   },
   "channels": {
     "apps/tools/rule-repo/channels.json": {
@@ -942,7 +915,7 @@
       "id": "acfun",
       "name": "ACFun",
       "versionPolicy": "tiankong-two-channel-v1",
-      "updatedAt": "2026-12-05 23:42",
+      "updatedAt": "2026-12-07 20:04",
       "channels": [
         {
           "channel": "stable",
@@ -969,70 +942,22 @@
           "label": "测试版",
           "id": "acfun-test",
           "name": "ACFun",
-          "version": "0.6.0-test.1",
+          "version": "2.0.0-test.1",
           "baseVersion": "0.4.9",
-          "build": 6001,
-          "displayVersion": "测试版 0.6.0-test.1 · Tiankong 本地优先",
-          "path": "apps/video/acfun/acfun_local_test_0_6_0_test_1.txt",
+          "build": 20001,
+          "displayVersion": "测试版 2.0.0-test.1 · Build 20001 · 全新重写",
+          "path": "apps/video/acfun/acfun_local_test_v200_t1.txt",
           "mode": "local",
-          "updatedAt": "2026-12-05",
+          "updatedAt": "2026-12-07",
           "recommended": false,
-          "desc": "Tiankong 本地优先迁移测试版：程序代码打包至 hiker://files/tiankong/ACFun/main.js，日常启动不依赖 GitHub，与正式版同名可直接覆盖升级或回退。",
+          "desc": "基于 ACFun 2.0.0 APK 协议从头重写：CloudFront 实时线路自动发现、全新 /api/v2/m3u8/play 本地 HLS 极速播放、XOR-100 图片与小说解码、8 枚本地 PNG 图标樱花红全新 UI，零 GitHub 运行期依赖。",
           "highlights": [
-            "本地优先零 GitHub 启动",
-            "独立目录 hiker://files/tiankong/ACFun/",
-            "与正式版同名可互相覆盖升级/回退",
-            "保留既有用户数据与设置"
+            "ACFun 2.0.0 原生协议 + CloudFront 6 线路自动容灾",
+            "全新 v2/m3u8/play 本地 HLS 极速起播",
+            "精选/里番/动漫/视频/漫画/小说/有声/社区/全站5类搜索",
+            "8 枚本地高清 PNG 图标 · 樱花红全新 UI"
           ],
-          "icon": "https://cdn.jsdelivr.net/gh/huoguotiankong/asset-core-7f3@main/apps/tools/rule-repo/assets/acfun.svg"
-        }
-      ]
-    },
-    "apps/video/acfun/channels_web.json": {
-      "schema": 4,
-      "id": "acfun-web",
-      "name": "ACFun·网页版",
-      "versionPolicy": "tiankong-two-channel-v1",
-      "updatedAt": "2026-12-06 11:18",
-      "channels": [
-        {
-          "channel": "stable",
-          "label": "正式版",
-          "id": "acfun-web",
-          "name": "ACFun·网页版",
-          "version": "1.2.0-web3",
-          "build": 11003,
-          "displayVersion": "正式版 1.2.0-web3 · Remote",
-          "path": "apps/video/acfun/acfun_remote_web_v120.txt",
-          "mode": "remote",
-          "updatedAt": "2026-08-23",
-          "recommended": true,
-          "desc": "原远程网页兜底版，完整保留可回退。",
-          "highlights": [
-            "原远程 1.2.0-web3 稳定兜底版"
-          ],
-          "icon": "https://cdn.jsdelivr.net/gh/huoguotiankong/asset-core-7f3@main/apps/tools/rule-repo/assets/acfun.svg"
-        },
-        {
-          "channel": "test",
-          "label": "测试版",
-          "id": "acfun-web-test",
-          "name": "ACFun·网页版",
-          "version": "1.3.0-test.1",
-          "build": 13001,
-          "displayVersion": "测试版 1.3.0-test.1 · Tiankong 本地优先",
-          "path": "apps/video/acfun/acfun_web_local_test_1_3_0_test_1.txt",
-          "mode": "local",
-          "updatedAt": "2026-12-06",
-          "recommended": false,
-          "desc": "完整内联 9 个 Web-Native 业务模块至 hiker://files/tiankong/ACFun·网页版/main.js，零 GitHub 运行期依赖，保留全部网页兜底播放/阅读/小说/评论/收藏功能。",
-          "highlights": [
-            "9 个模块完整内联，零 GitHub 运行期依赖",
-            "保留全部网页播放、小说阅读、评论、收藏与历史",
-            "独立目录 hiker://files/tiankong/ACFun·网页版/main.js",
-            "与正式版同名可互相覆盖升级/回退"
-          ],
-          "icon": "https://cdn.jsdelivr.net/gh/huoguotiankong/asset-core-7f3@main/apps/tools/rule-repo/assets/acfun.svg"
+          "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/acfun/assets/v2/logo.png"
         }
       ]
     },
