@@ -4,8 +4,8 @@
   "sourceMode": "worktree",
   "revision": "202609152300",
   "updated": "2026-12-06 19:03",
-  "indexUpdatedAt": "2026-12-07 21:52",
-  "manifestSha256": "bfbba12cc85df22f8b38793ebef790b412cbb3b3c335d467228ee145ed332cb0",
+  "indexUpdatedAt": "2026-12-07 22:03",
+  "manifestSha256": "18293ed2354469460f417f49c47120eede2283aac497c372de49a42a7323d1cb",
   "channelCount": 25,
   "manifest": {
     "schema": 8,
@@ -767,9 +767,9 @@
       {
         "id": "91short",
         "name": "91短视频",
-        "version": "Test 1.0.0-test.3",
+        "version": "Test 1.0.0-test.4",
         "desc": "全新 91短视频（cn1.91short.com）本地优先小程序：AES-ECB 封面解密、HLS 密钥自动绝对化本地极速播放、8 大短视频频道、7 大 AV 电影频道、女优专区与全站搜索，零 GitHub 依赖。",
-        "path": "apps/video/91short/91short_local_test_v100_t3.txt",
+        "path": "apps/video/91short/91short_local_test_v100_t4.txt",
         "entryType": "channel-group",
         "channelsPath": "apps/video/91short/channels.json",
         "category": "video",
@@ -791,7 +791,7 @@
         "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/91short/assets/v1/logo.png"
       }
     ],
-    "updatedAt": "2026-12-07 21:52"
+    "updatedAt": "2026-12-07 22:03"
   },
   "channels": {
     "apps/tools/rule-repo/channels.json": {
@@ -1019,21 +1019,21 @@
       "id": "91short",
       "name": "91短视频",
       "versionPolicy": "tiankong-two-channel-v1",
-      "updatedAt": "2026-12-07 21:52",
+      "updatedAt": "2026-12-07 22:03",
       "channels": [
         {
           "channel": "test",
           "label": "测试版",
           "id": "91short-test",
           "name": "91短视频",
-          "version": "1.0.0-test.3",
-          "build": 10003,
-          "displayVersion": "测试版 1.0.0-test.3 · Build 10003 · 全分类修复 + 短视频直接滑动刷播",
-          "path": "apps/video/91short/91short_local_test_v100_t3.txt",
+          "version": "1.0.0-test.4",
+          "build": 10004,
+          "displayVersion": "测试版 1.0.0-test.4 · Build 10004 · 还原女优头像分组 + 竖版海报",
+          "path": "apps/video/91short/91short_local_test_v100_t4.txt",
           "mode": "local",
           "updatedAt": "2026-12-07",
           "recommended": true,
-          "desc": "修复大象传媒/中文字幕/女优等含 %3D ID 与多类名卡片为空的问题；短视频列表点击直接起播并支持上下滑动连刷（8 槽位轮转缓存防切集覆盖）。",
+          "desc": "完整还原官网女优专区布局：每位女优独立圆形头像栏（点击进入女优全部作品页），下方展示三列竖版海报（不裁剪封面）。",
           "highlights": [
             "直连 cn1.91short.com 零 Cloudflare 拦截",
             "AES-128-ECB (PicWorker) 封面高清解密",
