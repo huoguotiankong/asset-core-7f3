@@ -4,8 +4,8 @@
   "sourceMode": "worktree",
   "revision": "202609152300",
   "updated": "2026-12-06 19:03",
-  "indexUpdatedAt": "2026-12-07 21:30",
-  "manifestSha256": "5416a2e6ed54b573adb22c6d154a5b68500e14353c854abbd233c5bd29bf5c8d",
+  "indexUpdatedAt": "2026-12-07 21:41",
+  "manifestSha256": "2fe3612eb2b08b4a1ac342dcbb18ba9564d2fbc2b3a1c6ea874195c0a26b32ea",
   "channelCount": 25,
   "manifest": {
     "schema": 8,
@@ -767,9 +767,9 @@
       {
         "id": "91short",
         "name": "91短视频",
-        "version": "Test 1.0.0-test.1",
+        "version": "Test 1.0.0-test.2",
         "desc": "全新 91短视频（cn1.91short.com）本地优先小程序：AES-ECB 封面解密、HLS 密钥自动绝对化本地极速播放、8 大短视频频道、7 大 AV 电影频道、女优专区与全站搜索，零 GitHub 依赖。",
-        "path": "apps/video/91short/91short_local_test_v100_t1.txt",
+        "path": "apps/video/91short/91short_local_test_v100_t2.txt",
         "entryType": "channel-group",
         "channelsPath": "apps/video/91short/channels.json",
         "category": "video",
@@ -791,7 +791,7 @@
         "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/91short/assets/v1/logo.png"
       }
     ],
-    "updatedAt": "2026-12-07 21:30"
+    "updatedAt": "2026-12-07 21:41"
   },
   "channels": {
     "apps/tools/rule-repo/channels.json": {
@@ -1019,21 +1019,21 @@
       "id": "91short",
       "name": "91短视频",
       "versionPolicy": "tiankong-two-channel-v1",
-      "updatedAt": "2026-12-07 21:30",
+      "updatedAt": "2026-12-07 21:41",
       "channels": [
         {
           "channel": "test",
           "label": "测试版",
           "id": "91short-test",
           "name": "91短视频",
-          "version": "1.0.0-test.1",
-          "build": 10001,
-          "displayVersion": "测试版 1.0.0-test.1 · Build 10001 · 全新开发",
-          "path": "apps/video/91short/91short_local_test_v100_t1.txt",
+          "version": "1.0.0-test.2",
+          "build": 10002,
+          "displayVersion": "测试版 1.0.0-test.2 · Build 10002 · 自动替换违禁词可正常导入",
+          "path": "apps/video/91short/91short_local_test_v100_t2.txt",
           "mode": "local",
           "updatedAt": "2026-12-07",
           "recommended": true,
-          "desc": "全新开发 91短视频（cn1.91short.com）本地优先小程序：AES-128-ECB 封面高清解密、HLS 相对密钥自动绝对化本地极速播放、游标无限翻页、8 大短视频频道 + 7 大 AV 电影频道 + 女优专区 + 全站搜索。",
+          "desc": "修复海阔导入违禁词拦截问题（共享构建器已自动对全部 20 个海阔违禁词插入零宽字符，后续所有小程序均自动处理）。",
           "highlights": [
             "直连 cn1.91short.com 零 Cloudflare 拦截",
             "AES-128-ECB (PicWorker) 封面高清解密",

@@ -758,9 +758,9 @@
     {
       "id": "91short",
       "name": "91短视频",
-      "version": "Test 1.0.0-test.1",
+      "version": "Test 1.0.0-test.2",
       "desc": "全新 91短视频（cn1.91short.com）本地优先小程序：AES-ECB 封面解密、HLS 密钥自动绝对化本地极速播放、8 大短视频频道、7 大 AV 电影频道、女优专区与全站搜索，零 GitHub 依赖。",
-      "path": "apps/video/91short/91short_local_test_v100_t1.txt",
+      "path": "apps/video/91short/91short_local_test_v100_t2.txt",
       "entryType": "channel-group",
       "channelsPath": "apps/video/91short/channels.json",
       "category": "video",
@@ -782,5 +782,5 @@
       "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/91short/assets/v1/logo.png"
     }
   ],
-  "updatedAt": "2026-12-07 21:30"
+  "updatedAt": "2026-12-07 21:41"
 }
