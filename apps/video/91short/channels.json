@@ -1,0 +1,30 @@
+{
+  "schema": 4,
+  "id": "91short",
+  "name": "91短视频",
+  "versionPolicy": "tiankong-two-channel-v1",
+  "updatedAt": "2026-12-07 21:30",
+  "channels": [
+    {
+      "channel": "test",
+      "label": "测试版",
+      "id": "91short-test",
+      "name": "91短视频",
+      "version": "1.0.0-test.1",
+      "build": 10001,
+      "displayVersion": "测试版 1.0.0-test.1 · Build 10001 · 全新开发",
+      "path": "apps/video/91short/91short_local_test_v100_t1.txt",
+      "mode": "local",
+      "updatedAt": "2026-12-07",
+      "recommended": true,
+      "desc": "全新开发 91短视频（cn1.91short.com）本地优先小程序：AES-128-ECB 封面高清解密、HLS 相对密钥自动绝对化本地极速播放、游标无限翻页、8 大短视频频道 + 7 大 AV 电影频道 + 女优专区 + 全站搜索。",
+      "highlights": [
+        "直连 cn1.91short.com 零 Cloudflare 拦截",
+        "AES-128-ECB (PicWorker) 封面高清解密",
+        "HLS 密钥自动补全 + 本地 cache_play.m3u8 极速起播",
+        "短视频 + AV电影 + 女优专区 + 游标无限翻页 + 全站搜索"
+      ],
+      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/91short/assets/v1/logo.png"
+    }
+  ]
+}
