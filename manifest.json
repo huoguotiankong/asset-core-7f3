@@ -1,8 +1,8 @@
 {
   "schema": 8,
-  "revision": "202612072212",
+  "revision": "202612072344",
   "name": "天空的海阔云仓库",
-  "updated": "2026-12-07 22:12",
+  "updated": "2026-12-07 23:44",
   "taxonomy": {
     "categories": [
       {
@@ -465,34 +465,6 @@
       "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/51chigua/assets/v3/logo.png"
     },
     {
-      "id": "911baoliao",
-      "name": "911爆料",
-      "version": "Test 0.1.0-test.3",
-      "desc": "Test3 使用 jsDelivr/WebRaw/Raw 多镜像回退，修复 raw GitHub 不可达造成的 Bootstrap 启动失败。",
-      "path": "apps/video/911baoliao/911baoliao_remote_test_v3_b10103.txt",
-      "entryType": "channel-group",
-      "channelsPath": "apps/video/911baoliao/channels.json",
-      "category": "video",
-      "categoryName": "视频",
-      "subCategory": "爆料资讯",
-      "tags": [
-        "远程",
-        "测试",
-        "视频",
-        "搜索",
-        "收藏",
-        "历史",
-        "分类",
-        "版本",
-        "界面"
-      ],
-      "mode": "remote",
-      "updatedAt": "2026-08-23",
-      "sort": 58.5,
-      "featured": true,
-      "icon": "https://cdn.jsdelivr.net/gh/huoguotiankong/asset-core-7f3@main/apps/video/911baoliao/assets/icon.svg?v=10103"
-    },
-    {
       "id": "xvideos",
       "name": "XVideos",
       "version": "Test 0.1.1-test.1",
@@ -522,36 +494,6 @@
       "sort": 59,
       "featured": true,
       "icon": "https://cdn.jsdelivr.net/gh/huoguotiankong/asset-core-7f3@main/apps/video/xvideos/assets/brand.svg?v=2026082528"
-    },
-    {
-      "id": "tangxincyuan",
-      "name": "溏心次元",
-      "version": "Test 0.1.0-test.5",
-      "desc": "Test5 使用原生请求 + WebView 浏览器环境双传输层应对 Cloudflare；不伪造 clearance、不破解验证码。",
-      "path": "apps/video/tangxincyuan/tangxincyuan_remote_test_v6_b10105.txt",
-      "entryType": "channel-group",
-      "channelsPath": "apps/video/tangxincyuan/channels.json",
-      "category": "video",
-      "categoryName": "视频",
-      "subCategory": "综合视频",
-      "tags": [
-        "远程",
-        "测试",
-        "视频",
-        "搜索",
-        "收藏",
-        "历史",
-        "演员",
-        "分类",
-        "多画质",
-        "版本",
-        "界面"
-      ],
-      "mode": "remote",
-      "updatedAt": "2026-12-05",
-      "sort": 59.5,
-      "featured": true,
-      "icon": "https://cdn.jsdelivr.net/gh/huoguotiankong/asset-core-7f3@main/apps/video/tangxincyuan/assets/icon.svg?v=202608235"
     },
     {
       "id": "javmenu",
@@ -611,37 +553,6 @@
       "sort": 59.7,
       "featured": true,
       "icon": "https://cdn.jsdelivr.net/gh/huoguotiankong/asset-core-7f3@main/apps/video/18av/assets/icon.svg?v=10104"
-    },
-    {
-      "id": "yeshe",
-      "name": "夜社短剧",
-      "version": "Test 0.1.0-test.6",
-      "desc": "Test6 修正分类名与媒体类型不一致：有声/写真实际按视频播放；漫画独立为图片阅读，详情取消超大预览并新增纵向 Reader；小说继续文本链。",
-      "path": "apps/video/yeshe/yeshe_remote_test_v6_b10106.txt",
-      "entryType": "channel-group",
-      "channelsPath": "apps/video/yeshe/channels.json",
-      "category": "video",
-      "categoryName": "视频",
-      "subCategory": "短剧",
-      "tags": [
-        "远程",
-        "测试",
-        "视频",
-        "短剧",
-        "搜索",
-        "收藏",
-        "历史",
-        "分类",
-        "漫画",
-        "小说",
-        "版本",
-        "界面"
-      ],
-      "mode": "remote",
-      "updatedAt": "2026-12-05",
-      "sort": 46,
-      "featured": true,
-      "icon": "https://cdn.jsdelivr.net/gh/huoguotiankong/asset-core-7f3@c5ef26fb06a13904b6ce9830a179cacdbfa8cb04/apps/video/yeshe/assets/icon_v1.svg"
     },
     {
       "id": "xchina",
@@ -710,7 +621,13 @@
       "category": "video",
       "categoryName": "视频",
       "subCategory": "综合视频",
-      "tags": ["本地", "测试", "视频", "搜索", "分类"],
+      "tags": [
+        "本地",
+        "测试",
+        "视频",
+        "搜索",
+        "分类"
+      ],
       "mode": "local",
       "updatedAt": "2026-12-07",
       "sort": 50,
@@ -800,5 +717,5 @@
       "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/91short/assets/v1/logo.png"
     }
   ],
-  "updatedAt": "2026-12-07 22:12"
+  "updatedAt": "2026-12-07 23:44"
 }

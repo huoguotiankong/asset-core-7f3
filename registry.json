@@ -411,27 +411,6 @@
       "migration": "stable-010-promoted-test5"
     },
     {
-      "id": "911baoliao",
-      "name": "911爆料",
-      "category": "video",
-      "mode": "remote-test/self-use",
-      "version": "0.1.0-test.3",
-      "build": 10103,
-      "shellVersion": "1.0.0-test.3",
-      "managerVersion": "2.0.2",
-      "manifest": "apps/video/911baoliao/manifest.json",
-      "test": "apps/video/911baoliao/test.json",
-      "channels": "apps/video/911baoliao/channels.json",
-      "rule": "apps/video/911baoliao/911baoliao_remote_test_v3_b10103.txt",
-      "bootstrap": "apps/video/911baoliao/bootstrap_test_v3_b10103.js",
-      "testVersion": "0.1.0-test.3",
-      "testBuild": 10103,
-      "testRule": "apps/video/911baoliao/911baoliao_remote_test_v3_b10103.txt",
-      "testRelease": "apps/video/911baoliao/releases/0.1.0-test.3/release.json",
-      "changelog": "apps/video/911baoliao/CHANGELOG.md",
-      "migration": "test3-jsdelivr-multimirror-transport-hotfix"
-    },
-    {
       "id": "xvideos",
       "name": "XVideos",
       "category": "video",
@@ -457,27 +436,6 @@
       "previousTestRule": "apps/video/xvideos/xvideos_remote_test_v7_b10107.txt",
       "previousTestBootstrap": "apps/video/xvideos/bootstrap_test_v7_b10107.js",
       "previousTestRelease": "apps/video/xvideos/releases/0.1.0-test.7/release.json"
-    },
-    {
-      "id": "tangxincyuan",
-      "name": "溏心次元",
-      "category": "video",
-      "mode": "remote-test/self-use",
-      "version": "0.1.0-test.5",
-      "build": 10105,
-      "shellVersion": "1.0.0-test.6",
-      "managerVersion": "cdn-direct-4.0",
-      "manifest": "apps/video/tangxincyuan/manifest.json",
-      "test": "apps/video/tangxincyuan/test.json",
-      "channels": "apps/video/tangxincyuan/channels.json",
-      "rule": "apps/video/tangxincyuan/tangxincyuan_remote_test_v6_b10105.txt",
-      "bootstrap": "apps/video/tangxincyuan/bootstrap_test_v5_b10105.js",
-      "testVersion": "0.1.0-test.5",
-      "testBuild": 10105,
-      "testRule": "apps/video/tangxincyuan/tangxincyuan_remote_test_v6_b10105.txt",
-      "testRelease": "apps/video/tangxincyuan/releases/0.1.0-test.5/release.json",
-      "changelog": "apps/video/tangxincyuan/CHANGELOG.md",
-      "migration": "test5-browser-source-transport-fallback"
     },
     {
       "id": "javmenu",
@@ -543,27 +501,6 @@
       "migration": "test19-page-origin-image-referer"
     },
     {
-      "id": "yeshe",
-      "name": "夜社短剧",
-      "category": "video",
-      "mode": "remote-test/self-use",
-      "version": "0.1.0-test.6",
-      "build": 10106,
-      "shellVersion": "1.0.0-test.6",
-      "managerVersion": "2.0.4",
-      "manifest": "apps/video/yeshe/manifest.json",
-      "test": "apps/video/yeshe/test.json",
-      "channels": "apps/video/yeshe/channels.json",
-      "rule": "apps/video/yeshe/yeshe_remote_test_v6_b10106.txt",
-      "bootstrap": "apps/video/yeshe/bootstrap_test_v6_b10106.js",
-      "testVersion": "0.1.0-test.6",
-      "testBuild": 10106,
-      "testRule": "apps/video/yeshe/yeshe_remote_test_v6_b10106.txt",
-      "testRelease": "apps/video/yeshe/releases/0.1.0-test.6/release.json",
-      "changelog": "apps/video/yeshe/CHANGELOG.md",
-      "migration": "test6-category-media-kind-split-comic-reader"
-    },
-    {
       "id": "pikpak",
       "name": "PikPak",
       "category": "cloud",
@@ -588,5 +525,5 @@
     }
   ],
   "legacyManifest": "manifest.json",
-  "updatedAt": "2026-10-16"
+  "updatedAt": "2026-12-07"
 }
