@@ -1,5 +1,13 @@
 # 91短视频维护记录
 
+## 1.0.0 Stable / Build 10006 — 2026-12-07
+
+- 用户确认 Test.5 双列目录和点击进入作品列表实机正常，并明确要求发布正式版。
+- 从 `1.0.0-test.5` 原样晋级；仅业务核心 VERSION/BUILD 改为 1.0.0/10006，逆向替换后与已验证 Test.5 字节完全一致。其他业务逻辑不改。
+- 正式版固定核心提交 `ec68022447026e38a8af1a2e1a02ae4c2a002d2d`；UTF-8 长度 41847；SHA-256 `e8db1758ac1612d78201b391e4bddb2ebf1a82d6b2cc69c13110b41701b7649b`。正式安装规则 `91short_local_v100.txt`，同名覆盖，保留原本地目录、用户数据及备份逻辑。
+- 发布检查：Test.5 指纹匹配、正式核心语法及版本、业务代码一致性、安装规则语法/版本/页面边界、通道路径通过。用户验收的是 Test.5；正式版安装器覆盖更新尚待实机确认。
+- 正式分发以现有 schema-4 channels.json 与 manifest.json 为准；保留 Test.5 和更早版本文件，不改其他程序；后续 Test 基于此 Stable。
+
 ## 1.0.0-test.5 / Build 10005 — 2026-12-07
 
 - 基线：`1.0.0-test.4` / Build 10004，本地安装；正式仓库 `asset-core-7f3@main`。未发现独立 release.json、Stable/Candidate 或既有 CHANGELOG；本地版以 channels.json、安装规则与版本化 main.js 为事实源。

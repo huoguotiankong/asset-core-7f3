@@ -3,8 +3,28 @@
   "id": "91short",
   "name": "91短视频",
   "versionPolicy": "tiankong-two-channel-v1",
-  "updatedAt": "2026-12-07",
+  "updatedAt": "2026-12-07 22:12",
   "channels": [
+    {
+      "channel": "stable",
+      "label": "正式版",
+      "id": "91short",
+      "name": "91短视频",
+      "version": "1.0.0",
+      "build": 10006,
+      "displayVersion": "Stable 1.0.0 · Build 10006 · 本地优先正式版",
+      "path": "apps/video/91short/91short_local_v100.txt",
+      "mode": "local",
+      "updatedAt": "2026-12-07",
+      "recommended": true,
+      "desc": "经用户实机确认，1.0.0-test.5 晋级正式版；保留原业务功能和本地安装机制。",
+      "highlights": [
+        "正式版 1.0.0 · Build 10006",
+        "双列圆形头像目录经用户确认正常",
+        "保留其他已实现功能和本地优先架构"
+      ],
+      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/91short/assets/v1/logo.png"
+    },
     {
       "channel": "test",
       "label": "测试版",
@@ -16,8 +36,8 @@
       "path": "apps/video/91short/91short_local_test_v100_t5.txt",
       "mode": "local",
       "updatedAt": "2026-12-07",
-      "recommended": true,
-      "desc": "仅调整女优目录为双列圆形头像和名称布局，保留已有详情页与其他功能；待实机验证。",
+      "recommended": false,
+      "desc": "Test.5 已由用户确认正常，作为正式版晋级基线与历史回退入口保留。",
       "highlights": [
         "双列圆形头像目录，移除目录中的作品海报",
         "同一容器多条记录解析与去重",
