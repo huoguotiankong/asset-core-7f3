@@ -1,11 +1,11 @@
 {
   "schema": 2,
-  "sourceCommit": "1a76afab4f9cc8838a7dcf3469377b5963c2faeb",
+  "sourceCommit": "dda36d1d299055ac11328b15bd08bb6fbcdee84e",
   "sourceMode": "public-actions",
   "revision": "202609152300",
   "updated": "2026-12-06 19:03",
-  "indexUpdatedAt": "2026-12-07 19:20",
-  "manifestSha256": "e61a18436b5435476cf86290ffb567bde6e1bc243d8f3077d872e25516e5afd3",
+  "indexUpdatedAt": "2026-12-07 19:35",
+  "manifestSha256": "479121be6db17ffcc73ed600723b5ae242224310fee56c74bfe7b06bd1345f4f",
   "channelCount": 24,
   "manifest": {
     "schema": 8,
@@ -738,9 +738,9 @@
       {
         "id": "oneapp",
         "name": "ONE一个",
-        "version": "Test 1.0.0-test.4",
+        "version": "Test 1.0.0-test.5",
         "desc": "结合一个APP杂志UI与v2.5全能引擎：日更/发现/图集/写真/漫画/原生专辑/多线路MP4视频点播与评论二级回复，零GitHub依赖。",
-        "path": "apps/video/oneapp/oneapp_local_test_v100_t4.txt",
+        "path": "apps/video/oneapp/oneapp_local_test_v100_t5.txt",
         "entryType": "channel-group",
         "channelsPath": "apps/video/oneapp/channels.json",
         "category": "video",
@@ -765,7 +765,7 @@
         "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/oneapp/assets/v1/logo.png"
       }
     ],
-    "updatedAt": "2026-12-07 19:20"
+    "updatedAt": "2026-12-07 19:35"
   },
   "channels": {
     "apps/tools/rule-repo/channels.json": {
@@ -1507,21 +1507,21 @@
       "id": "oneapp",
       "name": "ONE一个",
       "versionPolicy": "tiankong-two-channel-v1",
-      "updatedAt": "2026-12-07 19:20",
+      "updatedAt": "2026-12-07 19:35",
       "channels": [
         {
           "channel": "test",
           "label": "测试版",
           "id": "oneapp-test",
           "name": "ONE一个",
-          "version": "1.0.0-test.4",
-          "build": 10004,
-          "displayVersion": "测试版 1.0.0-test.4 · Build 10004 · 端侧实时测活选线播放",
-          "path": "apps/video/oneapp/oneapp_local_test_v100_t4.txt",
+          "version": "1.0.0-test.5",
+          "build": 10005,
+          "displayVersion": "测试版 1.0.0-test.5 · Build 10005 · 纯明文直连MP4 + 书源同款网页播放器",
+          "path": "apps/video/oneapp/oneapp_local_test_v100_t5.txt",
           "mode": "local",
           "updatedAt": "2026-12-07",
           "recommended": true,
-          "desc": "修复 test.3 在国内直连网络下盲选 vd.qmq85ps.com 导致播不出来的问题：点击播放时在手机端实时 Range 探测全部视频 CDN 节点，自动锁定首个 200/206 可达节点并缓存，同时保留播放器内多线路秒切。",
+          "desc": "彻底弃用「一个APP」不兼容海阔原生播放器的 JSON 多线壳与 okhttp UA，改为直接返回纯明文直连 MP4（线路1/线路2端侧测活直出 #isVideo=true#），并同步内置「🌐 网页播放器（书源同款）」HTML5 多线播放器兜底！",
           "highlights": [
             "保留原版高颜值日更杂志流与往期日期切换，替换外部图床图标为本地 96x96 晴空蓝/樱花粉 PNG 图标",
             "内置 9 API 种子池 + AES-128-CBC 自动鉴权与 401 自动续期，加密图床自动替换为明文原图",
