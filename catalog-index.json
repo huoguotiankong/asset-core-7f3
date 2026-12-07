@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "sourceCommit": "",
-  "sourceMode": "worktree",
+  "sourceCommit": "4039cec396b9c9ec6bce2ef0c5a7676489803c32",
+  "sourceMode": "public-actions",
   "revision": "202609152300",
   "updated": "2026-12-06 19:03",
   "indexUpdatedAt": "2026-12-07 22:03",
@@ -1019,26 +1019,25 @@
       "id": "91short",
       "name": "91短视频",
       "versionPolicy": "tiankong-two-channel-v1",
-      "updatedAt": "2026-12-07 22:03",
+      "updatedAt": "2026-12-07",
       "channels": [
         {
           "channel": "test",
           "label": "测试版",
           "id": "91short-test",
           "name": "91短视频",
-          "version": "1.0.0-test.4",
-          "build": 10004,
-          "displayVersion": "测试版 1.0.0-test.4 · Build 10004 · 还原女优头像分组 + 竖版海报",
-          "path": "apps/video/91short/91short_local_test_v100_t4.txt",
+          "version": "1.0.0-test.5",
+          "build": 10005,
+          "displayVersion": "测试版 1.0.0-test.5 · Build 10005 · 双列头像目录",
+          "path": "apps/video/91short/91short_local_test_v100_t5.txt",
           "mode": "local",
           "updatedAt": "2026-12-07",
           "recommended": true,
-          "desc": "完整还原官网女优专区布局：每位女优独立圆形头像栏（点击进入女优全部作品页），下方展示三列竖版海报（不裁剪封面）。",
+          "desc": "仅调整女优目录为双列圆形头像和名称布局，保留已有详情页与其他功能；待实机验证。",
           "highlights": [
-            "直连 cn1.91short.com 零 Cloudflare 拦截",
-            "AES-128-ECB (PicWorker) 封面高清解密",
-            "HLS 密钥自动补全 + 本地 cache_play.m3u8 极速起播",
-            "短视频 + AV电影 + 女优专区 + 游标无限翻页 + 全站搜索"
+            "双列圆形头像目录，移除目录中的作品海报",
+            "同一容器多条记录解析与去重",
+            "保留其他模块及本地安装方式"
           ],
           "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/91short/assets/v1/logo.png"
         }
