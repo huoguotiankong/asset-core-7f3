@@ -260,9 +260,9 @@
     {
       "id": "acfun",
       "name": "ACFun",
-      "version": "Test 2.0.0-test.1",
+      "version": "Test 2.0.0-test.2",
       "desc": "基于 ACFun 2.0.0 APK 协议从头重写：CloudFront 实时线路、全新 v2/m3u8/play 本地 HLS 极速播放、XOR-100 封面与小说解码、精选/里番/动漫/视频/漫画/小说/有声/社区与全站 5 类搜索，本地优先零 GitHub 依赖。",
-      "path": "apps/video/acfun/acfun_local_test_v200_t1.txt",
+      "path": "apps/video/acfun/acfun_local_test_v200_t2.txt",
       "entryType": "channel-group",
       "channelsPath": "apps/video/acfun/channels.json",
       "category": "video",
@@ -729,5 +729,5 @@
       "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/oneapp/assets/v1/logo.png"
     }
   ],
-  "updatedAt": "2026-12-07 20:04"
+  "updatedAt": "2026-12-07 20:46"
 }
