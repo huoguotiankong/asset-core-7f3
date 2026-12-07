@@ -729,9 +729,9 @@
     {
       "id": "oneapp",
       "name": "ONE一个",
-      "version": "Test 1.0.0-test.2",
+      "version": "Test 1.0.0-test.3",
       "desc": "结合一个APP杂志UI与v2.5全能引擎：日更/发现/图集/写真/漫画/原生专辑/多线路MP4视频点播与评论二级回复，零GitHub依赖。",
-      "path": "apps/video/oneapp/oneapp_local_test_v100_t2.txt",
+      "path": "apps/video/oneapp/oneapp_local_test_v100_t3.txt",
       "entryType": "channel-group",
       "channelsPath": "apps/video/oneapp/channels.json",
       "category": "video",
@@ -756,5 +756,5 @@
       "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/oneapp/assets/v1/logo.png"
     }
   ],
-  "updatedAt": "2026-12-07 00:26"
+  "updatedAt": "2026-12-07 19:10"
 }
