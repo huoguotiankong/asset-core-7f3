@@ -1,12 +1,12 @@
 {
   "schema": 2,
-  "sourceCommit": "1e8e6993186624754e970083fe6b672a8e2c843c",
+  "sourceCommit": "26f1f39b9bdbec6fc26b2e1d6d1f357cef0791c2",
   "sourceMode": "public-actions",
   "revision": "202612072212",
   "updated": "2026-12-07 22:12",
-  "indexUpdatedAt": "2026-12-07 22:12",
-  "manifestSha256": "edce6a4247f01e85d7a4a06fa6be2d9b38f56d51f98fe87848756f526f811145",
-  "channelCount": 25,
+  "indexUpdatedAt": "2026-12-07 23:06",
+  "manifestSha256": "2285298fae950e2654cc8e4fe2887c7a11a1c19b893714b46a9948c196e560ae",
+  "channelCount": 26,
   "manifest": {
     "schema": 8,
     "revision": "202612072212",
@@ -707,6 +707,30 @@
         "sort": 47,
         "featured": true,
         "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/txvlog/assets/v1/logo.png"
+      },
+      {
+        "id": "missav",
+        "name": "MissAV",
+        "version": "Test 1.0.0-test.1",
+        "desc": "仅测试版，暂无正式版。参考附件界面，提供分类、搜索、分页和详情；业务及播放依赖网站，尚待真机验收。",
+        "path": "apps/video/missav/missav_local_test_v100_t1.txt",
+        "entryType": "channel-group",
+        "channelsPath": "apps/video/missav/channels.json",
+        "category": "video",
+        "categoryName": "视频",
+        "subCategory": "综合视频",
+        "tags": [
+          "本地",
+          "测试",
+          "视频",
+          "搜索",
+          "分类"
+        ],
+        "mode": "local",
+        "updatedAt": "2026-12-07",
+        "sort": 50,
+        "featured": false,
+        "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/javmenu/assets/missav.svg"
       },
       {
         "id": "oneapp",
@@ -1524,6 +1548,34 @@
             "保留既有收藏与观看历史，仅更新测试版通道，正式版 Stable 2.8.0 保持不动"
           ],
           "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/mdai/assets/v3/logo.png"
+        }
+      ]
+    },
+    "apps/video/missav/channels.json": {
+      "schema": 4,
+      "id": "missav",
+      "name": "MissAV",
+      "versionPolicy": "tiankong-two-channel-v1",
+      "updatedAt": "2026-12-07 23:06",
+      "channels": [
+        {
+          "channel": "test",
+          "label": "测试版",
+          "id": "missav-test",
+          "name": "MissAV",
+          "version": "1.0.0-test.1",
+          "build": 10001,
+          "displayVersion": "测试版 1.0.0-test.1 · Build 10001",
+          "path": "apps/video/missav/missav_local_test_v100_t1.txt",
+          "mode": "local",
+          "updatedAt": "2026-12-07",
+          "recommended": false,
+          "desc": "仅测试版，暂无正式版。参考附件界面，提供视频分类、搜索、分页和详情；业务访问与播放依赖网站，尚待真机验收。",
+          "highlights": [
+            "本地安装核心，运行时不从 GitHub 下载程序；业务页面、图片和播放仍需网络",
+            "横向分类、双列卡片、搜索和详情，按公开页面解析；不执行网站脚本",
+            "模拟及静态页面解析已检查，海阔宿主加载和实际播放尚未验证"
+          ]
         }
       ]
     },
