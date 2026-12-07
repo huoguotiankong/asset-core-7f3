@@ -1,17 +1,17 @@
 {
   "schema": 2,
-  "sourceCommit": "4039cec396b9c9ec6bce2ef0c5a7676489803c32",
+  "sourceCommit": "1e8e6993186624754e970083fe6b672a8e2c843c",
   "sourceMode": "public-actions",
-  "revision": "202609152300",
-  "updated": "2026-12-06 19:03",
-  "indexUpdatedAt": "2026-12-07 22:03",
-  "manifestSha256": "18293ed2354469460f417f49c47120eede2283aac497c372de49a42a7323d1cb",
+  "revision": "202612072212",
+  "updated": "2026-12-07 22:12",
+  "indexUpdatedAt": "2026-12-07 22:12",
+  "manifestSha256": "edce6a4247f01e85d7a4a06fa6be2d9b38f56d51f98fe87848756f526f811145",
   "channelCount": 25,
   "manifest": {
     "schema": 8,
-    "revision": "202609152300",
+    "revision": "202612072212",
     "name": "天空的海阔云仓库",
-    "updated": "2026-12-06 19:03",
+    "updated": "2026-12-07 22:12",
     "taxonomy": {
       "categories": [
         {
@@ -767,9 +767,9 @@
       {
         "id": "91short",
         "name": "91短视频",
-        "version": "Test 1.0.0-test.4",
-        "desc": "全新 91短视频（cn1.91short.com）本地优先小程序：AES-ECB 封面解密、HLS 密钥自动绝对化本地极速播放、8 大短视频频道、7 大 AV 电影频道、女优专区与全站搜索，零 GitHub 依赖。",
-        "path": "apps/video/91short/91short_local_test_v100_t4.txt",
+        "version": "Stable 1.0.0",
+        "desc": "91短视频 V1.0.0 正式版（Build 10006）：基于实机验证通过的 Test.5，本地优先运行，保留现有功能。",
+        "path": "apps/video/91short/91short_local_v100.txt",
         "entryType": "channel-group",
         "channelsPath": "apps/video/91short/channels.json",
         "category": "video",
@@ -791,7 +791,7 @@
         "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/91short/assets/v1/logo.png"
       }
     ],
-    "updatedAt": "2026-12-07 22:03"
+    "updatedAt": "2026-12-07 22:12"
   },
   "channels": {
     "apps/tools/rule-repo/channels.json": {
@@ -1019,8 +1019,28 @@
       "id": "91short",
       "name": "91短视频",
       "versionPolicy": "tiankong-two-channel-v1",
-      "updatedAt": "2026-12-07",
+      "updatedAt": "2026-12-07 22:12",
       "channels": [
+        {
+          "channel": "stable",
+          "label": "正式版",
+          "id": "91short",
+          "name": "91短视频",
+          "version": "1.0.0",
+          "build": 10006,
+          "displayVersion": "Stable 1.0.0 · Build 10006 · 本地优先正式版",
+          "path": "apps/video/91short/91short_local_v100.txt",
+          "mode": "local",
+          "updatedAt": "2026-12-07",
+          "recommended": true,
+          "desc": "经用户实机确认，1.0.0-test.5 晋级正式版；保留原业务功能和本地安装机制。",
+          "highlights": [
+            "正式版 1.0.0 · Build 10006",
+            "双列圆形头像目录经用户确认正常",
+            "保留其他已实现功能和本地优先架构"
+          ],
+          "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/91short/assets/v1/logo.png"
+        },
         {
           "channel": "test",
           "label": "测试版",
@@ -1032,8 +1052,8 @@
           "path": "apps/video/91short/91short_local_test_v100_t5.txt",
           "mode": "local",
           "updatedAt": "2026-12-07",
-          "recommended": true,
-          "desc": "仅调整女优目录为双列圆形头像和名称布局，保留已有详情页与其他功能；待实机验证。",
+          "recommended": false,
+          "desc": "Test.5 已由用户确认正常，作为正式版晋级基线与历史回退入口保留。",
           "highlights": [
             "双列圆形头像目录，移除目录中的作品海报",
             "同一容器多条记录解析与去重",
