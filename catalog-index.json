@@ -4,9 +4,9 @@
   "sourceMode": "worktree",
   "revision": "202609152300",
   "updated": "2026-12-06 19:03",
-  "indexUpdatedAt": "2026-12-07 20:58",
-  "manifestSha256": "34d77e87379f88b6e09f7a22fd46895abe35aba47b4f02ccc32c37d7b72f617c",
-  "channelCount": 23,
+  "indexUpdatedAt": "2026-12-07 21:07",
+  "manifestSha256": "b1da270b0e198f7768a0f492f33834e23f6661492283d3009f2a4fddc7577d44",
+  "channelCount": 24,
   "manifest": {
     "schema": 8,
     "revision": "202609152300",
@@ -736,9 +736,36 @@
         "sort": 48,
         "featured": true,
         "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/oneapp/assets/v1/logo.png"
+      },
+      {
+        "id": "91hub",
+        "name": "91Hub",
+        "version": "Test 1.0.0-test.1",
+        "desc": "全新 91Hub（91hubw.com）本地优先小程序：AES-CBC 封面/配图解密、本地 HLS 极速播放、27 大视频分类、岛国AV、短视频、吃瓜爆料、小说阅读与全站搜索，零 GitHub 依赖。",
+        "path": "apps/video/91hub/91hub_local_test_v100_t1.txt",
+        "entryType": "channel-group",
+        "channelsPath": "apps/video/91hub/channels.json",
+        "category": "video",
+        "categoryName": "视频",
+        "subCategory": "综合视频",
+        "tags": [
+          "本地",
+          "测试",
+          "视频",
+          "搜索",
+          "收藏",
+          "标签",
+          "小说",
+          "界面"
+        ],
+        "mode": "local",
+        "updatedAt": "2026-12-07",
+        "sort": 49,
+        "featured": true,
+        "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/91hub/assets/v1/logo.png"
       }
     ],
-    "updatedAt": "2026-12-07 20:58"
+    "updatedAt": "2026-12-07 21:07"
   },
   "channels": {
     "apps/tools/rule-repo/channels.json": {
@@ -907,6 +934,36 @@
             "独立目录 hiker://files/tiankong/911爆料/main.js"
           ],
           "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNTYgMjU2Ij48cmVjdCB3aWR0aD0iMjU2IiBoZWlnaHQ9IjI1NiIgcng9IjU2IiBmaWxsPSIjMTcxOTFmIi8+PHBhdGggZD0iTTU1IDcwaDE0NnYxMTZINTV6IiBmaWxsPSIjMjQyODMyIi8+PHBhdGggZD0iTTc2IDkyaDEwNHYxOEg3NnptMCAzNGg4MHYxOEg3NnptMCAzNGg5NHYxOEg3NnoiIGZpbGw9IiNmNWY2ZjgiLz48Y2lyY2xlIGN4PSIxOTMiIGN5PSI2NCIgcj0iMzEiIGZpbGw9IiNlNTM5MzUiLz48cGF0aCBkPSJNMTg3IDQ1aDEydjI1aC0xMnptMCAzMmgxMnYxMmgtMTJ6IiBmaWxsPSIjZmZmIi8+PC9zdmc+"
+        }
+      ]
+    },
+    "apps/video/91hub/channels.json": {
+      "schema": 4,
+      "id": "91hub",
+      "name": "91Hub",
+      "versionPolicy": "tiankong-two-channel-v1",
+      "updatedAt": "2026-12-07 21:07",
+      "channels": [
+        {
+          "channel": "test",
+          "label": "测试版",
+          "id": "91hub-test",
+          "name": "91Hub",
+          "version": "1.0.0-test.1",
+          "build": 10001,
+          "displayVersion": "测试版 1.0.0-test.1 · Build 10001 · 全新开发",
+          "path": "apps/video/91hub/91hub_local_test_v100_t1.txt",
+          "mode": "local",
+          "updatedAt": "2026-12-07",
+          "recommended": true,
+          "desc": "全新开发 91Hub（91hubw.com）本地优先小程序：AES-128-CBC 封面与吃瓜配图解密、Dean Edwards Packer 解包直连本地 HLS 极速播放、27 大分类/岛国AV/短视频/吃瓜爆料/小说阅读器与全站搜索。",
+          "highlights": [
+            "直连 91hubw.com 零 Cloudflare 拦截",
+            "AES-128-CBC 封面与吃瓜配图高清解密",
+            "本地 cache_play.m3u8 极速 HLS 起播",
+            "27 大分类 + 岛国AV + 短视频 + 吃瓜 + 小说 + 全站搜索"
+          ],
+          "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/91hub/assets/v1/logo.png"
         }
       ]
     },
