@@ -731,9 +731,9 @@
     {
       "id": "91hub",
       "name": "91Hub",
-      "version": "Test 1.0.0-test.1",
+      "version": "Test 1.0.0-test.2",
       "desc": "全新 91Hub（91hubw.com）本地优先小程序：AES-CBC 封面/配图解密、本地 HLS 极速播放、27 大视频分类、岛国AV、短视频、吃瓜爆料、小说阅读与全站搜索，零 GitHub 依赖。",
-      "path": "apps/video/91hub/91hub_local_test_v100_t1.txt",
+      "path": "apps/video/91hub/91hub_local_test_v100_t2.txt",
       "entryType": "channel-group",
       "channelsPath": "apps/video/91hub/channels.json",
       "category": "video",
@@ -756,5 +756,5 @@
       "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/91hub/assets/v1/logo.png"
     }
   ],
-  "updatedAt": "2026-12-07 21:07"
+  "updatedAt": "2026-12-07 21:17"
 }
