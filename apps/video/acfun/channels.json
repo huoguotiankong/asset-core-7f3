@@ -3,27 +3,28 @@
   "id": "acfun",
   "name": "ACFun",
   "versionPolicy": "tiankong-two-channel-v1",
-  "updatedAt": "2026-12-07 20:46",
+  "updatedAt": "2026-12-07 20:58",
   "channels": [
     {
       "channel": "stable",
       "label": "正式版",
       "id": "acfun",
       "name": "ACFun",
-      "version": "0.4.9",
-      "build": 149,
-      "displayVersion": "Stable 0.4.9 · Build 149 · Shell 5.11.3",
-      "path": "apps/video/acfun/acfun_remote_v5.txt",
-      "mode": "remote",
-      "updatedAt": "2026-08-21",
+      "version": "2.0.0",
+      "build": 20003,
+      "displayVersion": "Stable 2.0.0 · Build 20003 · Tiankong 本地优先正式版",
+      "path": "apps/video/acfun/acfun_local_v200.txt",
+      "mode": "local",
+      "updatedAt": "2026-12-07",
       "recommended": true,
-      "desc": "当前实机可用正式基线；继续冻结。",
+      "desc": "经用户真机验收同意由 2.0.0-test.2 晋级正式版：ACFun 2.0.0 原生协议、CloudFront 6 线路容灾、v2/m3u8/play 本地 HLS 极速播放、XOR-100 封面/漫画/小说解码、樱花红全新 UI，零 GitHub 运行期依赖。",
       "highlights": [
-        "真实 Build149",
-        "当前正式恢复基线",
-        "本轮不修改 Stable"
+        "正式版 2.0.0 · Build 20003",
+        "CloudFront 6 线路自动容灾 + v2 HLS 极速播放",
+        "精选/里番/动漫/视频/漫画(全屏连看)/小说/有声/社区/全站搜索",
+        "8 枚本地 PNG 图标 · 零 GitHub 运行期依赖"
       ],
-      "icon": "https://cdn.jsdelivr.net/gh/huoguotiankong/asset-core-7f3@main/apps/tools/rule-repo/assets/acfun.svg"
+      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/acfun/assets/v2/logo.png"
     },
     {
       "channel": "test",
