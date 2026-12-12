@@ -1,8 +1,8 @@
 {
   "schema": 8,
-  "revision": "202612072344",
+  "revision": "202612121217",
   "name": "天空的海阔云仓库",
-  "updated": "2026-12-07 23:44",
+  "updated": "2026-12-12 12:17",
   "taxonomy": {
     "categories": [
       {
@@ -613,9 +613,9 @@
     {
       "id": "missav",
       "name": "MissAV",
-      "version": "Test 1.0.0-test.1",
-      "desc": "仅测试版，暂无正式版。参考附件界面，提供分类、搜索、分页和详情；业务及播放依赖网站，尚待真机验收。",
-      "path": "apps/video/missav/missav_local_test_v100_t1.txt",
+      "version": "Test 1.1.0-test.1",
+      "desc": "仅测试版。重做发现、新片、收藏与最近浏览，支持演员搜索和多画质播放。需联网，待真机验收。",
+      "path": "apps/video/missav/missav_local_test_v110_t1.txt",
       "entryType": "channel-group",
       "channelsPath": "apps/video/missav/channels.json",
       "category": "video",
@@ -629,10 +629,10 @@
         "分类"
       ],
       "mode": "local",
-      "updatedAt": "2026-12-07",
+      "updatedAt": "2026-12-12",
       "sort": 50,
       "featured": false,
-      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/javmenu/assets/missav.svg"
+      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/missav/assets/v110/logo.png"
     },
     {
       "id": "oneapp",
@@ -717,5 +717,5 @@
       "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/91short/assets/v1/logo.png"
     }
   ],
-  "updatedAt": "2026-12-07 23:44"
+  "updatedAt": "2026-12-12 12:17"
 }
