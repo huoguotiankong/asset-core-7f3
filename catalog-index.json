@@ -1,17 +1,17 @@
 {
   "schema": 2,
-  "sourceCommit": "da76357194c4fbc2bdadf38af0a25b44090e9d22",
+  "sourceCommit": "65577b5b2198b69ac53631bd185155633bdf265d",
   "sourceMode": "public-actions",
-  "revision": "202612072344",
-  "updated": "2026-12-07 23:44",
-  "indexUpdatedAt": "2026-12-07 23:44",
-  "manifestSha256": "00b82f0416ef7ce982d7a3918387c19762c42ceaab98f885be9b9aa97f20d9a1",
+  "revision": "202612121217",
+  "updated": "2026-12-12 12:17",
+  "indexUpdatedAt": "2026-12-12 12:17",
+  "manifestSha256": "f1490046ce403832c2e7d858a8cda9eec493fa3f0971df055dfb5c16a13b8de0",
   "channelCount": 23,
   "manifest": {
     "schema": 8,
-    "revision": "202612072344",
+    "revision": "202612121217",
     "name": "天空的海阔云仓库",
-    "updated": "2026-12-07 23:44",
+    "updated": "2026-12-12 12:17",
     "taxonomy": {
       "categories": [
         {
@@ -622,9 +622,9 @@
       {
         "id": "missav",
         "name": "MissAV",
-        "version": "Test 1.0.0-test.1",
-        "desc": "仅测试版，暂无正式版。参考附件界面，提供分类、搜索、分页和详情；业务及播放依赖网站，尚待真机验收。",
-        "path": "apps/video/missav/missav_local_test_v100_t1.txt",
+        "version": "Test 1.1.0-test.1",
+        "desc": "仅测试版。重做发现、新片、收藏与最近浏览，支持演员搜索和多画质播放。需联网，待真机验收。",
+        "path": "apps/video/missav/missav_local_test_v110_t1.txt",
         "entryType": "channel-group",
         "channelsPath": "apps/video/missav/channels.json",
         "category": "video",
@@ -638,10 +638,10 @@
           "分类"
         ],
         "mode": "local",
-        "updatedAt": "2026-12-07",
+        "updatedAt": "2026-12-12",
         "sort": 50,
         "featured": false,
-        "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/javmenu/assets/missav.svg"
+        "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/missav/assets/v110/logo.png"
       },
       {
         "id": "oneapp",
@@ -726,7 +726,7 @@
         "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/91short/assets/v1/logo.png"
       }
     ],
-    "updatedAt": "2026-12-07 23:44"
+    "updatedAt": "2026-12-12 12:17"
   },
   "channels": {
     "apps/tools/rule-repo/channels.json": {
@@ -1437,25 +1437,25 @@
       "id": "missav",
       "name": "MissAV",
       "versionPolicy": "tiankong-two-channel-v1",
-      "updatedAt": "2026-12-07 23:06",
+      "updatedAt": "2026-12-12 12:17",
       "channels": [
         {
           "channel": "test",
           "label": "测试版",
           "id": "missav-test",
           "name": "MissAV",
-          "version": "1.0.0-test.1",
-          "build": 10001,
-          "displayVersion": "测试版 1.0.0-test.1 · Build 10001",
-          "path": "apps/video/missav/missav_local_test_v100_t1.txt",
+          "version": "1.1.0-test.1",
+          "build": 11001,
+          "displayVersion": "测试版 1.1.0-test.1 · Build 11001",
+          "path": "apps/video/missav/missav_local_test_v110_t1.txt",
           "mode": "local",
-          "updatedAt": "2026-12-07",
+          "updatedAt": "2026-12-12",
           "recommended": false,
-          "desc": "仅测试版，暂无正式版。参考附件界面，提供视频分类、搜索、分页和详情；业务访问与播放依赖网站，尚待真机验收。",
+          "desc": "仅测试版。重做发现、新片、收藏与最近浏览，支持演员搜索和多画质播放。需联网，待真机验收。",
           "highlights": [
-            "本地安装核心，运行时不从 GitHub 下载程序；业务页面、图片和播放仍需网络",
-            "横向分类、双列卡片、搜索和详情，按公开页面解析；不执行网站脚本",
-            "模拟及静态页面解析已检查，海阔宿主加载和实际播放尚未验证"
+            "四格导航、双列时长与番号、本地收藏和会话浏览记录",
+            "详情直达播放，按影片提供自动与固定画质，地址失效可重新解析",
+            "已检查公开 HLS 清单，海阔起播、拖动及升级待真机验证"
           ]
         }
       ]
