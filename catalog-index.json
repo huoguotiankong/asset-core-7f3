@@ -1,17 +1,17 @@
 {
   "schema": 2,
-  "sourceCommit": "65577b5b2198b69ac53631bd185155633bdf265d",
+  "sourceCommit": "1af04169ec5caa76d9825f369c7d26a471b99053",
   "sourceMode": "public-actions",
-  "revision": "202612121217",
-  "updated": "2026-12-12 12:17",
-  "indexUpdatedAt": "2026-12-12 12:17",
-  "manifestSha256": "f1490046ce403832c2e7d858a8cda9eec493fa3f0971df055dfb5c16a13b8de0",
+  "revision": "202612121238",
+  "updated": "2026-12-12 12:38",
+  "indexUpdatedAt": "2026-12-12 12:38",
+  "manifestSha256": "e935067483fe05a27670dfaa8e99a93d75bfe674be8e032b69d09fe32885f4ce",
   "channelCount": 23,
   "manifest": {
     "schema": 8,
-    "revision": "202612121217",
+    "revision": "202612121238",
     "name": "天空的海阔云仓库",
-    "updated": "2026-12-12 12:17",
+    "updated": "2026-12-12 12:38",
     "taxonomy": {
       "categories": [
         {
@@ -622,9 +622,9 @@
       {
         "id": "missav",
         "name": "MissAV",
-        "version": "Test 1.1.0-test.1",
-        "desc": "仅测试版。重做发现、新片、收藏与最近浏览，支持演员搜索和多画质播放。需联网，待真机验收。",
-        "path": "apps/video/missav/missav_local_test_v110_t1.txt",
+        "version": "Test 1.2.0-test.1",
+        "desc": "仅测试版。新增片库、演员关注、动态筛选、长按快捷操作、首选画质与播放器选线，待真机验收。",
+        "path": "apps/video/missav/missav_local_test_v120_t1.txt",
         "entryType": "channel-group",
         "channelsPath": "apps/video/missav/channels.json",
         "category": "video",
@@ -726,7 +726,7 @@
         "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/91short/assets/v1/logo.png"
       }
     ],
-    "updatedAt": "2026-12-12 12:17"
+    "updatedAt": "2026-12-12 12:38"
   },
   "channels": {
     "apps/tools/rule-repo/channels.json": {
@@ -1437,25 +1437,25 @@
       "id": "missav",
       "name": "MissAV",
       "versionPolicy": "tiankong-two-channel-v1",
-      "updatedAt": "2026-12-12 12:17",
+      "updatedAt": "2026-12-12 12:38",
       "channels": [
         {
           "channel": "test",
           "label": "测试版",
           "id": "missav-test",
           "name": "MissAV",
-          "version": "1.1.0-test.1",
-          "build": 11001,
-          "displayVersion": "测试版 1.1.0-test.1 · Build 11001",
-          "path": "apps/video/missav/missav_local_test_v110_t1.txt",
+          "version": "1.2.0-test.1",
+          "build": 12001,
+          "displayVersion": "测试版 1.2.0-test.1 · Build 12001",
+          "path": "apps/video/missav/missav_local_test_v120_t1.txt",
           "mode": "local",
           "updatedAt": "2026-12-12",
           "recommended": false,
-          "desc": "仅测试版。重做发现、新片、收藏与最近浏览，支持演员搜索和多画质播放。需联网，待真机验收。",
+          "desc": "仅测试版。新增片库、演员关注、动态筛选、长按快捷操作、首选画质与播放器选线，待真机验收。",
           "highlights": [
-            "四格导航、双列时长与番号、本地收藏和会话浏览记录",
-            "详情直达播放，按影片提供自动与固定画质，地址失效可重新解析",
-            "已检查公开 HLS 清单，海阔起播、拖动及升级待真机验证"
+            "30 个视频分类，演员一览、排行与关注，类型、发行商和影评",
+            "动态筛选、三种列表布局、长按卡片直接播放或收藏",
+            "保留直连，增加首选画质及播放器选线，真实起播和拖动待验收"
           ]
         }
       ]
