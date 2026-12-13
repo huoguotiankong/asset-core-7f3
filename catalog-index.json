@@ -1,17 +1,17 @@
 {
   "schema": 2,
-  "sourceCommit": "c0609a531f20f17cd7101026f092855299483885",
+  "sourceCommit": "44bcd5f97c491a6764b81f27c6e9ce09c7ebe309",
   "sourceMode": "public-actions",
-  "revision": "202612131528",
-  "updated": "2026-12-13 15:28",
-  "indexUpdatedAt": "2026-12-13 15:28",
-  "manifestSha256": "241bc0d976396a91c4cc605b73c45beaea6b8d537a1f9d03630a3ce1029a5224",
+  "revision": "202612131713",
+  "updated": "2026-12-13 17:13",
+  "indexUpdatedAt": "2026-12-13 17:13",
+  "manifestSha256": "92ab7319fc78f101e959b619b7d9897466dd2065668794be666be69c260442dc",
   "channelCount": 23,
   "manifest": {
     "schema": 8,
-    "revision": "202612131528",
+    "revision": "202612131713",
     "name": "天空的海阔云仓库",
-    "updated": "2026-12-13 15:28",
+    "updated": "2026-12-13 17:13",
     "taxonomy": {
       "categories": [
         {
@@ -536,9 +536,9 @@
       {
         "id": "18av",
         "name": "18AV",
-        "version": "Test 1.0.0-test.2",
-        "desc": "调整视频卡片和写真标题解析，支持图集直连与带来源加载，按页阅读。遇确认页请在站点确认后返回重试。待真机验证。",
-        "path": "apps/video/18av/18av_local_test_v1_0_0_test_2_b20002.txt",
+        "version": "Test 1.0.0-test.3",
+        "desc": "升级默认使用 18av.mm-cg.com 中文站，避免继续请求旧镜像。保留备用线路，待真机验证。",
+        "path": "apps/video/18av/18av_local_test_v1_0_0_test_3_b20003.txt",
         "entryType": "channel-group",
         "channelsPath": "apps/video/18av/channels.json",
         "category": "video",
@@ -726,7 +726,7 @@
         "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/91short/assets/v1/logo.png"
       }
     ],
-    "updatedAt": "2026-12-13 15:28"
+    "updatedAt": "2026-12-13 17:13"
   },
   "channels": {
     "apps/tools/rule-repo/channels.json": {
@@ -787,26 +787,26 @@
       "id": "18av",
       "name": "18AV",
       "versionPolicy": "tiankong-two-channel-v1",
-      "updatedAt": "2026-12-13 15:28",
+      "updatedAt": "2026-12-13 17:13",
       "channels": [
         {
           "channel": "test",
           "label": "测试版",
           "id": "18av-test",
           "name": "18AV",
-          "version": "1.0.0-test.2",
-          "baseVersion": "1.0.0-test.1",
-          "build": 20002,
-          "displayVersion": "测试版 1.0.0-test.2 · 列表与图集修复",
-          "path": "apps/video/18av/18av_local_test_v1_0_0_test_2_b20002.txt",
+          "version": "1.0.0-test.3",
+          "baseVersion": "1.0.0-test.2",
+          "build": 20003,
+          "displayVersion": "测试版 1.0.0-test.3 · 中文主站",
+          "path": "apps/video/18av/18av_local_test_v1_0_0_test_3_b20003.txt",
           "mode": "local",
           "updatedAt": "2026-12-13",
           "recommended": true,
-          "desc": "调整视频卡片和写真标题解析，支持图集直连与带来源加载，按页阅读。遇确认页请在站点确认后返回重试。待真机验证。",
+          "desc": "升级默认使用 18av.mm-cg.com 中文站，避免继续请求旧镜像。保留备用线路，待真机验证。",
           "highlights": [
-            "识别确认页，提供重试与切换线路",
-            "兼容多种卡片和延迟封面，复用本地图标",
-            "图集补页、换书重置，支持切换图片请求方式"
+            "默认切换至中文主站",
+            "保留备用线路，刷新后仍可选主站",
+            "旧收藏链接跟随当前线路"
           ],
           "icon": "https://cdn.jsdelivr.net/gh/huoguotiankong/asset-core-7f3@main/apps/video/18av/assets/icon.svg?v=10104"
         }
