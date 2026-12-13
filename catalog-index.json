@@ -1,17 +1,17 @@
 {
   "schema": 2,
-  "sourceCommit": "df3e32f5d4f2a9830711a342abea55b7320c437f",
+  "sourceCommit": "8a2ca9e0971bb0a39871a39182b1dff71c1e9367",
   "sourceMode": "public-actions",
-  "revision": "202612132342",
-  "updated": "2026-12-13 23:42",
-  "indexUpdatedAt": "2026-12-13 23:42",
-  "manifestSha256": "19de668e552d8209561cea259eadd4debbbbfc8f13c67698cf76ad6176e50e3f",
+  "revision": "202612132352",
+  "updated": "2026-12-13 23:52",
+  "indexUpdatedAt": "2026-12-13 23:52",
+  "manifestSha256": "4da536d76400e311e65296cdb56bdf1d790450c31b4433ba327ee92ffc5b4f7c",
   "channelCount": 29,
   "manifest": {
     "schema": 8,
-    "revision": "202612132342",
+    "revision": "202612132352",
     "name": "天空的海阔云仓库",
-    "updated": "2026-12-13 23:42",
+    "updated": "2026-12-13 23:52",
     "taxonomy": {
       "categories": [
         {
@@ -855,13 +855,13 @@
       },
       {
         "name": "JAVDAY",
-        "path": "apps/video/javday/javday_local_test_v1_0_0_test_2_b10002.txt",
+        "path": "apps/video/javday/javday_local_test_v1_0_0_test_3_b10003.txt",
         "mode": "local",
         "updatedAt": "2026-12-13",
-        "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/b49c8de5bd53f3da7d05932905dbe70dc7e0e084/apps/video/javday/assets/logo.png",
-        "desc": "JAVDAY · 仅限成年人。修复正常页面被误判导致首页、搜索、分类、详情加载失败。",
+        "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/d76be9312994ba2e4774090b1ca09dbb8629a7fe/apps/video/javday/assets/logo.png",
+        "desc": "JAVDAY · 仅限成年人。修复详情页选集缺失，保留原站分集标题、小数集号和番外。",
         "id": "javday",
-        "version": "Test 1.0.0-test.2",
+        "version": "Test 1.0.0-test.3",
         "entryType": "channel-group",
         "channelsPath": "apps/video/javday/channels.json",
         "category": "video",
@@ -879,7 +879,7 @@
         "featured": false
       }
     ],
-    "updatedAt": "2026-12-13 23:42"
+    "updatedAt": "2026-12-13 23:52"
   },
   "channels": {
     "apps/tools/rule-repo/channels.json": {
@@ -1448,27 +1448,27 @@
       "id": "javday",
       "name": "JAVDAY",
       "versionPolicy": "tiankong-two-channel-v1",
-      "updatedAt": "2026-12-13 23:42",
+      "updatedAt": "2026-12-13 23:52",
       "channels": [
         {
           "name": "JAVDAY",
-          "path": "apps/video/javday/javday_local_test_v1_0_0_test_2_b10002.txt",
+          "path": "apps/video/javday/javday_local_test_v1_0_0_test_3_b10003.txt",
           "mode": "local",
           "updatedAt": "2026-12-13",
-          "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/b49c8de5bd53f3da7d05932905dbe70dc7e0e084/apps/video/javday/assets/logo.png",
-          "desc": "JAVDAY · 仅限成年人。修复正常页面被误判导致首页、搜索、分类、详情加载失败。",
+          "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/d76be9312994ba2e4774090b1ca09dbb8629a7fe/apps/video/javday/assets/logo.png",
+          "desc": "JAVDAY · 仅限成年人。修复详情页选集缺失，保留原站分集标题、小数集号和番外。",
           "channel": "test",
           "label": "测试版",
           "id": "javday-test",
-          "version": "1.0.0-test.2",
-          "baseVersion": "1.0.0-test.1",
-          "build": 10002,
-          "displayVersion": "测试版 1.0.0-test.2",
+          "version": "1.0.0-test.3",
+          "baseVersion": "1.0.0-test.2",
+          "build": 10003,
+          "displayVersion": "测试版 1.0.0-test.3",
           "recommended": true,
           "highlights": [
-            "修复页尾脚本导致整页内容丢失",
-            "区分站点验证、HTTP 错误、空响应与解析失败",
-            "保留本地关注、收藏与历史"
+            "保留原站分集标题和顺序，支持小数集及番外",
+            "长标题单列显示，短集号使用三列",
+            "播放器标题与点播历史同步使用分集名"
           ]
         }
       ]
