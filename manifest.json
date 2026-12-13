@@ -1,8 +1,8 @@
 {
   "schema": 8,
-  "revision": "202612131528",
+  "revision": "202612131713",
   "name": "天空的海阔云仓库",
-  "updated": "2026-12-13 15:28",
+  "updated": "2026-12-13 17:13",
   "taxonomy": {
     "categories": [
       {
@@ -527,9 +527,9 @@
     {
       "id": "18av",
       "name": "18AV",
-      "version": "Test 1.0.0-test.2",
-      "desc": "调整视频卡片和写真标题解析，支持图集直连与带来源加载，按页阅读。遇确认页请在站点确认后返回重试。待真机验证。",
-      "path": "apps/video/18av/18av_local_test_v1_0_0_test_2_b20002.txt",
+      "version": "Test 1.0.0-test.3",
+      "desc": "升级默认使用 18av.mm-cg.com 中文站，避免继续请求旧镜像。保留备用线路，待真机验证。",
+      "path": "apps/video/18av/18av_local_test_v1_0_0_test_3_b20003.txt",
       "entryType": "channel-group",
       "channelsPath": "apps/video/18av/channels.json",
       "category": "video",
@@ -717,5 +717,5 @@
       "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/91short/assets/v1/logo.png"
     }
   ],
-  "updatedAt": "2026-12-13 15:28"
+  "updatedAt": "2026-12-13 17:13"
 }
