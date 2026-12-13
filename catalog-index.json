@@ -1,17 +1,17 @@
 {
   "schema": 2,
-  "sourceCommit": "44bcd5f97c491a6764b81f27c6e9ce09c7ebe309",
+  "sourceCommit": "1fa736d2cafb68ededa8a7e36489640af86694ef",
   "sourceMode": "public-actions",
-  "revision": "202612131713",
-  "updated": "2026-12-13 17:13",
-  "indexUpdatedAt": "2026-12-13 17:13",
-  "manifestSha256": "92ab7319fc78f101e959b619b7d9897466dd2065668794be666be69c260442dc",
-  "channelCount": 23,
+  "revision": "202612131744",
+  "updated": "2026-12-13 17:44",
+  "indexUpdatedAt": "2026-12-13 17:44",
+  "manifestSha256": "15c4b6cca4b38a69022a4d62ebc9f1fa7c65c939a31d1f844376363921ab4f69",
+  "channelCount": 24,
   "manifest": {
     "schema": 8,
-    "revision": "202612131713",
+    "revision": "202612131744",
     "name": "天空的海阔云仓库",
-    "updated": "2026-12-13 17:13",
+    "updated": "2026-12-13 17:44",
     "taxonomy": {
       "categories": [
         {
@@ -724,9 +724,35 @@
         "sort": 49.5,
         "featured": true,
         "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/91short/assets/v1/logo.png"
+      },
+      {
+        "name": "糖心",
+        "path": "apps/video/tangxin/tangxin_local_test_v1_0_0_test_1_b10001.txt",
+        "mode": "local",
+        "updatedAt": "2026-12-13",
+        "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/txvlog/assets/v1/logo.png",
+        "desc": "糖心 · 精选大图、收藏、稍后看、关注 UP 与足迹。需在本机保留原版糖心VLOG 第34版，或放置原包 rule.json。播放沿用原包。",
+        "id": "tangxin",
+        "version": "Test 1.0.0-test.1",
+        "entryType": "channel-group",
+        "channelsPath": "apps/video/tangxin/channels.json",
+        "category": "video",
+        "categoryName": "视频",
+        "subCategory": "综合内容",
+        "tags": [
+          "本地",
+          "测试",
+          "视频",
+          "短剧",
+          "收藏",
+          "搜索",
+          "分类"
+        ],
+        "sort": 61,
+        "featured": false
       }
     ],
-    "updatedAt": "2026-12-13 17:13"
+    "updatedAt": "2026-12-13 17:44"
   },
   "channels": {
     "apps/tools/rule-repo/channels.json": {
@@ -1628,6 +1654,36 @@
             "保留既有用户数据与设置"
           ],
           "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/tangtoutiao/assets/icon.svg"
+        }
+      ]
+    },
+    "apps/video/tangxin/channels.json": {
+      "schema": 4,
+      "id": "tangxin",
+      "name": "糖心",
+      "versionPolicy": "tiankong-two-channel-v1",
+      "updatedAt": "2026-12-13 17:44",
+      "channels": [
+        {
+          "name": "糖心",
+          "path": "apps/video/tangxin/tangxin_local_test_v1_0_0_test_1_b10001.txt",
+          "mode": "local",
+          "updatedAt": "2026-12-13",
+          "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/txvlog/assets/v1/logo.png",
+          "desc": "糖心 · 精选大图、收藏、稍后看、关注 UP 与足迹。需在本机保留原版糖心VLOG 第34版，或放置原包 rule.json。播放沿用原包。",
+          "channel": "test",
+          "label": "测试版",
+          "id": "tangxin-test",
+          "version": "1.0.0-test.1",
+          "baseVersion": "1.0.0",
+          "build": 10001,
+          "displayVersion": "测试版 1.0.0-test.1 · 需本机原包",
+          "recommended": true,
+          "highlights": [
+            "导入原版糖心VLOG 第34版，或将其 rule.json 放在 hiker://files/tiankong/糖心/",
+            "首页精选与双列、三列切换，详情可收藏、稍后看和关注 UP",
+            "本机足迹可暂停和清空，保留原版播放器及选集逻辑"
+          ]
         }
       ]
     },
