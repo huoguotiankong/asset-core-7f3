@@ -1,8 +1,8 @@
 {
   "schema": 8,
-  "revision": "202612131305",
+  "revision": "202612131355",
   "name": "天空的海阔云仓库",
-  "updated": "2026-12-13 13:05",
+  "updated": "2026-12-13 13:55",
   "taxonomy": {
     "categories": [
       {
@@ -613,9 +613,9 @@
     {
       "id": "missav",
       "name": "MissAV",
-      "version": "Test 2.0.0-test.2",
-      "desc": "仅测试版。修复海阔真机 fetch 响应格式报错，默认切至 missav.live 并支持 4 线路一键切换、浏览器 UA、@Referer 封面及双模式高清播放。",
-      "path": "apps/video/missav/missav_local_test_v200_t2.txt",
+      "version": "Test 2.0.0-test.3",
+      "desc": "仅测试版。默认主站切换为 missav.ai，新增完整演员收藏（收藏分页双视图/女优页/长按）、醒目中文字幕/无码等标签，以及播放默认最高画质自动解析。",
+      "path": "apps/video/missav/missav_local_test_v200_t3.txt",
       "entryType": "channel-group",
       "channelsPath": "apps/video/missav/channels.json",
       "category": "video",

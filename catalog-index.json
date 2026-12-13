@@ -2,16 +2,16 @@
   "schema": 2,
   "sourceCommit": "",
   "sourceMode": "worktree",
-  "revision": "202612131305",
-  "updated": "2026-12-13 13:05",
-  "indexUpdatedAt": "2026-12-13 13:05",
-  "manifestSha256": "d932e1c2233259d14e9483a2e0a1de01380aa8e7c2596e025b97fe4bb755c794",
+  "revision": "202612131355",
+  "updated": "2026-12-13 13:55",
+  "indexUpdatedAt": "2026-12-13 13:55",
+  "manifestSha256": "1c9ce11d3007e92542971e48da4a1a98e1b11ada3afc32496db822cdc2167777",
   "channelCount": 23,
   "manifest": {
     "schema": 8,
-    "revision": "202612131305",
+    "revision": "202612131355",
     "name": "天空的海阔云仓库",
-    "updated": "2026-12-13 13:05",
+    "updated": "2026-12-13 13:55",
     "taxonomy": {
       "categories": [
         {
@@ -622,9 +622,9 @@
       {
         "id": "missav",
         "name": "MissAV",
-        "version": "Test 2.0.0-test.2",
-        "desc": "仅测试版。修复海阔真机 fetch 响应格式报错，默认切至 missav.live 并支持 4 线路一键切换、浏览器 UA、@Referer 封面及双模式高清播放。",
-        "path": "apps/video/missav/missav_local_test_v200_t2.txt",
+        "version": "Test 2.0.0-test.3",
+        "desc": "仅测试版。默认主站切换为 missav.ai，新增完整演员收藏（收藏分页双视图/女优页/长按）、醒目中文字幕/无码等标签，以及播放默认最高画质自动解析。",
+        "path": "apps/video/missav/missav_local_test_v200_t3.txt",
         "entryType": "channel-group",
         "channelsPath": "apps/video/missav/channels.json",
         "category": "video",
@@ -1437,25 +1437,25 @@
       "id": "missav",
       "name": "MissAV",
       "versionPolicy": "tiankong-two-channel-v1",
-      "updatedAt": "2026-12-13 13:05",
+      "updatedAt": "2026-12-13 13:55",
       "channels": [
         {
           "channel": "test",
           "label": "测试版",
           "id": "missav-test",
           "name": "MissAV",
-          "version": "2.0.0-test.2",
-          "build": 20002,
-          "displayVersion": "测试版 2.0.0-test.2 · Build 20002",
-          "path": "apps/video/missav/missav_local_test_v200_t2.txt",
+          "version": "2.0.0-test.3",
+          "build": 20003,
+          "displayVersion": "测试版 2.0.0-test.3 · Build 20003",
+          "path": "apps/video/missav/missav_local_test_v200_t3.txt",
           "mode": "local",
           "updatedAt": "2026-12-13",
           "recommended": false,
-          "desc": "仅测试版。修复海阔真机 fetch 未带 headers 导致报错、默认主站切换至 missav.live、支持 4 条线路一键切换（missav.live / missav.ws / missav9.net / missav.ai）、补齐 UA 与跳转支持、@Referer 封面与 surrit 直连 JSON 播放。",
+          "desc": "仅测试版。默认主站切换为 missav.ai，新增完整演员收藏（收藏分页含影片/演员双视图、女优详情与长按收藏）、列表中文字幕/无码流出/无码/4K/VR醒目标签，以及播放默认最高画质（自动展开 master 清单最高分辨率）。",
           "highlights": [
-            "修复真机请求报错：兼容海阔 8.83 withStatusCode 响应格式，补齐浏览器 UA 与正常跳转",
-            "默认主站 missav.live + 4 条线路一键切换，适配各类网络与直连需求",
-            "支持 surrit 直连 JSON-Referer 与 missav9 /jmpres/ 双播放模式及 @Referer 封面"
+            "默认直连主站 missav.ai（支持 missav.ai / missav.live / missav.ws / missav9.net 四线路切换）",
+            "完整演员收藏功能：「收藏」页分影片/演员两栏展示，女优页与长按均支持一键收藏",
+            "醒目标识中字/无码流出/无码/英字/4K/VR标签；默认最高画质优先（支持 master 清单自动解析）"
           ]
         }
       ]
