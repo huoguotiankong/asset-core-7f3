@@ -1,17 +1,17 @@
 {
   "schema": 2,
-  "sourceCommit": "fc716aa67f8dd9baa912acf040e851b9342cbf38",
+  "sourceCommit": "a9e65705315168f4d0e9c9b9f6fe43204205cbe4",
   "sourceMode": "public-actions",
-  "revision": "202612132302",
-  "updated": "2026-12-13 23:02",
-  "indexUpdatedAt": "2026-12-13 23:02",
-  "manifestSha256": "f2c99cb4582ad9c70faca39e8c6a3c162ea656b8cb4bca329a5d51b1ca7e4f18",
-  "channelCount": 28,
+  "revision": "202612132335",
+  "updated": "2026-12-13 23:35",
+  "indexUpdatedAt": "2026-12-13 23:35",
+  "manifestSha256": "70d021397a68acaff5fe041ccfa8c069f2b985c91f3d8efebcd26c35a4eb9db7",
+  "channelCount": 29,
   "manifest": {
     "schema": 8,
-    "revision": "202612132302",
+    "revision": "202612132335",
     "name": "天空的海阔云仓库",
-    "updated": "2026-12-13 23:02",
+    "updated": "2026-12-13 23:35",
     "taxonomy": {
       "categories": [
         {
@@ -852,9 +852,34 @@
         ],
         "sort": 63,
         "featured": false
+      },
+      {
+        "name": "JAVDAY",
+        "path": "apps/video/javday/javday_local_test_v1_0_0_test_1_b10001.txt",
+        "mode": "local",
+        "updatedAt": "2026-12-13",
+        "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/02aa78bd04aa62acf03880f6e86a1ea8095ba80f/apps/video/javday/assets/logo.png",
+        "desc": "JAVDAY · 仅限成年人。简体频道、片商专区、搜索与热门榜，支持多集点播和本地关注。",
+        "id": "javday",
+        "version": "Test 1.0.0-test.1",
+        "entryType": "channel-group",
+        "channelsPath": "apps/video/javday/channels.json",
+        "category": "video",
+        "categoryName": "视频",
+        "subCategory": "综合内容",
+        "tags": [
+          "本地",
+          "测试",
+          "视频",
+          "收藏",
+          "搜索",
+          "分类"
+        ],
+        "sort": 64,
+        "featured": false
       }
     ],
-    "updatedAt": "2026-12-13 23:02"
+    "updatedAt": "2026-12-13 23:35"
   },
   "channels": {
     "apps/tools/rule-repo/channels.json": {
@@ -1415,6 +1440,36 @@
             "保留既有用户数据与设置"
           ],
           "icon": "https://www.javbus.com/favicon.ico"
+        }
+      ]
+    },
+    "apps/video/javday/channels.json": {
+      "schema": 4,
+      "id": "javday",
+      "name": "JAVDAY",
+      "versionPolicy": "tiankong-two-channel-v1",
+      "updatedAt": "2026-12-13 23:35",
+      "channels": [
+        {
+          "name": "JAVDAY",
+          "path": "apps/video/javday/javday_local_test_v1_0_0_test_1_b10001.txt",
+          "mode": "local",
+          "updatedAt": "2026-12-13",
+          "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/02aa78bd04aa62acf03880f6e86a1ea8095ba80f/apps/video/javday/assets/logo.png",
+          "desc": "JAVDAY · 仅限成年人。简体频道、片商专区、搜索与热门榜，支持多集点播和本地关注。",
+          "channel": "test",
+          "label": "测试版",
+          "id": "javday-test",
+          "version": "1.0.0-test.1",
+          "baseVersion": "1.0.0",
+          "build": 10001,
+          "displayVersion": "测试版 1.0.0-test.1",
+          "recommended": true,
+          "highlights": [
+            "精选轮播与双列或三列布局",
+            "演员、标签、片商和频道独立浏览与关注",
+            "分集点播和历史记录，播放待真机验证"
+          ]
         }
       ]
     },
