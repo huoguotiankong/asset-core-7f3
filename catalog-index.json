@@ -1,17 +1,17 @@
 {
   "schema": 2,
-  "sourceCommit": "9ada13f9b9ccf2b5d4bb28beafdfdab088ae1e3d",
+  "sourceCommit": "6ff8bb30aabf570d792d9de284f65622e6e11245",
   "sourceMode": "public-actions",
-  "revision": "202612131855",
-  "updated": "2026-12-13 18:55",
-  "indexUpdatedAt": "2026-12-13 18:55",
-  "manifestSha256": "a284a0a57a459904ff283e158ed93512c97e146affcf32a1165194cda371698a",
+  "revision": "202612131918",
+  "updated": "2026-12-13 19:18",
+  "indexUpdatedAt": "2026-12-13 19:18",
+  "manifestSha256": "91af62d2eb459ab3ddade1b7656608bb37bd0c1f335b54dc1e84ebebb3612529",
   "channelCount": 24,
   "manifest": {
     "schema": 8,
-    "revision": "202612131855",
+    "revision": "202612131918",
     "name": "天空的海阔云仓库",
-    "updated": "2026-12-13 18:55",
+    "updated": "2026-12-13 19:18",
     "taxonomy": {
       "categories": [
         {
@@ -646,9 +646,9 @@
       {
         "id": "oneapp",
         "name": "ONE一个",
-        "version": "Test 1.0.0-test.5",
-        "desc": "结合一个APP杂志UI与v2.5全能引擎：日更/发现/图集/写真/漫画/原生专辑/多线路MP4视频点播与评论二级回复，零GitHub依赖。",
-        "path": "apps/video/oneapp/oneapp_local_test_v100_t5.txt",
+        "version": "Test 1.0.0-test.6",
+        "desc": "移植书源零阻塞直连与多线播放：日更/发现/图集/写真/漫画/原生专辑/MP4直连与多线切线/电台音频/300s缓存，零GitHub依赖。",
+        "path": "apps/video/oneapp/oneapp_local_test_v100_t6.txt",
         "entryType": "channel-group",
         "channelsPath": "apps/video/oneapp/channels.json",
         "category": "video",
@@ -667,7 +667,7 @@
           "界面"
         ],
         "mode": "local",
-        "updatedAt": "2026-12-07",
+        "updatedAt": "2026-12-13",
         "sort": 48,
         "featured": true,
         "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/oneapp/assets/v1/logo.png"
@@ -1565,27 +1565,27 @@
       "id": "oneapp",
       "name": "ONE一个",
       "versionPolicy": "tiankong-two-channel-v1",
-      "updatedAt": "2026-12-07 19:35",
+      "updatedAt": "2026-12-13 19:18",
       "channels": [
         {
           "channel": "test",
           "label": "测试版",
           "id": "oneapp-test",
           "name": "ONE一个",
-          "version": "1.0.0-test.5",
-          "build": 10005,
-          "displayVersion": "测试版 1.0.0-test.5 · Build 10005 · 纯明文直连MP4 + 书源同款网页播放器",
-          "path": "apps/video/oneapp/oneapp_local_test_v100_t5.txt",
+          "version": "1.0.0-test.6",
+          "build": 10006,
+          "displayVersion": "测试版 1.0.0-test.6 · Build 10006 · 移植书源零阻塞直连 + 多线切线 + 电台音频",
+          "path": "apps/video/oneapp/oneapp_local_test_v100_t6.txt",
           "mode": "local",
-          "updatedAt": "2026-12-07",
+          "updatedAt": "2026-12-13",
           "recommended": true,
-          "desc": "彻底弃用「一个APP」不兼容海阔原生播放器的 JSON 多线壳与 okhttp UA，改为直接返回纯明文直连 MP4（线路1/线路2端侧测活直出 #isVideo=true#），并同步内置「🌐 网页播放器（书源同款）」HTML5 多线播放器兜底！",
+          "desc": "参考「ONE一个·全能版」书源重构播放内核：移除点击播放前串行测活，主按钮与快捷选线 0ms 直连播放；补全电台 audio_download 与 #isMusic=true#；内置 Hiker 多线 {urls, names}、按需 batchFetch 测速优选、按需懒加载 hls.js 网页播放器及 300s 详情/合集缓存。",
           "highlights": [
-            "保留原版高颜值日更杂志流与往期日期切换，替换外部图床图标为本地 96x96 晴空蓝/樱花粉 PNG 图标",
-            "内置 9 API 种子池 + AES-128-CBC 自动鉴权与 401 自动续期，加密图床自动替换为明文原图",
-            "点播视频自动过滤纯预告片与 /encry/ 加密流，优先多线路直连无加密高清 MP4，支持日本/国产/欧美/ONE直播智能分区",
-            "支持原生专辑目录、图集 pics:// 全屏连看、影片介绍/用户评价双栏与二级回复详情页",
-            "单文件本地优先闭包（hiker://files/tiankong/ONE一个/main.js），零 GitHub 运行期依赖；仅发布测试版等待真机验收"
+            "0ms 极速直连起播：移除点击时的串行网络测活，直链优先支持原生预加载与秒开",
+            "全协议多线路切线：内置 Hiker 多线连播 {urls, names} 与详情页快捷线路条，自动过滤 /encry/ 与失效域名",
+            "补全电台音频与 HLS 隔离：支持 audio_download 与 #isMusic=true#，视频/电台/HLS 域名池互不串线",
+            "升级网页播放器与按需测速：MP4/MP3 原生直放无阻塞，按需懒加载 hls.js + 12 秒超时自动切线，支持 batchFetch 并发测速优选",
+            "300s 详情与专辑缓存：切换简介/评论或收藏刷新不再重复请求接口，保留全部 1.0.0-test.1~test.5 安全升级摘要"
           ],
           "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/oneapp/assets/v1/logo.png"
         }
