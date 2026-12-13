@@ -3,27 +3,27 @@
   "id": "18av",
   "name": "18AV",
   "versionPolicy": "tiankong-two-channel-v1",
-  "updatedAt": "2026-12-06 11:16",
+  "updatedAt": "2026-12-13 14:45",
   "channels": [
     {
       "channel": "test",
       "label": "测试版",
       "id": "18av-test",
       "name": "18AV",
-      "version": "0.2.0-test.2",
-      "baseVersion": "0.1.0-test.4",
-      "build": 10202,
-      "displayVersion": "测试版 0.2.0-test.2 · Tiankong 完整本地闭包",
-      "path": "apps/video/18av/18av_local_test_0_2_0_test_2.txt",
+      "version": "1.0.0-test.1",
+      "baseVersion": "0.2.0-test.2",
+      "build": 20001,
+      "displayVersion": "测试版 1.0.0-test.1 · 全面重构版",
+      "path": "apps/video/18av/18av_local_test_v1_0_0_test_1_b20001.txt",
       "mode": "local",
-      "updatedAt": "2026-12-06",
+      "updatedAt": "2026-12-13",
       "recommended": true,
-      "desc": "消除 0.2.0-test.1 运行期远程拉取 core.js/runtime.js 残留：完整内联 Test3 核心与运行时并保留 Test4 全部补丁，重写全部延迟回调为本地读取，支持从 0.2.0-test.1 无损备份升级。",
+      "desc": "全面重构 18AV 测试版（Build 20001）：修复旧域名失效，接入官方发布页 mm18vd.com 最新可用站点（mjv015 等 4 线切换与一键刷新）、完整逆向 mvarr 加密播放器与 play.php 最高画质（1080P 优先）直连播放、重构视频/漫画/写真/小说五大模块本地 PNG 图标与原生 UI、无违禁词兼容旧版收藏与历史。",
       "highlights": [
-        "完整本地闭包，彻底移除运行期 GitHub eval/require 依赖",
-        "保留 Test4 全部补丁与阅读字号/设置本地回调",
-        "支持识别旧版 0.2.0-test.1 自动备份并覆盖升级",
-        "独立目录 hiker://files/tiankong/18AV/main.js"
+        "修复旧站失效：接入最新免翻墙线路 mjv015/008/006/005，支持从官方发布页一键刷新域名",
+        "完整逆向真实播放器：纯 ES5 AES 解密播放链，默认 1080P 最高画质优先并自动带 Referer",
+        "全面重构原生 UI：本地 96px PNG 图标、彩色频道筛选、13 类精准搜索、400+ 视频分类库",
+        "完整四大内容 + 安全继承：支持 pics:// 分批漫画/写真与字号小说阅读，无损升级保留旧收藏"
       ],
       "icon": "https://cdn.jsdelivr.net/gh/huoguotiankong/asset-core-7f3@main/apps/video/18av/assets/icon.svg?v=10104"
     }
