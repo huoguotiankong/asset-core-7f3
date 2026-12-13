@@ -3,7 +3,7 @@
   "id": "javmenu",
   "name": "JavMenu",
   "versionPolicy": "tiankong-two-channel-v1",
-  "updatedAt": "2026-12-05 23:42",
+  "updatedAt": "2026-12-13 21:35",
   "cloudSnapshot": "apps/video/javmenu/channels_v3_b10103.json",
   "channels": [
     {
@@ -11,22 +11,23 @@
       "label": "测试版",
       "id": "javmenu-test",
       "name": "JavMenu",
-      "version": "0.2.0-test.1",
+      "version": "1.0.0-test.1",
       "baseVersion": "0.1.0-test.3",
-      "build": 10201,
-      "displayVersion": "测试版 0.2.0-test.1 · Tiankong 本地优先",
-      "path": "apps/video/javmenu/javmenu_local_test_0_2_0_test_1.txt",
+      "build": 20001,
+      "displayVersion": "测试版 1.0.0-test.1 · Build 20001 · 翠影重写（直连HLS + 聚合引擎/云盘磁链/自定义搜索）",
+      "path": "apps/video/javmenu/javmenu_local_test_v100_t1.txt",
       "mode": "local",
-      "updatedAt": "2026-12-05",
+      "updatedAt": "2026-12-13",
       "recommended": true,
-      "desc": "Tiankong 本地优先迁移测试版：程序代码打包至 hiker://files/tiankong/JavMenu/main.js，日常启动不依赖 GitHub，与正式版同名可直接覆盖升级或回退。",
+      "desc": "JavMenu V1.0.0-test.1（Build 20001）：放弃失效旧包，采用纯正则极速解析与翠影黑金全新 UI（10 枚 96×96 本地 PNG 图标）；恢复原站直连多线路 HLS 视频（带 Referer 免嗅探秒播）并全面合入 JavDB v3 同款「JAV 聚合播放引擎」、长按磁链调用云盘播放（115/迅雷/PikPak/光鸭动态发现/123云盘）及「自定义搜索」配置联动。",
       "highlights": [
-        "本地优先零 GitHub 启动",
-        "独立目录 hiker://files/tiankong/JavMenu/",
-        "与正式版同名可互相覆盖升级/回退",
-        "保留既有用户数据与设置"
+        "彻底重构为单文件本地优先闭合体（hiker://files/tiankong/JavMenu/main.js），零 GitHub 运行期依赖",
+        "纯正则实站解析 javmenu.com：过滤占位图，原生直连多线路 data-m3u8 视频（#isVideo=true#）",
+        "对齐 JavDB v3 热加载「JAV 聚合播放引擎」（10 源免升级同步）及内置 10 源兜底",
+        "长按磁链 6 项云盘菜单：115 / 迅雷 / PikPak / 光鸭（动态发现磁力页面）/ 123云盘 / 复制磁链 + 中字/4K/高清筛选",
+        "内置「自定义搜索」（显示名@@小程序名@@图片链接）增删改排序与 4 种展示样式，详情与搜索页联动"
       ],
-      "icon": "https://cdn.jsdelivr.net/gh/huoguotiankong/asset-core-7f3@main/apps/video/javmenu/assets/icon.svg?v=10103"
+      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/javmenu/assets/v1/logo.png"
     }
   ]
 }
