@@ -3,25 +3,25 @@
   "id": "missav",
   "name": "MissAV",
   "versionPolicy": "tiankong-two-channel-v1",
-  "updatedAt": "2026-12-13 12:50",
+  "updatedAt": "2026-12-13 13:05",
   "channels": [
     {
       "channel": "test",
       "label": "测试版",
       "id": "missav-test",
       "name": "MissAV",
-      "version": "2.0.0-test.1",
-      "build": 20001,
-      "displayVersion": "测试版 2.0.0-test.1 · Build 20001",
-      "path": "apps/video/missav/missav_local_test_v200_t1.txt",
+      "version": "2.0.0-test.2",
+      "build": 20002,
+      "displayVersion": "测试版 2.0.0-test.2 · Build 20002",
+      "path": "apps/video/missav/missav_local_test_v200_t2.txt",
       "mode": "local",
       "updatedAt": "2026-12-13",
       "recommended": false,
-      "desc": "仅测试版。全面重构 UI 与体验：首页 12 大直达频道与彩色直显多维筛选、双结果搜索（演员+影片）、富详情页（高清封面、彩色标签、异步演员头像、可折叠简介与本站磁力）、女优资料头卡及影评图文阅读，待真机验收。",
+      "desc": "仅测试版。修复海阔真机 fetch 未带 headers 导致报错、默认主站切换至 missav.live、支持 4 条线路一键切换（missav.live / missav.ws / missav9.net / missav.ai）、补齐 UA 与跳转支持、@Referer 封面与 surrit 直连 JSON 播放。",
       "highlights": [
-        "12 大频道直达与彩色直显多维筛选（推荐/中字/无码/素人/国产/VR/AV影评/女优/类型/发行商/更多）",
-        "富详情页与图文阅读：高清封面、彩色结构化标签、演员头像卡片、本站磁力与影评全屏看图",
-        "新增 123AV/Njav/Supjav 通道、长按快捷跳页、违禁词防拦截与 12001 安全覆盖升级"
+        "修复真机请求报错：兼容海阔 8.83 withStatusCode 响应格式，补齐浏览器 UA 与正常跳转",
+        "默认主站 missav.live + 4 条线路一键切换，适配各类网络与直连需求",
+        "支持 surrit 直连 JSON-Referer 与 missav9 /jmpres/ 双播放模式及 @Referer 封面"
       ]
     }
   ]
