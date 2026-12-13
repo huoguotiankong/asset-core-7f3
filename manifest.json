@@ -1,8 +1,8 @@
 {
   "schema": 8,
-  "revision": "202612132302",
+  "revision": "202612132335",
   "name": "天空的海阔云仓库",
-  "updated": "2026-12-13 23:02",
+  "updated": "2026-12-13 23:35",
   "taxonomy": {
     "categories": [
       {
@@ -843,7 +843,32 @@
       ],
       "sort": 63,
       "featured": false
+    },
+    {
+      "name": "JAVDAY",
+      "path": "apps/video/javday/javday_local_test_v1_0_0_test_1_b10001.txt",
+      "mode": "local",
+      "updatedAt": "2026-12-13",
+      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/02aa78bd04aa62acf03880f6e86a1ea8095ba80f/apps/video/javday/assets/logo.png",
+      "desc": "JAVDAY · 仅限成年人。简体频道、片商专区、搜索与热门榜，支持多集点播和本地关注。",
+      "id": "javday",
+      "version": "Test 1.0.0-test.1",
+      "entryType": "channel-group",
+      "channelsPath": "apps/video/javday/channels.json",
+      "category": "video",
+      "categoryName": "视频",
+      "subCategory": "综合内容",
+      "tags": [
+        "本地",
+        "测试",
+        "视频",
+        "收藏",
+        "搜索",
+        "分类"
+      ],
+      "sort": 64,
+      "featured": false
     }
   ],
-  "updatedAt": "2026-12-13 23:02"
+  "updatedAt": "2026-12-13 23:35"
 }
