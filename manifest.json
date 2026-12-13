@@ -1,8 +1,8 @@
 {
   "schema": 8,
-  "revision": "202612132035",
+  "revision": "202612132050",
   "name": "天空的海阔云仓库",
-  "updated": "2026-12-13 20:35",
+  "updated": "2026-12-13 20:50",
   "taxonomy": {
     "categories": [
       {
@@ -349,8 +349,8 @@
     {
       "id": "myav",
       "name": "MyAv",
-      "version": "Stable 0.1.0 / Test 0.1.1-test.1",
-      "desc": "Stable 0.1.0 / Build10112 继续冻结；Test 0.1.1-test.1 / Build10201 的 Local-First Runtime 已获用户基础实机确认正常（28 源、152195 bytes）；Shared Playback 与应用图标均已进入本地包，完整业务回归仍未宣称通过。",
+      "version": "Stable 0.1.0 / Test 1.0.0-test.1",
+      "desc": "Stable 0.1.0 / Build10112 继续冻结；Test 1.0.0-test.1（Build 20001）全面重制午夜钴蓝 UI 与本地 PNG 图标，并对齐 JavDB v3 合入「JAV 聚合播放引擎」、长按磁链调用云盘（115/迅雷/PikPak/光鸭动态路由/123云盘）及「自定义搜索」。",
       "path": "apps/video/myav/myav_remote_stable_v1_b10112.txt",
       "entryType": "channel-group",
       "channelsPath": "apps/video/myav/channels.json",
@@ -370,10 +370,10 @@
         "界面"
       ],
       "mode": "remote",
-      "updatedAt": "2026-12-05",
+      "updatedAt": "2026-12-13",
       "sort": 55,
       "featured": true,
-      "icon": "https://thumbsnap.com/i/uc3CZiMx.jpg"
+      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/myav/assets/v1/logo.png"
     },
     {
       "id": "pornhub",
@@ -795,5 +795,5 @@
       "featured": false
     }
   ],
-  "updatedAt": "2026-12-13 20:35"
+  "updatedAt": "2026-12-13 20:50"
 }
