@@ -1,17 +1,17 @@
 {
   "schema": 2,
-  "sourceCommit": "e116b1c2e0f9df733a33ffd97f5d4679f461217f",
+  "sourceCommit": "9ada13f9b9ccf2b5d4bb28beafdfdab088ae1e3d",
   "sourceMode": "public-actions",
-  "revision": "202612131829",
-  "updated": "2026-12-13 18:29",
-  "indexUpdatedAt": "2026-12-13 18:29",
-  "manifestSha256": "617132fa7a236c11125cae11f8cb24db8a1f5034a4a2ffbf896b50ed23d7fe72",
+  "revision": "202612131855",
+  "updated": "2026-12-13 18:55",
+  "indexUpdatedAt": "2026-12-13 18:55",
+  "manifestSha256": "a284a0a57a459904ff283e158ed93512c97e146affcf32a1165194cda371698a",
   "channelCount": 24,
   "manifest": {
     "schema": 8,
-    "revision": "202612131829",
+    "revision": "202612131855",
     "name": "天空的海阔云仓库",
-    "updated": "2026-12-13 18:29",
+    "updated": "2026-12-13 18:55",
     "taxonomy": {
       "categories": [
         {
@@ -536,9 +536,9 @@
       {
         "id": "18av",
         "name": "18AV",
-        "version": "Test 1.0.0-test.3",
-        "desc": "升级默认使用 18av.mm-cg.com 中文站，避免继续请求旧镜像。保留备用线路，待真机验证。",
-        "path": "apps/video/18av/18av_local_test_v1_0_0_test_3_b20003.txt",
+        "version": "Stable 1.0.0",
+        "desc": "18AV 正式版 1.0.0，默认中文主站，支持视频、漫画、写真、小说、收藏与历史记录。",
+        "path": "apps/video/18av/18av_local_v100_b20004.txt",
         "entryType": "channel-group",
         "channelsPath": "apps/video/18av/channels.json",
         "category": "video",
@@ -546,7 +546,7 @@
         "subCategory": "综合内容",
         "tags": [
           "本地",
-          "测试",
+          "正式",
           "视频",
           "漫画",
           "写真",
@@ -752,7 +752,7 @@
         "featured": false
       }
     ],
-    "updatedAt": "2026-12-13 18:29"
+    "updatedAt": "2026-12-13 18:55"
   },
   "channels": {
     "apps/tools/rule-repo/channels.json": {
@@ -813,8 +813,29 @@
       "id": "18av",
       "name": "18AV",
       "versionPolicy": "tiankong-two-channel-v1",
-      "updatedAt": "2026-12-13 17:13",
+      "updatedAt": "2026-12-13 18:55",
       "channels": [
+        {
+          "channel": "stable",
+          "label": "正式版",
+          "id": "18av",
+          "name": "18AV",
+          "version": "1.0.0",
+          "build": 20004,
+          "displayVersion": "正式版 1.0.0",
+          "path": "apps/video/18av/18av_local_v100_b20004.txt",
+          "mode": "local",
+          "updatedAt": "2026-12-13",
+          "recommended": true,
+          "desc": "18AV 正式版 1.0.0，默认中文主站，支持视频、漫画、写真、小说、收藏与历史记录。",
+          "highlights": [
+            "默认使用中文主站，保留备用线路",
+            "图集分批阅读与图片加载方式切换",
+            "沿用测试版名称和本地目录，保留收藏与历史"
+          ],
+          "icon": "https://cdn.jsdelivr.net/gh/huoguotiankong/asset-core-7f3@main/apps/video/18av/assets/icon.svg?v=10104",
+          "promotedFrom": "1.0.0-test.3"
+        },
         {
           "channel": "test",
           "label": "测试版",
@@ -827,8 +848,8 @@
           "path": "apps/video/18av/18av_local_test_v1_0_0_test_3_b20003.txt",
           "mode": "local",
           "updatedAt": "2026-12-13",
-          "recommended": true,
-          "desc": "升级默认使用 18av.mm-cg.com 中文站，避免继续请求旧镜像。保留备用线路，待真机验证。",
+          "recommended": false,
+          "desc": "已晋级正式版 1.0.0，保留原测试入口供回退。",
           "highlights": [
             "默认切换至中文主站",
             "保留备用线路，刷新后仍可选主站",
