@@ -1,17 +1,17 @@
 {
   "schema": 2,
-  "sourceCommit": "1546ebeb62a32d5c11d0bd6f123682b7a05fa06b",
+  "sourceCommit": "fc716aa67f8dd9baa912acf040e851b9342cbf38",
   "sourceMode": "public-actions",
-  "revision": "202612132248",
-  "updated": "2026-12-13 22:48",
-  "indexUpdatedAt": "2026-12-13 22:48",
-  "manifestSha256": "45ce7e5063deb20161e24a32d48583a56cd7fefe38bed28e09f620500f98b65c",
-  "channelCount": 27,
+  "revision": "202612132302",
+  "updated": "2026-12-13 23:02",
+  "indexUpdatedAt": "2026-12-13 23:02",
+  "manifestSha256": "f2c99cb4582ad9c70faca39e8c6a3c162ea656b8cb4bca329a5d51b1ca7e4f18",
+  "channelCount": 28,
   "manifest": {
     "schema": 8,
-    "revision": "202612132248",
+    "revision": "202612132302",
     "name": "天空的海阔云仓库",
-    "updated": "2026-12-13 22:48",
+    "updated": "2026-12-13 23:02",
     "taxonomy": {
       "categories": [
         {
@@ -827,9 +827,34 @@
         ],
         "sort": 62,
         "featured": false
+      },
+      {
+        "name": "肉视频",
+        "path": "apps/video/rouvod/rouvod_local_test_v1_0_0_test_1_b10001.txt",
+        "mode": "local",
+        "updatedAt": "2026-12-13",
+        "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/d1489833780e6d70803863c0f3009714e2deda2a/apps/video/rouvod/assets/logo.png",
+        "desc": "肉视频 · 仅限成年人。简体中文界面、精选轮播、分组目录、搜索、精选人气榜、收藏与稍后看。",
+        "id": "rouvod",
+        "version": "Test 1.0.0-test.1",
+        "entryType": "channel-group",
+        "channelsPath": "apps/video/rouvod/channels.json",
+        "category": "video",
+        "categoryName": "视频",
+        "subCategory": "综合内容",
+        "tags": [
+          "本地",
+          "测试",
+          "视频",
+          "收藏",
+          "搜索",
+          "分类"
+        ],
+        "sort": 63,
+        "featured": false
       }
     ],
-    "updatedAt": "2026-12-13 22:48"
+    "updatedAt": "2026-12-13 23:02"
   },
   "channels": {
     "apps/tools/rule-repo/channels.json": {
@@ -1784,6 +1809,36 @@
             "保留本地收藏和历史；仍需真机验收"
           ],
           "icon": "https://cdn.jsdelivr.net/gh/huoguotiankong/asset-core-7f3@main/apps/video/pornhub/assets/icon.svg?v=2026082355"
+        }
+      ]
+    },
+    "apps/video/rouvod/channels.json": {
+      "schema": 4,
+      "id": "rouvod",
+      "name": "肉视频",
+      "versionPolicy": "tiankong-two-channel-v1",
+      "updatedAt": "2026-12-13 23:02",
+      "channels": [
+        {
+          "name": "肉视频",
+          "path": "apps/video/rouvod/rouvod_local_test_v1_0_0_test_1_b10001.txt",
+          "mode": "local",
+          "updatedAt": "2026-12-13",
+          "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/d1489833780e6d70803863c0f3009714e2deda2a/apps/video/rouvod/assets/logo.png",
+          "desc": "肉视频 · 仅限成年人。简体中文界面、精选轮播、分组目录、搜索、精选人气榜、收藏与稍后看。",
+          "channel": "test",
+          "label": "测试版",
+          "id": "rouvod-test",
+          "version": "1.0.0-test.1",
+          "baseVersion": "1.0.0",
+          "build": 10001,
+          "displayVersion": "测试版 1.0.0-test.1",
+          "recommended": true,
+          "highlights": [
+            "片名、分类与标签本地转简体",
+            "精选分区和独立分类分页，支持双列或三列",
+            "当前作品单独播放，保留网页入口，待真机验证"
+          ]
         }
       ]
     },
