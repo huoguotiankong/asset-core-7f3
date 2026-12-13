@@ -3,27 +3,27 @@
   "id": "javday",
   "name": "JAVDAY",
   "versionPolicy": "tiankong-two-channel-v1",
-  "updatedAt": "2026-12-13 23:35",
+  "updatedAt": "2026-12-13 23:42",
   "channels": [
     {
       "name": "JAVDAY",
-      "path": "apps/video/javday/javday_local_test_v1_0_0_test_1_b10001.txt",
+      "path": "apps/video/javday/javday_local_test_v1_0_0_test_2_b10002.txt",
       "mode": "local",
       "updatedAt": "2026-12-13",
-      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/02aa78bd04aa62acf03880f6e86a1ea8095ba80f/apps/video/javday/assets/logo.png",
-      "desc": "JAVDAY · 仅限成年人。简体频道、片商专区、搜索与热门榜，支持多集点播和本地关注。",
+      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/b49c8de5bd53f3da7d05932905dbe70dc7e0e084/apps/video/javday/assets/logo.png",
+      "desc": "JAVDAY · 仅限成年人。修复正常页面被误判导致首页、搜索、分类、详情加载失败。",
       "channel": "test",
       "label": "测试版",
       "id": "javday-test",
-      "version": "1.0.0-test.1",
-      "baseVersion": "1.0.0",
-      "build": 10001,
-      "displayVersion": "测试版 1.0.0-test.1",
+      "version": "1.0.0-test.2",
+      "baseVersion": "1.0.0-test.1",
+      "build": 10002,
+      "displayVersion": "测试版 1.0.0-test.2",
       "recommended": true,
       "highlights": [
-        "精选轮播与双列或三列布局",
-        "演员、标签、片商和频道独立浏览与关注",
-        "分集点播和历史记录，播放待真机验证"
+        "修复页尾脚本导致整页内容丢失",
+        "区分站点验证、HTTP 错误、空响应与解析失败",
+        "保留本地关注、收藏与历史"
       ]
     }
   ]
