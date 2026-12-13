@@ -2,32 +2,30 @@
   "schema": 4,
   "id": "shise",
   "name": "视色",
-  "versionPolicy": "test-first",
-  "updatedAt": "2026-09-24 15:14",
+  "versionPolicy": "tiankong-two-channel-v1",
+  "updatedAt": "2026-12-13 20:05",
   "channels": [
     {
       "channel": "test",
       "label": "测试版",
       "id": "shise-test",
       "name": "视色",
-      "version": "0.1.0-test.11",
-      "targetVersion": "0.1.0",
-      "build": 10111,
-      "displayVersion": "Test 0.1.0-test.11 · Build 10111",
-      "path": "apps/video/shise/shise_remote_test_v11_b10111.txt",
-      "mode": "remote/self-use",
-      "updatedAt": "2026-09-24",
+      "version": "1.0.0-test.1",
+      "build": 20001,
+      "displayVersion": "测试版 1.0.0-test.1 · Build 20001 · 参考小黄书全面重写（零广告 HLS 直连）",
+      "path": "apps/video/shise/shise_local_test_v100_t1.txt",
+      "mode": "local",
+      "updatedAt": "2026-12-13",
       "recommended": true,
-      "desc": "第八轮实机播放修复：Test10 已能进入真实播放器，但自动嗅探优先命中约 17 秒 69Lover 前贴片；Test11 改用 webRule 等待正片。",
+      "desc": "参考小黄书 V1.0.0 架构全面重写：直连 shise.me / tw.shise.me，详情页直接解析 VideoPlayer 720p 无广告 HLS（本地 cache_play.m3u8 极速起播，彻底替代旧版失效 player.html 与 17 秒 69Lover 广告嗅探），支持 57+ 官方系列分类与自动跳转翻页、截屏 pics:// 预览、演员主页与关注收藏。",
       "highlights": [
-        "保留 Test10 /video/id-<id>.html → player.html?id=<id> → player-container src 播放链",
-        "默认播放从 video:// 改为 webRule 自定义轮询，不再遇到第一个可播放媒体就立即返回",
-        "检测到 ≤45 秒视频时主动推进到末尾并标记为前贴片",
-        "只在检测到长视频或广告之后新增的 HLS/MP4 请求时交付播放器",
-        "为内层播放器设置 player.html Referer 和当前 UA",
-        "播放诊断保留原始自动嗅探对照项，便于确认前贴片行为",
-        "无 Stable，等待 Test11 正片播放实机验证"
-      ]
+        "彻底重写为单文件本地优先闭包（hiker://files/tiankong/视色/main.js），零 GitHub 运行期依赖",
+        "小黄书同款极速无广告 HLS 起播：直接解析 master.m3u8 -> 本地 cache_play.m3u8，告别 17 秒广告与 webRule 嗅探",
+        "修复 series-* 分类翻页重定向问题：自动识别并缓存规范分页前缀，所有分类/搜索/演员主页支持无限下拉翻页",
+        "完整还原影片信息、编号/时长/日期、pics:// 截屏预览、出演演员主页与关注、收藏与历史记录",
+        "内置 8 枚 96x96 本地 PNG 图标（玫瑰绯红主题），支持 shise.me / tw.shise.me 与双列/三列排版切换"
+      ],
+      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/shise/assets/v1/logo.png"
     }
   ]
 }
