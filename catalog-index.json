@@ -1,17 +1,17 @@
 {
   "schema": 2,
-  "sourceCommit": "6ff8bb30aabf570d792d9de284f65622e6e11245",
+  "sourceCommit": "1d4dd4303914f6be95b8ee000d7313e1baf0f589",
   "sourceMode": "public-actions",
-  "revision": "202612131918",
-  "updated": "2026-12-13 19:18",
-  "indexUpdatedAt": "2026-12-13 19:18",
-  "manifestSha256": "91af62d2eb459ab3ddade1b7656608bb37bd0c1f335b54dc1e84ebebb3612529",
-  "channelCount": 24,
+  "revision": "202612132005",
+  "updated": "2026-12-13 20:05",
+  "indexUpdatedAt": "2026-12-13 20:05",
+  "manifestSha256": "19b2b58ef4d0257956c1da848004f1ded4b6995bdf39334783c6346dd5b5c9b5",
+  "channelCount": 25,
   "manifest": {
     "schema": 8,
-    "revision": "202612131918",
+    "revision": "202612132005",
     "name": "天空的海阔云仓库",
-    "updated": "2026-12-13 19:18",
+    "updated": "2026-12-13 20:05",
     "taxonomy": {
       "categories": [
         {
@@ -590,6 +590,31 @@
         "featured": false,
         "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/xchina/assets/v1/logo.png",
         "channelsPath": "apps/video/xchina/channels.json"
+      },
+      {
+        "id": "shise",
+        "name": "视色",
+        "version": "Test 1.0.0-test.1",
+        "desc": "视色 V1.0.0-test.1（Build 20001）：参考小黄书全面重写，直连 shise.me、无广告 720p HLS 极速起播、57+ 官方系列分类、pics:// 截屏预览与演员关注，零 GitHub 依赖。",
+        "path": "apps/video/shise/shise_local_test_v100_t1.txt",
+        "entryType": "channel-group",
+        "channelsPath": "apps/video/shise/channels.json",
+        "category": "video",
+        "categoryName": "视频",
+        "subCategory": "综合内容",
+        "tags": [
+          "本地",
+          "测试",
+          "视频",
+          "分类",
+          "搜索",
+          "界面"
+        ],
+        "mode": "local",
+        "updatedAt": "2026-12-13",
+        "sort": 59.76,
+        "featured": true,
+        "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/shise/assets/v1/logo.png"
       },
       {
         "id": "txvlog",
@@ -1644,6 +1669,37 @@
             "保留本地收藏和历史；仍需真机验收"
           ],
           "icon": "https://cdn.jsdelivr.net/gh/huoguotiankong/asset-core-7f3@main/apps/video/pornhub/assets/icon.svg?v=2026082355"
+        }
+      ]
+    },
+    "apps/video/shise/channels.json": {
+      "schema": 4,
+      "id": "shise",
+      "name": "视色",
+      "versionPolicy": "tiankong-two-channel-v1",
+      "updatedAt": "2026-12-13 20:05",
+      "channels": [
+        {
+          "channel": "test",
+          "label": "测试版",
+          "id": "shise-test",
+          "name": "视色",
+          "version": "1.0.0-test.1",
+          "build": 20001,
+          "displayVersion": "测试版 1.0.0-test.1 · Build 20001 · 参考小黄书全面重写（零广告 HLS 直连）",
+          "path": "apps/video/shise/shise_local_test_v100_t1.txt",
+          "mode": "local",
+          "updatedAt": "2026-12-13",
+          "recommended": true,
+          "desc": "参考小黄书 V1.0.0 架构全面重写：直连 shise.me / tw.shise.me，详情页直接解析 VideoPlayer 720p 无广告 HLS（本地 cache_play.m3u8 极速起播，彻底替代旧版失效 player.html 与 17 秒 69Lover 广告嗅探），支持 57+ 官方系列分类与自动跳转翻页、截屏 pics:// 预览、演员主页与关注收藏。",
+          "highlights": [
+            "彻底重写为单文件本地优先闭包（hiker://files/tiankong/视色/main.js），零 GitHub 运行期依赖",
+            "小黄书同款极速无广告 HLS 起播：直接解析 master.m3u8 -> 本地 cache_play.m3u8，告别 17 秒广告与 webRule 嗅探",
+            "修复 series-* 分类翻页重定向问题：自动识别并缓存规范分页前缀，所有分类/搜索/演员主页支持无限下拉翻页",
+            "完整还原影片信息、编号/时长/日期、pics:// 截屏预览、出演演员主页与关注、收藏与历史记录",
+            "内置 8 枚 96x96 本地 PNG 图标（玫瑰绯红主题），支持 shise.me / tw.shise.me 与双列/三列排版切换"
+          ],
+          "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/shise/assets/v1/logo.png"
         }
       ]
     },
