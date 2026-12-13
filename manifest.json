@@ -1,8 +1,8 @@
 {
   "schema": 8,
-  "revision": "202612131744",
+  "revision": "202612131804",
   "name": "天空的海阔云仓库",
-  "updated": "2026-12-13 17:44",
+  "updated": "2026-12-13 18:04",
   "taxonomy": {
     "categories": [
       {
@@ -718,13 +718,13 @@
     },
     {
       "name": "糖心",
-      "path": "apps/video/tangxin/tangxin_local_test_v1_0_0_test_1_b10001.txt",
+      "path": "apps/video/tangxin/tangxin_local_test_v1_0_0_test_2_b10002.txt",
       "mode": "local",
       "updatedAt": "2026-12-13",
       "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/txvlog/assets/v1/logo.png",
-      "desc": "糖心 · 精选大图、收藏、稍后看、关注 UP 与足迹。需在本机保留原版糖心VLOG 第34版，或放置原包 rule.json。播放沿用原包。",
+      "desc": "糖心 · 首页叠放海报、五个本地快捷图标，作品与 UP 详情毛玻璃信息卡。设置可切原生布局。需原版糖心VLOG 第34版，保留原播放逻辑。",
       "id": "tangxin",
-      "version": "Test 1.0.0-test.1",
+      "version": "Test 1.0.0-test.2",
       "entryType": "channel-group",
       "channelsPath": "apps/video/tangxin/channels.json",
       "category": "video",
@@ -743,5 +743,5 @@
       "featured": false
     }
   ],
-  "updatedAt": "2026-12-13 17:44"
+  "updatedAt": "2026-12-13 18:04"
 }
