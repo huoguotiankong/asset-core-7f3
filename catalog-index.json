@@ -1,17 +1,17 @@
 {
   "schema": 2,
-  "sourceCommit": "1d4dd4303914f6be95b8ee000d7313e1baf0f589",
+  "sourceCommit": "1ebd4f88f2fb441505fabed1fa1304df09695a23",
   "sourceMode": "public-actions",
-  "revision": "202612132005",
-  "updated": "2026-12-13 20:05",
-  "indexUpdatedAt": "2026-12-13 20:05",
-  "manifestSha256": "19b2b58ef4d0257956c1da848004f1ded4b6995bdf39334783c6346dd5b5c9b5",
-  "channelCount": 25,
+  "revision": "202612132035",
+  "updated": "2026-12-13 20:35",
+  "indexUpdatedAt": "2026-12-13 20:35",
+  "manifestSha256": "73eadaec2e161c0251aca5ccf34fd5a0c990c5262e046a1b2af2fae0e7890f45",
+  "channelCount": 26,
   "manifest": {
     "schema": 8,
-    "revision": "202612132005",
+    "revision": "202612132035",
     "name": "天空的海阔云仓库",
-    "updated": "2026-12-13 20:05",
+    "updated": "2026-12-13 20:35",
     "taxonomy": {
       "categories": [
         {
@@ -474,6 +474,33 @@
         "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/51chigua/assets/v3/logo.png"
       },
       {
+        "id": "911baoliao",
+        "name": "911爆料",
+        "version": "Test 1.0.0-test.1",
+        "desc": "911爆料 V1.0.0-test.1（Build 20001）：参考51吃瓜全面重写，911bla.com 动态线路探测、AES封面解密、纯正文图集（pics://）、多线无广告HLS播放与分页评论，零GitHub依赖。",
+        "path": "apps/video/911baoliao/911baoliao_local_test_v100_t1.txt",
+        "entryType": "channel-group",
+        "channelsPath": "apps/video/911baoliao/channels.json",
+        "category": "video",
+        "categoryName": "视频",
+        "subCategory": "吃瓜资讯",
+        "tags": [
+          "本地",
+          "测试",
+          "视频",
+          "搜索",
+          "收藏",
+          "评论",
+          "分类",
+          "界面"
+        ],
+        "mode": "local",
+        "updatedAt": "2026-12-13",
+        "sort": 58.5,
+        "featured": true,
+        "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/911baoliao/assets/v1/logo.png"
+      },
+      {
         "id": "xvideos",
         "name": "XVideos",
         "version": "Test 0.1.1-test.1",
@@ -777,7 +804,7 @@
         "featured": false
       }
     ],
-    "updatedAt": "2026-12-13 18:55"
+    "updatedAt": "2026-12-13 20:35"
   },
   "channels": {
     "apps/tools/rule-repo/channels.json": {
@@ -936,6 +963,37 @@
             "仅更新测试版通道，正式版 Stable 0.1.0 保持不动"
           ],
           "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/51chigua/assets/v3/logo.png"
+        }
+      ]
+    },
+    "apps/video/911baoliao/channels.json": {
+      "schema": 4,
+      "id": "911baoliao",
+      "name": "911爆料",
+      "versionPolicy": "tiankong-two-channel-v1",
+      "updatedAt": "2026-12-13 20:35",
+      "channels": [
+        {
+          "channel": "test",
+          "label": "测试版",
+          "id": "911baoliao-test",
+          "name": "911爆料",
+          "version": "1.0.0-test.1",
+          "build": 20001,
+          "displayVersion": "测试版 1.0.0-test.1 · Build 20001 · 参考51吃瓜全面重写（动态探测/纯正文图集/多线HLS）",
+          "path": "apps/video/911baoliao/911baoliao_local_test_v100_t1.txt",
+          "mode": "local",
+          "updatedAt": "2026-12-13",
+          "recommended": true,
+          "desc": "参考 51吃瓜架构全面重写为单文件本地优先闭包：支持 911bla.com 动态域名探测与多线路切换、BlogPosting AES 封面解密、纯 .post-content 实拍图集与正文（零广告 GIF/pgx-slot）、多线路无广告 HLS 视频原生直连及无限评论翻页。",
+          "highlights": [
+            "单文件本地优先闭包（hiker://files/tiankong/911爆料/main.js），零 GitHub 运行期依赖",
+            "支持 911bla.com 官方回家页 Base64 自动解码探测最新 CloudFront 与镜像域名，一键切线",
+            "BlogPosting AES-128-CBC 封面解密 + 纯 .post-content 正文图集（pics:// 全屏连看，过滤广告 GIF 与诱导段）",
+            "DPlayer 多线路 HLS 原生直连播放（#isVideo=true#，过滤 pre_ads 并暴露全部播放线路）与评论下拉翻页",
+            "保留老版收藏/历史存储键并纳入历史 SHA-256 安全升级，内置 7 枚 96x96 本地 PNG 图标"
+          ],
+          "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/911baoliao/assets/v1/logo.png"
         }
       ]
     },
