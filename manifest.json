@@ -1,8 +1,8 @@
 {
   "schema": 8,
-  "revision": "202612132135",
+  "revision": "202612132234",
   "name": "天空的海阔云仓库",
-  "updated": "2026-12-13 21:35",
+  "updated": "2026-12-13 22:34",
   "taxonomy": {
     "categories": [
       {
@@ -793,7 +793,32 @@
       ],
       "sort": 61,
       "featured": false
+    },
+    {
+      "name": "麻豆社",
+      "path": "apps/video/madouclub/madouclub_local_test_v1_0_0_test_1_b10001.txt",
+      "mode": "local",
+      "updatedAt": "2026-12-13",
+      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/31c15ce819ced3fe8ad61254de1f682214d97aa4/apps/video/madouclub/assets/logo.png",
+      "desc": "麻豆社 · 精选轮播、分类与标签、点赞榜、相关推荐、收藏和稍后看。站内搜索不可用时提示本地匹配。",
+      "id": "madouclub",
+      "version": "Test 1.0.0-test.1",
+      "entryType": "channel-group",
+      "channelsPath": "apps/video/madouclub/channels.json",
+      "category": "video",
+      "categoryName": "视频",
+      "subCategory": "综合内容",
+      "tags": [
+        "本地",
+        "测试",
+        "视频",
+        "收藏",
+        "搜索",
+        "分类"
+      ],
+      "sort": 62,
+      "featured": false
     }
   ],
-  "updatedAt": "2026-12-13 21:35"
+  "updatedAt": "2026-12-13 22:34"
 }
