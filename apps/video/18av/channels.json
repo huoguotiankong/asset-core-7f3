@@ -3,8 +3,29 @@
   "id": "18av",
   "name": "18AV",
   "versionPolicy": "tiankong-two-channel-v1",
-  "updatedAt": "2026-12-13 17:13",
+  "updatedAt": "2026-12-13 18:55",
   "channels": [
+    {
+      "channel": "stable",
+      "label": "正式版",
+      "id": "18av",
+      "name": "18AV",
+      "version": "1.0.0",
+      "build": 20004,
+      "displayVersion": "正式版 1.0.0",
+      "path": "apps/video/18av/18av_local_v100_b20004.txt",
+      "mode": "local",
+      "updatedAt": "2026-12-13",
+      "recommended": true,
+      "desc": "18AV 正式版 1.0.0，默认中文主站，支持视频、漫画、写真、小说、收藏与历史记录。",
+      "highlights": [
+        "默认使用中文主站，保留备用线路",
+        "图集分批阅读与图片加载方式切换",
+        "沿用测试版名称和本地目录，保留收藏与历史"
+      ],
+      "icon": "https://cdn.jsdelivr.net/gh/huoguotiankong/asset-core-7f3@main/apps/video/18av/assets/icon.svg?v=10104",
+      "promotedFrom": "1.0.0-test.3"
+    },
     {
       "channel": "test",
       "label": "测试版",
@@ -17,8 +38,8 @@
       "path": "apps/video/18av/18av_local_test_v1_0_0_test_3_b20003.txt",
       "mode": "local",
       "updatedAt": "2026-12-13",
-      "recommended": true,
-      "desc": "升级默认使用 18av.mm-cg.com 中文站，避免继续请求旧镜像。保留备用线路，待真机验证。",
+      "recommended": false,
+      "desc": "已晋级正式版 1.0.0，保留原测试入口供回退。",
       "highlights": [
         "默认切换至中文主站",
         "保留备用线路，刷新后仍可选主站",
