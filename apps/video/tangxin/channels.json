@@ -3,27 +3,28 @@
   "id": "tangxin",
   "name": "糖心",
   "versionPolicy": "tiankong-two-channel-v1",
-  "updatedAt": "2026-12-13 18:04",
+  "updatedAt": "2026-12-13 18:29",
   "channels": [
     {
       "name": "糖心",
-      "path": "apps/video/tangxin/tangxin_local_test_v1_0_0_test_2_b10002.txt",
+      "path": "apps/video/tangxin/tangxin_local_test_v1_0_0_test_3_b10003.txt",
       "mode": "local",
       "updatedAt": "2026-12-13",
       "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/txvlog/assets/v1/logo.png",
-      "desc": "糖心 · 首页叠放海报、五个本地快捷图标，作品与 UP 详情毛玻璃信息卡。设置可切原生布局。需原版糖心VLOG 第34版，保留原播放逻辑。",
+      "desc": "糖心 · 分类、标签和 UP 作品独立分页，重整作者识别与详情推荐，新增榜单和社区图文。需原版糖心VLOG 第34版，播放沿用原包。",
       "channel": "test",
       "label": "测试版",
       "id": "tangxin-test",
-      "version": "1.0.0-test.2",
-      "baseVersion": "1.0.0-test.1",
-      "build": 10002,
-      "displayVersion": "测试版 1.0.0-test.2 · 首页与详情优化",
+      "version": "1.0.0-test.3",
+      "baseVersion": "1.0.0-test.2",
+      "build": 10003,
+      "displayVersion": "测试版 1.0.0-test.3 · 分类与详情",
       "recommended": true,
       "highlights": [
         "导入原版糖心VLOG 第34版，或将其 rule.json 放在 hiker://files/tiankong/糖心/",
-        "精选海报可滑动，收藏和稍后看等入口使用本地图标",
-        "详情卡展示封面与信息，设置可切原生卡片，播放和选集逻辑不变"
+        "分类、标签和 UP 作品独立打开，支持分组浏览和排序",
+        "详情不再把当前用户当成 UP，展示分类标签与推荐作品",
+        "新增糖女郎、榜单、短剧目录和社区图文入口"
       ]
     }
   ]
