@@ -1,8 +1,8 @@
 {
   "schema": 8,
-  "revision": "202612131855",
+  "revision": "202612131918",
   "name": "天空的海阔云仓库",
-  "updated": "2026-12-13 18:55",
+  "updated": "2026-12-13 19:18",
   "taxonomy": {
     "categories": [
       {
@@ -637,9 +637,9 @@
     {
       "id": "oneapp",
       "name": "ONE一个",
-      "version": "Test 1.0.0-test.5",
-      "desc": "结合一个APP杂志UI与v2.5全能引擎：日更/发现/图集/写真/漫画/原生专辑/多线路MP4视频点播与评论二级回复，零GitHub依赖。",
-      "path": "apps/video/oneapp/oneapp_local_test_v100_t5.txt",
+      "version": "Test 1.0.0-test.6",
+      "desc": "移植书源零阻塞直连与多线播放：日更/发现/图集/写真/漫画/原生专辑/MP4直连与多线切线/电台音频/300s缓存，零GitHub依赖。",
+      "path": "apps/video/oneapp/oneapp_local_test_v100_t6.txt",
       "entryType": "channel-group",
       "channelsPath": "apps/video/oneapp/channels.json",
       "category": "video",
@@ -658,7 +658,7 @@
         "界面"
       ],
       "mode": "local",
-      "updatedAt": "2026-12-07",
+      "updatedAt": "2026-12-13",
       "sort": 48,
       "featured": true,
       "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/oneapp/assets/v1/logo.png"
