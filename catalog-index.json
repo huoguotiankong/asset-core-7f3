@@ -1,17 +1,17 @@
 {
   "schema": 2,
-  "sourceCommit": "8a2ca9e0971bb0a39871a39182b1dff71c1e9367",
+  "sourceCommit": "19b620078b44ec16d53014a2c3e7bdd5570933d3",
   "sourceMode": "public-actions",
-  "revision": "202612132352",
-  "updated": "2026-12-13 23:52",
-  "indexUpdatedAt": "2026-12-13 23:52",
-  "manifestSha256": "4da536d76400e311e65296cdb56bdf1d790450c31b4433ba327ee92ffc5b4f7c",
-  "channelCount": 29,
+  "revision": "202612140014",
+  "updated": "2026-12-14 00:14",
+  "indexUpdatedAt": "2026-12-14 00:14",
+  "manifestSha256": "522c8d1f0eca19dc2fb17266e61ac57c5f3329e7574b33c83967e46299cc2805",
+  "channelCount": 30,
   "manifest": {
     "schema": 8,
-    "revision": "202612132352",
+    "revision": "202612140014",
     "name": "天空的海阔云仓库",
-    "updated": "2026-12-13 23:52",
+    "updated": "2026-12-14 00:14",
     "taxonomy": {
       "categories": [
         {
@@ -877,9 +877,34 @@
         ],
         "sort": 64,
         "featured": false
+      },
+      {
+        "name": "91三级片",
+        "path": "apps/video/91sanji/91sanji_local_test_v1_0_0_test_1_b10001.txt",
+        "mode": "local",
+        "updatedAt": "2026-12-14",
+        "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/f7e99c7c942ee1aeb854ea7e2bb60be52295c400/apps/video/91sanji/assets/logo.png",
+        "desc": "91三级片 · 仅限成年人。原站界面与本地片库切换，支持分类、榜单、影人、资讯、关注收藏和原站播放。",
+        "id": "91sanji",
+        "version": "Test 1.0.0-test.1",
+        "entryType": "channel-group",
+        "channelsPath": "apps/video/91sanji/channels.json",
+        "category": "video",
+        "categoryName": "视频",
+        "subCategory": "综合内容",
+        "tags": [
+          "本地",
+          "测试",
+          "视频",
+          "收藏",
+          "搜索",
+          "分类"
+        ],
+        "sort": 65,
+        "featured": false
       }
     ],
-    "updatedAt": "2026-12-13 23:52"
+    "updatedAt": "2026-12-14 00:14"
   },
   "channels": {
     "apps/tools/rule-repo/channels.json": {
@@ -1120,6 +1145,36 @@
             "27 大分类 + 岛国AV + 短视频 + 吃瓜 + 小说 + 全站搜索"
           ],
           "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/91hub/assets/v1/logo.png"
+        }
+      ]
+    },
+    "apps/video/91sanji/channels.json": {
+      "schema": 4,
+      "id": "91sanji",
+      "name": "91三级片",
+      "versionPolicy": "tiankong-two-channel-v1",
+      "updatedAt": "2026-12-14 00:14",
+      "channels": [
+        {
+          "name": "91三级片",
+          "path": "apps/video/91sanji/91sanji_local_test_v1_0_0_test_1_b10001.txt",
+          "mode": "local",
+          "updatedAt": "2026-12-14",
+          "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/f7e99c7c942ee1aeb854ea7e2bb60be52295c400/apps/video/91sanji/assets/logo.png",
+          "desc": "91三级片 · 仅限成年人。原站界面与本地片库切换，支持分类、榜单、影人、资讯、关注收藏和原站播放。",
+          "channel": "test",
+          "label": "测试版",
+          "id": "91sanji-test",
+          "version": "1.0.0-test.1",
+          "baseVersion": "1.0.0",
+          "build": 10001,
+          "displayVersion": "测试版 1.0.0-test.1",
+          "recommended": true,
+          "highlights": [
+            "默认嵌入原站首页，可切换本地简体片库",
+            "分区、搜索、榜单、影人、剧集及资讯",
+            "本地片库独立保存收藏与历史，影片和分集由原站播放，待真机验证"
+          ]
         }
       ]
     },
