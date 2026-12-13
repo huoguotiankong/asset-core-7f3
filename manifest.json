@@ -1,8 +1,8 @@
 {
   "schema": 8,
-  "revision": "202612132248",
+  "revision": "202612132302",
   "name": "天空的海阔云仓库",
-  "updated": "2026-12-13 22:48",
+  "updated": "2026-12-13 23:02",
   "taxonomy": {
     "categories": [
       {
@@ -818,7 +818,32 @@
       ],
       "sort": 62,
       "featured": false
+    },
+    {
+      "name": "肉视频",
+      "path": "apps/video/rouvod/rouvod_local_test_v1_0_0_test_1_b10001.txt",
+      "mode": "local",
+      "updatedAt": "2026-12-13",
+      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/d1489833780e6d70803863c0f3009714e2deda2a/apps/video/rouvod/assets/logo.png",
+      "desc": "肉视频 · 仅限成年人。简体中文界面、精选轮播、分组目录、搜索、精选人气榜、收藏与稍后看。",
+      "id": "rouvod",
+      "version": "Test 1.0.0-test.1",
+      "entryType": "channel-group",
+      "channelsPath": "apps/video/rouvod/channels.json",
+      "category": "video",
+      "categoryName": "视频",
+      "subCategory": "综合内容",
+      "tags": [
+        "本地",
+        "测试",
+        "视频",
+        "收藏",
+        "搜索",
+        "分类"
+      ],
+      "sort": 63,
+      "featured": false
     }
   ],
-  "updatedAt": "2026-12-13 22:48"
+  "updatedAt": "2026-12-13 23:02"
 }
