@@ -1,17 +1,17 @@
 {
   "schema": 2,
-  "sourceCommit": "f832555b7189631da5ef737c8da499104ddaad9e",
+  "sourceCommit": "b5b402edeb4bab8fcdf671a8cd770f9b0f61f1c8",
   "sourceMode": "public-actions",
-  "revision": "202612141953",
-  "updated": "2026-12-14 19:53",
-  "indexUpdatedAt": "2026-12-14 19:53",
-  "manifestSha256": "cbb3ff8b372dfb9eb4d3cb9f73925ce30b33c7204b6d5b51d87cefcafe4ff70e",
+  "revision": "202612142017",
+  "updated": "2026-12-14 20:17",
+  "indexUpdatedAt": "2026-12-14 20:17",
+  "manifestSha256": "0dc9c9c5ce9f52f3260b81e97b5b861fab4344e7a38f44dd24422e96b67979a2",
   "channelCount": 31,
   "manifest": {
     "schema": 8,
-    "revision": "202612141953",
+    "revision": "202612142017",
     "name": "天空的海阔云仓库",
-    "updated": "2026-12-14 19:53",
+    "updated": "2026-12-14 20:17",
     "taxonomy": {
       "categories": [
         {
@@ -905,13 +905,13 @@
       },
       {
         "name": "91社",
-        "path": "apps/video/91shex/91shex_local_test_v1_0_0_test_1_b10001.txt",
+        "path": "apps/video/91shex/91shex_local_test_v1_0_0_test_2_b10002.txt",
         "mode": "local",
         "updatedAt": "2026-12-14",
         "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/f9157a525a077c3e7fe51772c36c73963a8f7fd1/apps/video/91shex/assets/logo.png",
-        "desc": "91社 · 仅限成年人。推荐与最新动态、专题、创作者榜、短剧选集、封面与原生点播。",
+        "desc": "91社 · 仅限成年人。创作者头像、图文动态、专题、短剧选集与原生点播。",
         "id": "91shex",
-        "version": "Test 1.0.0-test.1",
+        "version": "Test 1.0.0-test.2",
         "entryType": "channel-group",
         "channelsPath": "apps/video/91shex/channels.json",
         "category": "video",
@@ -929,7 +929,7 @@
         "featured": false
       }
     ],
-    "updatedAt": "2026-12-14 19:53"
+    "updatedAt": "2026-12-14 20:17"
   },
   "channels": {
     "apps/tools/rule-repo/channels.json": {
@@ -1208,27 +1208,27 @@
       "id": "91shex",
       "name": "91社",
       "versionPolicy": "tiankong-two-channel-v1",
-      "updatedAt": "2026-12-14 19:53",
+      "updatedAt": "2026-12-14 20:17",
       "channels": [
         {
           "name": "91社",
-          "path": "apps/video/91shex/91shex_local_test_v1_0_0_test_1_b10001.txt",
+          "path": "apps/video/91shex/91shex_local_test_v1_0_0_test_2_b10002.txt",
           "mode": "local",
           "updatedAt": "2026-12-14",
           "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/f9157a525a077c3e7fe51772c36c73963a8f7fd1/apps/video/91shex/assets/logo.png",
-          "desc": "91社 · 仅限成年人。推荐与最新动态、专题、创作者榜、短剧选集、封面与原生点播。",
+          "desc": "91社 · 仅限成年人。创作者头像、图文动态、专题、短剧选集与原生点播。",
           "channel": "test",
           "label": "测试版",
           "id": "91shex-test",
-          "version": "1.0.0-test.1",
+          "version": "1.0.0-test.2",
           "baseVersion": "1.0.0",
-          "build": 10001,
-          "displayVersion": "测试版 1.0.0-test.1",
+          "build": 10002,
+          "displayVersion": "测试版 1.0.0-test.2",
           "recommended": true,
           "highlights": [
-            "推荐、关注、最新、专题和创作者作品页",
-            "原生图文信息流、双列切换、搜索、收藏和历史",
-            "帖子多视频与合集分集直接交给海阔播放，待真机验证"
+            "帖子与博客按原顺序展示正文和配图",
+            "首页、详情、榜单支持头像进入作品页",
+            "正文内视频封面可原生点播，待真机验证"
           ]
         }
       ]
