@@ -1,8 +1,8 @@
 {
   "schema": 8,
-  "revision": "202612142157",
+  "revision": "202612142225",
   "name": "天空的海阔云仓库",
-  "updated": "2026-12-14 21:57",
+  "updated": "2026-12-14 22:25",
   "taxonomy": {
     "categories": [
       {
@@ -871,13 +871,13 @@
     },
     {
       "name": "91三级片",
-      "path": "apps/video/91sanji/91sanji_local_test_v1_0_0_test_3_b10003.txt",
+      "path": "apps/video/91sanji/91sanji_local_test_v1_0_0_test_4_b10004.txt",
       "mode": "local",
       "updatedAt": "2026-12-14",
       "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/f7e99c7c942ee1aeb854ea7e2bb60be52295c400/apps/video/91sanji/assets/logo.png",
-      "desc": "91三级片 · 仅限成年人。本机记住首次确认，支持演员头像、地区和首字母筛选、五类榜单与原生播放。",
+      "desc": "91三级片 · 仅限成年人。资讯按原文展示图文和视频，分类与标签原页切换。",
       "id": "91sanji",
-      "version": "Test 1.0.0-test.3",
+      "version": "Test 1.0.0-test.4",
       "entryType": "channel-group",
       "channelsPath": "apps/video/91sanji/channels.json",
       "category": "video",
@@ -920,5 +920,5 @@
       "featured": false
     }
   ],
-  "updatedAt": "2026-12-14 21:57"
+  "updatedAt": "2026-12-14 22:25"
 }

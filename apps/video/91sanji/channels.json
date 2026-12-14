@@ -3,27 +3,27 @@
   "id": "91sanji",
   "name": "91三级片",
   "versionPolicy": "tiankong-two-channel-v1",
-  "updatedAt": "2026-12-14 21:57",
+  "updatedAt": "2026-12-14 22:25",
   "channels": [
     {
       "name": "91三级片",
-      "path": "apps/video/91sanji/91sanji_local_test_v1_0_0_test_3_b10003.txt",
+      "path": "apps/video/91sanji/91sanji_local_test_v1_0_0_test_4_b10004.txt",
       "mode": "local",
       "updatedAt": "2026-12-14",
       "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/f7e99c7c942ee1aeb854ea7e2bb60be52295c400/apps/video/91sanji/assets/logo.png",
-      "desc": "91三级片 · 仅限成年人。本机记住首次确认，支持演员头像、地区和首字母筛选、五类榜单与原生播放。",
+      "desc": "91三级片 · 仅限成年人。资讯按原文展示图文和视频，分类与标签原页切换。",
       "channel": "test",
       "label": "测试版",
       "id": "91sanji-test",
-      "version": "1.0.0-test.3",
+      "version": "1.0.0-test.4",
       "baseVersion": "1.0.0",
-      "build": 10003,
-      "displayVersion": "测试版 1.0.0-test.3",
+      "build": 10004,
+      "displayVersion": "测试版 1.0.0-test.4",
       "recommended": true,
       "highlights": [
-        "默认本地片库，首次年龄确认可在设置中重置",
-        "明星与出演改用四列头像，支持地区和 A–Z 筛选",
-        "补齐分类、最新与最热排序、日周月总榜，优化封面排版"
+        "资讯保留长段落、配图、内嵌视频和关联影片",
+        "分类、排序、地区、字母和榜期同页切换",
+        "列表进入详情后点标签返回原列表更新"
       ]
     }
   ]
