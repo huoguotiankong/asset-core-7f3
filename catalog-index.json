@@ -1,17 +1,17 @@
 {
   "schema": 2,
-  "sourceCommit": "7f4ce2a73ed213a0a282760997f0bb2ee64407e7",
+  "sourceCommit": "76c4584a2f86fd3c72e8f2d0786d7f5464ee2851",
   "sourceMode": "public-actions",
-  "revision": "202612142350",
-  "updated": "2026-12-14 23:50",
-  "indexUpdatedAt": "2026-12-14 23:50",
-  "manifestSha256": "90d622ba5bf190df556a5c688285acee309df254ee0444363fced6503b64758b",
+  "revision": "202612150008",
+  "updated": "2026-12-15 00:08",
+  "indexUpdatedAt": "2026-12-15 00:08",
+  "manifestSha256": "7b544e4f25a60358deb651568a311088144bb9323dc21531e7cd0a41e4ee1531",
   "channelCount": 31,
   "manifest": {
     "schema": 8,
-    "revision": "202612142350",
+    "revision": "202612150008",
     "name": "天空的海阔云仓库",
-    "updated": "2026-12-14 23:50",
+    "updated": "2026-12-15 00:08",
     "taxonomy": {
       "categories": [
         {
@@ -330,8 +330,8 @@
       {
         "id": "javbus",
         "name": "JavBus",
-        "version": "Stable 2.0.0 / Test 2.0.1-test.1",
-        "desc": "Stable 2.0.0 / Build20005 继续冻结；Test 2.0.1-test.1 / Build20101 的 Local-First Runtime 已获用户基础实机确认正常（12 源、106804 bytes）；Shared Playback 与域名控制面均已进入本地包。",
+        "version": "Stable 2.0.0 / Test 3.0.0-test.1",
+        "desc": "Stable 2.0.0 / Build20005 继续冻结；Test 3.0.0-test.1 / Build30001 全量重构（Crimson-Obsidian UI + 10 枚本地 PNG 图标、自动年龄 Cookie 与域名容灾、8组多选组合筛选、共享 JAV 聚合播放引擎、长按磁链云盘直连与自定义搜索）。",
         "path": "apps/video/javbus/javbus_remote_v2_b20005.txt",
         "entryType": "channel-group",
         "channelsPath": "apps/video/javbus/channels.json",
@@ -350,7 +350,7 @@
           "界面"
         ],
         "mode": "remote",
-        "updatedAt": "2026-12-05",
+        "updatedAt": "2026-12-15",
         "sort": 50,
         "featured": true,
         "icon": "https://www.javbus.com/favicon.ico"
@@ -929,7 +929,7 @@
         "featured": false
       }
     ],
-    "updatedAt": "2026-12-14 22:54"
+    "updatedAt": "2026-12-15 00:08"
   },
   "channels": {
     "apps/tools/rule-repo/channels.json": {
@@ -1505,7 +1505,7 @@
       "id": "javbus",
       "name": "JavBus",
       "versionPolicy": "tiankong-two-channel-v1",
-      "updatedAt": "2026-12-05 23:42",
+      "updatedAt": "2026-12-15 00:08",
       "channels": [
         {
           "channel": "stable",
@@ -1534,22 +1534,22 @@
           "label": "测试版",
           "id": "javbus-test",
           "name": "JavBus",
-          "version": "2.1.0-test.1",
+          "version": "3.0.0-test.1",
           "baseVersion": "2.0.0",
-          "build": 21001,
-          "displayVersion": "测试版 2.1.0-test.1 · Tiankong 本地优先",
-          "path": "apps/video/javbus/javbus_local_test_2_1_0_test_1.txt",
+          "build": 30001,
+          "displayVersion": "测试版 3.0.0-test.1 · V3 架构重构",
+          "path": "apps/video/javbus/javbus_local_test_v300_t1.txt",
           "mode": "local",
-          "updatedAt": "2026-12-05",
+          "updatedAt": "2026-12-15",
           "recommended": false,
-          "desc": "Tiankong 本地优先迁移测试版：程序代码打包至 hiker://files/tiankong/JavBus/main.js，日常启动不依赖 GitHub，与正式版同名可直接覆盖升级或回退。",
+          "desc": "V3.0.0-test.1 架构重构版（Crimson-Obsidian UI + 10枚本地PNG图标 + 自动年龄门禁Cookie/域名容灾 + 8组多标签组合筛选 + 共享JAV聚合播放引擎 + 长按磁链6路云盘直连 + 自定义搜索），保留历史收藏与2.1.0-test.1升级摘要。",
           "highlights": [
-            "本地优先零 GitHub 启动",
-            "独立目录 hiker://files/tiankong/JavBus/",
-            "与正式版同名可互相覆盖升级/回退",
-            "保留既有用户数据与设置"
+            "自动年龄 Cookie + 多域名容灾切换，有码/无码与8组多选筛选全量正常加载",
+            "集成共享「JAV 聚合播放引擎」（10源），含内置兜底方案",
+            "磁力列表支持字幕/高清/4K筛选，长按直连 115 / 迅雷 / PikPak / 光鸭 / 123云盘 / 复制",
+            "完整「自定义搜索」管理器，详/搜/播三页同步渲染"
           ],
-          "icon": "https://www.javbus.com/favicon.ico"
+          "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/javbus/assets/v3/logo.png"
         }
       ]
     },
