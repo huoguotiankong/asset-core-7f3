@@ -1,17 +1,17 @@
 {
   "schema": 2,
-  "sourceCommit": "76c4584a2f86fd3c72e8f2d0786d7f5464ee2851",
+  "sourceCommit": "04bb5237520736ddfcb28e91ba2873d06f9a039b",
   "sourceMode": "public-actions",
-  "revision": "202612150008",
-  "updated": "2026-12-15 00:08",
-  "indexUpdatedAt": "2026-12-15 00:08",
-  "manifestSha256": "7b544e4f25a60358deb651568a311088144bb9323dc21531e7cd0a41e4ee1531",
-  "channelCount": 31,
+  "revision": "202612150016",
+  "updated": "2026-12-15 00:16",
+  "indexUpdatedAt": "2026-12-15 00:16",
+  "manifestSha256": "bdce1461aac1b803bb7235a3944759a31fd0a2f622228cd7e8d63a9eef409af9",
+  "channelCount": 32,
   "manifest": {
     "schema": 8,
-    "revision": "202612150008",
+    "revision": "202612150016",
     "name": "天空的海阔云仓库",
-    "updated": "2026-12-15 00:08",
+    "updated": "2026-12-15 00:16",
     "taxonomy": {
       "categories": [
         {
@@ -927,9 +927,34 @@
         ],
         "sort": 66,
         "featured": false
+      },
+      {
+        "name": "123AV",
+        "path": "apps/video/123av/123av_local_test_v1_0_0_test_1_b10001.txt",
+        "mode": "local",
+        "updatedAt": "2026-12-15",
+        "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/15a4f4dd128fddb4e1e96c9740f18924d479e499/apps/video/123av/assets/logo.png",
+        "desc": "123AV · 仅限成年人。中文分类与搜索、演员头像、影片和演员独立收藏。",
+        "id": "123av",
+        "version": "Test 1.0.0-test.1",
+        "entryType": "channel-group",
+        "channelsPath": "apps/video/123av/channels.json",
+        "category": "video",
+        "categoryName": "视频",
+        "subCategory": "综合内容",
+        "tags": [
+          "本地",
+          "测试",
+          "视频",
+          "收藏",
+          "搜索",
+          "分类"
+        ],
+        "sort": 67,
+        "featured": false
       }
     ],
-    "updatedAt": "2026-12-15 00:08"
+    "updatedAt": "2026-12-15 00:16"
   },
   "channels": {
     "apps/tools/rule-repo/channels.json": {
@@ -982,6 +1007,36 @@
             "内置最新目录与版本种子"
           ],
           "icon": "https://cdn.jsdelivr.net/gh/huoguotiankong/asset-core-7f3@main/apps/tools/rule-repo/assets/icon.svg"
+        }
+      ]
+    },
+    "apps/video/123av/channels.json": {
+      "schema": 4,
+      "id": "123av",
+      "name": "123AV",
+      "versionPolicy": "tiankong-two-channel-v1",
+      "updatedAt": "2026-12-15 00:16",
+      "channels": [
+        {
+          "name": "123AV",
+          "path": "apps/video/123av/123av_local_test_v1_0_0_test_1_b10001.txt",
+          "mode": "local",
+          "updatedAt": "2026-12-15",
+          "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/15a4f4dd128fddb4e1e96c9740f18924d479e499/apps/video/123av/assets/logo.png",
+          "desc": "123AV · 仅限成年人。中文分类与搜索、演员头像、影片和演员独立收藏。",
+          "channel": "test",
+          "label": "测试版",
+          "id": "123av-test",
+          "version": "1.0.0-test.1",
+          "baseVersion": "1.0.0",
+          "build": 10001,
+          "displayVersion": "测试版 1.0.0-test.1",
+          "recommended": true,
+          "highlights": [
+            "分类、演员、制作商及系列，支持同页筛选",
+            "影片与演员独立收藏，支持稍后看及播放历史",
+            "海阔视频嗅探与原站备用，待真机验收"
+          ]
         }
       ]
     },
