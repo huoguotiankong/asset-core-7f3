@@ -3,27 +3,27 @@
   "id": "91sanji",
   "name": "91三级片",
   "versionPolicy": "tiankong-two-channel-v1",
-  "updatedAt": "2026-12-14 00:14",
+  "updatedAt": "2026-12-14 19:23",
   "channels": [
     {
       "name": "91三级片",
-      "path": "apps/video/91sanji/91sanji_local_test_v1_0_0_test_1_b10001.txt",
+      "path": "apps/video/91sanji/91sanji_local_test_v1_0_0_test_2_b10002.txt",
       "mode": "local",
       "updatedAt": "2026-12-14",
       "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/f7e99c7c942ee1aeb854ea7e2bb60be52295c400/apps/video/91sanji/assets/logo.png",
-      "desc": "91三级片 · 仅限成年人。原站界面与本地片库切换，支持分类、榜单、影人、资讯、关注收藏和原站播放。",
+      "desc": "91三级片 · 仅限成年人。本地片库支持封面、单片及分集直接播放，保留原网页备用入口。",
       "channel": "test",
       "label": "测试版",
       "id": "91sanji-test",
-      "version": "1.0.0-test.1",
+      "version": "1.0.0-test.2",
       "baseVersion": "1.0.0",
-      "build": 10001,
-      "displayVersion": "测试版 1.0.0-test.1",
+      "build": 10002,
+      "displayVersion": "测试版 1.0.0-test.2",
       "recommended": true,
       "highlights": [
-        "默认嵌入原站首页，可切换本地简体片库",
-        "分区、搜索、榜单、影人、剧集及资讯",
-        "本地片库独立保存收藏与历史，影片和分集由原站播放，待真机验证"
+        "本地首页、分类、搜索、榜单与详情显示封面",
+        "单片和分集点按后直接交给海阔播放",
+        "原网页独立备用，待真机验证"
       ]
     }
   ]
