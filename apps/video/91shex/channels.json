@@ -1,0 +1,30 @@
+{
+  "schema": 4,
+  "id": "91shex",
+  "name": "91社",
+  "versionPolicy": "tiankong-two-channel-v1",
+  "updatedAt": "2026-12-14 19:53",
+  "channels": [
+    {
+      "name": "91社",
+      "path": "apps/video/91shex/91shex_local_test_v1_0_0_test_1_b10001.txt",
+      "mode": "local",
+      "updatedAt": "2026-12-14",
+      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/f9157a525a077c3e7fe51772c36c73963a8f7fd1/apps/video/91shex/assets/logo.png",
+      "desc": "91社 · 仅限成年人。推荐与最新动态、专题、创作者榜、短剧选集、封面与原生点播。",
+      "channel": "test",
+      "label": "测试版",
+      "id": "91shex-test",
+      "version": "1.0.0-test.1",
+      "baseVersion": "1.0.0",
+      "build": 10001,
+      "displayVersion": "测试版 1.0.0-test.1",
+      "recommended": true,
+      "highlights": [
+        "推荐、关注、最新、专题和创作者作品页",
+        "原生图文信息流、双列切换、搜索、收藏和历史",
+        "帖子多视频与合集分集直接交给海阔播放，待真机验证"
+      ]
+    }
+  ]
+}
