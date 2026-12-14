@@ -3,27 +3,26 @@
   "id": "123av",
   "name": "123AV",
   "versionPolicy": "tiankong-two-channel-v1",
-  "updatedAt": "2026-12-15 00:16",
+  "updatedAt": "2026-12-15 00:28",
   "channels": [
     {
       "name": "123AV",
-      "path": "apps/video/123av/123av_local_test_v1_0_0_test_1_b10001.txt",
+      "path": "apps/video/123av/123av_local_test_v1_0_0_test_2_b10002.txt",
       "mode": "local",
       "updatedAt": "2026-12-15",
       "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/15a4f4dd128fddb4e1e96c9740f18924d479e499/apps/video/123av/assets/logo.png",
-      "desc": "123AV · 仅限成年人。中文分类与搜索、演员头像、影片和演员独立收藏。",
+      "desc": "123AV · 仅限成年人。点播直接获取视频流，首页独立导航，影片及演员分开收藏。",
       "channel": "test",
       "label": "测试版",
       "id": "123av-test",
-      "version": "1.0.0-test.1",
+      "version": "1.0.0-test.2",
       "baseVersion": "1.0.0",
-      "build": 10001,
-      "displayVersion": "测试版 1.0.0-test.1",
+      "build": 10002,
+      "displayVersion": "测试版 1.0.0-test.2",
       "recommended": true,
       "highlights": [
-        "分类、演员、制作商及系列，支持同页筛选",
-        "影片与演员独立收藏，支持稍后看及播放历史",
-        "海阔视频嗅探与原站备用，待真机验收"
+        "修复点击播放显示封面，改用原生 HLS 播放",
+        "新片、热门等主导航只在首页显示，分类保留本页筛选"
       ]
     }
   ]

@@ -1,8 +1,8 @@
 {
   "schema": 8,
-  "revision": "202612150016",
+  "revision": "202612150028",
   "name": "天空的海阔云仓库",
-  "updated": "2026-12-15 00:16",
+  "updated": "2026-12-15 00:28",
   "taxonomy": {
     "categories": [
       {
@@ -921,13 +921,13 @@
     },
     {
       "name": "123AV",
-      "path": "apps/video/123av/123av_local_test_v1_0_0_test_1_b10001.txt",
+      "path": "apps/video/123av/123av_local_test_v1_0_0_test_2_b10002.txt",
       "mode": "local",
       "updatedAt": "2026-12-15",
       "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/15a4f4dd128fddb4e1e96c9740f18924d479e499/apps/video/123av/assets/logo.png",
-      "desc": "123AV · 仅限成年人。中文分类与搜索、演员头像、影片和演员独立收藏。",
+      "desc": "123AV · 仅限成年人。点播直接获取视频流，首页独立导航，影片及演员分开收藏。",
       "id": "123av",
-      "version": "Test 1.0.0-test.1",
+      "version": "Test 1.0.0-test.2",
       "entryType": "channel-group",
       "channelsPath": "apps/video/123av/channels.json",
       "category": "video",
@@ -945,5 +945,5 @@
       "featured": false
     }
   ],
-  "updatedAt": "2026-12-15 00:16"
+  "updatedAt": "2026-12-15 00:28"
 }
