@@ -1,17 +1,17 @@
 {
   "schema": 2,
-  "sourceCommit": "89e8dac10df9f0a94b1a9b9a875484d4eb805caa",
+  "sourceCommit": "2d86ec6ded44b11ff5442a61dfbc9201f54b233a",
   "sourceMode": "public-actions",
-  "revision": "202612150028",
-  "updated": "2026-12-15 00:28",
-  "indexUpdatedAt": "2026-12-15 00:28",
-  "manifestSha256": "a1e572c0a41bfc9a57ea16fe61a6e4e4a92631f946ba3ca12eff23663bf5543a",
+  "revision": "202612150044",
+  "updated": "2026-12-15 00:44",
+  "indexUpdatedAt": "2026-12-15 00:44",
+  "manifestSha256": "ad74dbdb75c4eb0561217a97a11a3d9da2589d5bdd627cb66968a44fc2695154",
   "channelCount": 32,
   "manifest": {
     "schema": 8,
-    "revision": "202612150028",
+    "revision": "202612150044",
     "name": "天空的海阔云仓库",
-    "updated": "2026-12-15 00:28",
+    "updated": "2026-12-15 00:44",
     "taxonomy": {
       "categories": [
         {
@@ -85,13 +85,13 @@
         "subCategory": "共享脚本",
         "type": "tool",
         "mode": "local",
-        "version": "2.0.0-test.2",
-        "build": 20002,
-        "updatedAt": "2026-12-06",
-        "path": "shared/jav-playback/jav_playback_local_test_v200_t2.txt",
+        "version": "2.0.0-test.3",
+        "build": 20003,
+        "updatedAt": "2026-12-15",
+        "path": "shared/jav-playback/jav_playback_local_test_v200_t3.txt",
         "channelsPath": "shared/jav-playback/channels.json",
-        "icon": "https://www.google.com/s2/favicons?domain=missav.ws&sz=128",
-        "desc": "通用可独立更新的 JAV 多源聚合播放脚本（11 源），更新后 JavDB v3 / JavBus / JavMenu 等全部 JAV 小程序无需更新即可共享生效。",
+        "icon": "https://www.google.com/s2/favicons?domain=missav.ai&sz=128",
+        "desc": "10 个共享播放源。MissAV、123AV、Jable 优先，前两个源默认选择可用的最高画质。",
         "tags": [
           "共享脚本",
           "JAV播放",
@@ -954,7 +954,7 @@
         "featured": false
       }
     ],
-    "updatedAt": "2026-12-15 00:28"
+    "updatedAt": "2026-12-15 00:44"
   },
   "channels": {
     "apps/tools/rule-repo/channels.json": {
@@ -2295,28 +2295,27 @@
       "id": "jav-playback",
       "name": "JAV 聚合播放引擎",
       "versionPolicy": "tiankong-two-channel-v1",
-      "updatedAt": "2026-12-06 00:52",
+      "updatedAt": "2026-12-15 00:44",
       "channels": [
         {
           "channel": "test",
           "label": "测试版",
           "id": "jav-playback-test",
           "name": "JAV 聚合播放引擎",
-          "version": "2.0.0-test.2",
-          "build": 20002,
-          "displayVersion": "测试版 2.0.0-test.2 · 实测 10 源修复版 + 原站图标 + CF嗅探回退",
-          "path": "shared/jav-playback/jav_playback_local_test_v200_t2.txt",
+          "version": "2.0.0-test.3",
+          "build": 20003,
+          "displayVersion": "测试版 2.0.0-test.3 · 选版与高清播放",
+          "path": "shared/jav-playback/jav_playback_local_test_v200_t3.txt",
           "mode": "local",
-          "updatedAt": "2026-12-06",
+          "updatedAt": "2026-12-15",
           "recommended": true,
-          "desc": "实测修复失效源并移除超时死链，保留/新增 10 个有效播放源（MissAV、Netflav、JavGuru、JavHD、Jable、123AV、AV01、NJav、SupJav、磁力聚搜）；全部更换为 HTTP 200 原站官网图标；遇 Cloudflare 403 自动回退海阔 video:// 嗅探播放。",
+          "desc": "10 个共享播放源。MissAV、123AV、Jable 优先，前两个源默认选择可用的最高画质。",
           "highlights": [
-            "新增实测直连 HTTP 200 的 Netflav、JavHD 源，移除超时死链",
-            "Cloudflare 拦截源（MissAV/Jable/123AV/NJav/SupJav）自动回退 video:// 嗅探播放",
-            "全部 10 源更换为实测 HTTP 200 原网站图标",
-            "独立共享脚本，更新后 JavDB v3 等小程序免升级自动生效"
+            "MissAV 使用 missav.ai，保留中文字幕、无码流出等选项",
+            "123AV 按分段解析视频流，排除封面图片",
+            "前三位调整为 MissAV、123AV、Jable，其余顺序不变"
           ],
-          "icon": "https://www.google.com/s2/favicons?domain=missav.ws&sz=128"
+          "icon": "https://www.google.com/s2/favicons?domain=missav.ai&sz=128"
         }
       ]
     }
