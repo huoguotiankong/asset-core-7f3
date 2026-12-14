@@ -1,8 +1,8 @@
 {
   "schema": 8,
-  "revision": "202612142254",
+  "revision": "202612142350",
   "name": "天空的海阔云仓库",
-  "updated": "2026-12-14 22:54",
+  "updated": "2026-12-14 23:50",
   "taxonomy": {
     "categories": [
       {
@@ -349,8 +349,8 @@
     {
       "id": "myav",
       "name": "MyAv",
-      "version": "Stable 0.1.0 / Test 1.0.0-test.1",
-      "desc": "Stable 0.1.0 / Build10112 继续冻结；Test 1.0.0-test.1（Build 20001）全面重制午夜钴蓝 UI 与本地 PNG 图标，并对齐 JavDB v3 合入「JAV 聚合播放引擎」、长按磁链调用云盘（115/迅雷/PikPak/光鸭动态路由/123云盘）及「自定义搜索」。",
+      "version": "Stable 0.1.0 / Test 1.0.0-test.2",
+      "desc": "Stable 0.1.0 / Build10112 继续冻结；Test 1.0.0-test.2（Build 20002）补全无码/FC2/在线视频 6 大频道与 atob 解包、#Magnet-cont Base64 磁力解码、Ttype=2 全部 9 维筛选与 14 类索引、td 详情作用域及 5 区搜索，并保留「JAV 聚合播放引擎」、云盘长按与「自定义搜索」。",
       "path": "apps/video/myav/myav_remote_stable_v1_b10112.txt",
       "entryType": "channel-group",
       "channelsPath": "apps/video/myav/channels.json",
@@ -370,7 +370,7 @@
         "界面"
       ],
       "mode": "remote",
-      "updatedAt": "2026-12-13",
+      "updatedAt": "2026-12-14",
       "sort": 55,
       "featured": true,
       "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/myav/assets/v1/logo.png"

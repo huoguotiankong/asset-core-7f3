@@ -3,7 +3,7 @@
   "id": "myav",
   "name": "MyAv",
   "versionPolicy": "tiankong-two-channel-v1",
-  "updatedAt": "2026-12-13 20:50",
+  "updatedAt": "2026-12-14 23:50",
   "channels": [
     {
       "channel": "stable",
@@ -33,21 +33,20 @@
       "label": "测试版",
       "id": "myav-test",
       "name": "MyAv",
-      "version": "1.0.0-test.1",
+      "version": "1.0.0-test.2",
       "baseVersion": "0.1.0",
-      "build": 20001,
-      "displayVersion": "测试版 1.0.0-test.1 · Build 20001 · UI重制 + JAV聚合引擎/云盘磁链/自定义搜索",
-      "path": "apps/video/myav/myav_local_test_v100_t1.txt",
+      "build": 20002,
+      "displayVersion": "测试版 1.0.0-test.2 · Build 20002 · 6大频道修复 + atob解包/Base64磁力/9维筛选/VOD直连",
+      "path": "apps/video/myav/myav_local_test_v100_t2.txt",
       "mode": "local",
-      "updatedAt": "2026-12-13",
+      "updatedAt": "2026-12-14",
       "recommended": false,
-      "desc": "MyAv V1.0.0-test.1（Build 20001）：彻底重构单文件本地优先闭合体与午夜钴蓝全新 UI（10 枚 96×96 本地 PNG 图标）；对齐 JavDB v3 原生集成「JAV 聚合播放引擎」（10 源免升级同步 + 内置兜底）、长按磁链调用云盘播放（115 / 迅雷 / PikPak / 光鸭动态路由 / 123云盘 + 中字/4K/高清筛选）与「自定义搜索」完整配置管理。",
+      "desc": "MyAv V1.0.0-test.2（Build 20002）：对照参考规则补全无码（u10.mp23.top）/ FC2（fc2-bt.top）/ 在线视频（v03 + double-Base64 .m3u8）6大频道；新增 atob() DOM解包、#Magnet-cont Base64URL 磁力解码（GiB/MiB/KiB）、Ttype=2 全部 9 维筛选 + 首页快捷筛选、14类 tagslist 索引 + 热门标签页、td 精确详情作用域与 5 区 SearchType 搜索；保留 JavDB v3「JAV 聚合播放引擎」、6 项云盘长按与「自定义搜索」。",
       "highlights": [
-        "午夜钴蓝全新 Tiankong UI，10 枚 96×96 本地 PNG 图标，零 GitHub 运行期依赖",
-        "对齐 JavDB v3 自动加载「JAV 聚合播放引擎」（hiker://files/tiankong/shared/jav-playback/main.js），内置 10 源兜底",
-        "长按磁链 6 项云盘菜单：115 / 迅雷 / PikPak / 光鸭（动态发现磁力页面）/ 123云盘 / 复制磁链 + 中字/4K/高清筛选",
-        "内置「自定义搜索」（显示名@@小程序名@@图片链接）添加/修改/删除/排序/4 种样式，在详情与搜索页一键联动",
-        "保留既有 favorites.json / actor_favorites.json / history.json 与全部 javlist.me 原站能力"
+        "修复无码/FC2/在线视频分类空白：sexbt.top 动态子站发现 + atob() 自动解包 + 在线视频双Base64 m3u8 直连播放",
+        "完整解码 #Magnet-cont Base64URL 加密磁力（GiB/MiB/KiB + 字幕/4K/高清筛选 + 6 项云盘长按）",
+        "有码 Ttype=2 全部 9 维筛选 + 首页内联快捷筛选 + 14 类 tagslist 官方索引 + 热门标签与片商新番页 + 长按跳页",
+        "精确 <td> 详情作用域防片商泄露 + 高清大图修复 + 5 区 SearchType（内容/女优/片商）+ 本地 favorites 安全升级"
       ],
       "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/myav/assets/v1/logo.png"
     }
