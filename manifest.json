@@ -1,8 +1,8 @@
 {
   "schema": 8,
-  "revision": "202612142017",
+  "revision": "202612142047",
   "name": "天空的海阔云仓库",
-  "updated": "2026-12-14 20:17",
+  "updated": "2026-12-14 20:47",
   "taxonomy": {
     "categories": [
       {
@@ -896,13 +896,13 @@
     },
     {
       "name": "91社",
-      "path": "apps/video/91shex/91shex_local_test_v1_0_0_test_2_b10002.txt",
+      "path": "apps/video/91shex/91shex_local_test_v1_0_0_test_3_b10003.txt",
       "mode": "local",
       "updatedAt": "2026-12-14",
       "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/f9157a525a077c3e7fe51772c36c73963a8f7fd1/apps/video/91shex/assets/logo.png",
       "desc": "91社 · 仅限成年人。创作者头像、图文动态、专题、短剧选集与原生点播。",
       "id": "91shex",
-      "version": "Test 1.0.0-test.2",
+      "version": "Test 1.0.0-test.3",
       "entryType": "channel-group",
       "channelsPath": "apps/video/91shex/channels.json",
       "category": "video",
@@ -920,5 +920,5 @@
       "featured": false
     }
   ],
-  "updatedAt": "2026-12-14 20:17"
+  "updatedAt": "2026-12-14 20:47"
 }
