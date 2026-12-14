@@ -3,27 +3,27 @@
   "id": "91sanji",
   "name": "91三级片",
   "versionPolicy": "tiankong-two-channel-v1",
-  "updatedAt": "2026-12-14 22:25",
+  "updatedAt": "2026-12-14 22:54",
   "channels": [
     {
       "name": "91三级片",
-      "path": "apps/video/91sanji/91sanji_local_test_v1_0_0_test_4_b10004.txt",
+      "path": "apps/video/91sanji/91sanji_local_test_v1_0_0_test_5_b10005.txt",
       "mode": "local",
       "updatedAt": "2026-12-14",
       "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/f7e99c7c942ee1aeb854ea7e2bb60be52295c400/apps/video/91sanji/assets/logo.png",
-      "desc": "91三级片 · 仅限成年人。资讯按原文展示图文和视频，分类与标签原页切换。",
+      "desc": "91三级片 · 仅限成年人。明星、资讯等主分类两行常显，播放列表只标记可播放内容。",
       "channel": "test",
       "label": "测试版",
       "id": "91sanji-test",
-      "version": "1.0.0-test.4",
+      "version": "1.0.0-test.5",
       "baseVersion": "1.0.0",
-      "build": 10004,
-      "displayVersion": "测试版 1.0.0-test.4",
+      "build": 10005,
+      "displayVersion": "测试版 1.0.0-test.5",
       "recommended": true,
       "highlights": [
-        "资讯保留长段落、配图、内嵌视频和关联影片",
-        "分类、排序、地区、字母和榜期同页切换",
-        "列表进入详情后点标签返回原列表更新"
+        "首页和分类首屏直接显示电影、AI剧场、明星、资讯、榜单和全部分类",
+        "原生选集只标记播放项，排除收藏、原网页等操作",
+        "修复最新上映第二页地址，保留同页分类切换"
       ]
     }
   ]
