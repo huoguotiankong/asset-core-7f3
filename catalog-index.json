@@ -1,10 +1,10 @@
 {
   "schema": 2,
-  "sourceCommit": "23ce9fc8f4a7d3ad21f508d2479e496298e0b410",
+  "sourceCommit": "604c08053f809a7f3466d3558b0a642184ff301f",
   "sourceMode": "public-actions",
   "revision": "202612150044",
   "updated": "2026-12-15 00:44",
-  "indexUpdatedAt": "2026-12-15 19:36",
+  "indexUpdatedAt": "2026-12-15 20:15",
   "manifestSha256": "ad74dbdb75c4eb0561217a97a11a3d9da2589d5bdd627cb66968a44fc2695154",
   "channelCount": 32,
   "manifest": {
@@ -1642,7 +1642,7 @@
       "id": "javdb-v3",
       "name": "JavDB v3",
       "versionPolicy": "tiankong-two-channel-v1",
-      "updatedAt": "2026-12-15 19:36",
+      "updatedAt": "2026-12-15 20:15",
       "channels": [
         {
           "channel": "stable",
@@ -1670,19 +1670,19 @@
           "label": "测试版",
           "id": "javdb-v3-test",
           "name": "JavDB v3",
-          "version": "4.0.1-test.2",
+          "version": "4.0.1-test.3",
           "baseVersion": "4.0.0",
-          "build": 2026121502,
-          "displayVersion": "测试版 4.0.1-test.2 · APP 优先",
-          "path": "apps/video/javdb/javdb_local_v401_test2.txt",
+          "build": 2026121503,
+          "displayVersion": "测试版 4.0.1-test.3 · 网页备用",
+          "path": "apps/video/javdb/javdb_local_v401_test3.txt",
           "mode": "local",
           "updatedAt": "2026-12-15",
           "recommended": false,
-          "desc": "恢复原首页布局，每页先请求 APP。服务端仍可能要求升级，部分列表在请求失败后使用网页备用数据。",
+          "desc": "APP 优先，补充网页分类、作品与详情。受限内容仍需相应权限。",
           "highlights": [
-            "移除网页翻页锁定和首页额外按钮",
-            "分类、排行和演员列表补充备用数据",
-            "旧网页收藏按番号重新匹配 APP 详情"
+            "网页备用支持片库、分类、演员、系列、片商、资讯和排行",
+            "详情补充预览、磁链、短评及关联作品",
+            "同级筛选原页刷新，网页登录态默认关闭"
           ],
           "icon": "https://javdb.com/favicon.ico"
         }
