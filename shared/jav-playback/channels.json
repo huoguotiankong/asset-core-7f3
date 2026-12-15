@@ -3,25 +3,25 @@
   "id": "jav-playback",
   "name": "JAV 聚合播放引擎",
   "versionPolicy": "tiankong-two-channel-v1",
-  "updatedAt": "2026-12-15 00:44",
+  "updatedAt": "2026-12-15 22:25",
   "channels": [
     {
       "channel": "test",
       "label": "测试版",
       "id": "jav-playback-test",
       "name": "JAV 聚合播放引擎",
-      "version": "2.0.0-test.3",
-      "build": 20003,
-      "displayVersion": "测试版 2.0.0-test.3 · 选版与高清播放",
-      "path": "shared/jav-playback/jav_playback_local_test_v200_t3.txt",
+      "version": "2.0.0-test.4",
+      "build": 20004,
+      "displayVersion": "测试版 2.0.0-test.4 · 六源播放",
+      "path": "shared/jav-playback/jav_playback_local_test_v200_t4.txt",
       "mode": "local",
       "updatedAt": "2026-12-15",
       "recommended": true,
-      "desc": "10 个共享播放源。MissAV、123AV、Jable 优先，前两个源默认选择可用的最高画质。",
+      "desc": "六源按 MissAV、123AV、Jable、7MMTV、麻豆社、TaiAV 排列。保留 MissAV 选版及前两源最高画质优先。",
       "highlights": [
-        "MissAV 使用 missav.ai，保留中文字幕、无码流出等选项",
-        "123AV 按分段解析视频流，排除封面图片",
-        "前三位调整为 MissAV、123AV、Jable，其余顺序不变"
+        "移除其他七个搜索源，默认每行三个入口",
+        "7MMTV 支持选版后交由海阔解析",
+        "麻豆社兼容有无横线番号，TaiAV 支持选集"
       ],
       "icon": "https://www.google.com/s2/favicons?domain=missav.ai&sz=128"
     }

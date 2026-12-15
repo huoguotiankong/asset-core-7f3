@@ -1,8 +1,8 @@
 {
   "schema": 8,
-  "revision": "202612152204",
+  "revision": "202612152225",
   "name": "天空的海阔云仓库",
-  "updated": "2026-12-15 22:04",
+  "updated": "2026-12-15 22:25",
   "taxonomy": {
     "categories": [
       {
@@ -76,13 +76,13 @@
       "subCategory": "共享脚本",
       "type": "tool",
       "mode": "local",
-      "version": "2.0.0-test.3",
-      "build": 20003,
+      "version": "2.0.0-test.4",
+      "build": 20004,
       "updatedAt": "2026-12-15",
-      "path": "shared/jav-playback/jav_playback_local_test_v200_t3.txt",
+      "path": "shared/jav-playback/jav_playback_local_test_v200_t4.txt",
       "channelsPath": "shared/jav-playback/channels.json",
       "icon": "https://www.google.com/s2/favicons?domain=missav.ai&sz=128",
-      "desc": "10 个共享播放源。MissAV、123AV、Jable 优先，前两个源默认选择可用的最高画质。",
+      "desc": "六源按 MissAV、123AV、Jable、7MMTV、麻豆社、TaiAV 排列。保留 MissAV 选版及前两源最高画质优先。",
       "tags": [
         "共享脚本",
         "JAV播放",
@@ -970,5 +970,5 @@
       "featured": false
     }
   ],
-  "updatedAt": "2026-12-15 21:24"
+  "updatedAt": "2026-12-15 22:25"
 }
