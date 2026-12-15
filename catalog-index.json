@@ -1,17 +1,17 @@
 {
   "schema": 2,
-  "sourceCommit": "060e1995895779c7ec85a1062642d6457b9e3ca5",
+  "sourceCommit": "df62acabcfffdb925963860409f45a31e19d3ed8",
   "sourceMode": "public-actions",
-  "revision": "202612152124",
-  "updated": "2026-12-15 21:24",
-  "indexUpdatedAt": "2026-12-15 21:24",
-  "manifestSha256": "fe3c6c8acb4bbaeb288cb05f1c10e6e55928b7ee0573f20000799bb8e42bca08",
+  "revision": "202612152158",
+  "updated": "2026-12-15 21:58",
+  "indexUpdatedAt": "2026-12-15 21:58",
+  "manifestSha256": "93ecba7eb089ea4b9187f58bd1cddfa0f4f7bd8a085a05edcd89b79378fc9c2c",
   "channelCount": 33,
   "manifest": {
     "schema": 8,
-    "revision": "202612152124",
+    "revision": "202612152158",
     "name": "天空的海阔云仓库",
-    "updated": "2026-12-15 21:24",
+    "updated": "2026-12-15 21:58",
     "taxonomy": {
       "categories": [
         {
@@ -418,8 +418,8 @@
       {
         "id": "javdb-v3",
         "name": "JavDB v3",
-        "version": "Stable 4.0.0 / Test 4.1.0-test.1",
-        "desc": "Stable 4.0.0 / Build2026120604 保持不动；Test 4.1.0-test.1 / Build2026121504 去除失效 App 线路改为纯网页架构并复刻正式版翠绿 UI，支持自动域名容灾、X5 网页登录/CF Cookie 捕获、共享播放引擎与云盘磁链长按。",
+        "version": "Stable 4.0.0 / Test 4.1.0-test.2",
+        "desc": "Stable 4.0.0 / Build2026120604 保持不动；Test 4.1.0-test.2 / Build2026121505 改为纯网页架构并修复旧版升级目录标记校验，支持自动域名容灾、X5 网页登录/CF Cookie 捕获、共享播放引擎与云盘磁链长按。",
         "path": "apps/video/javdb/javdb_local_v400.txt",
         "entryType": "channel-group",
         "channelsPath": "apps/video/javdb/channels.json",
@@ -1667,7 +1667,7 @@
       "id": "javdb-v3",
       "name": "JavDB v3",
       "versionPolicy": "tiankong-two-channel-v1",
-      "updatedAt": "2026-12-15 21:24",
+      "updatedAt": "2026-12-15 21:58",
       "channels": [
         {
           "channel": "stable",
@@ -1695,20 +1695,20 @@
           "label": "测试版",
           "id": "javdb-v3-test",
           "name": "JavDB v3",
-          "version": "4.1.0-test.1",
+          "version": "4.1.0-test.2",
           "baseVersion": "4.0.0",
-          "build": 2026121504,
-          "displayVersion": "测试版 4.1.0-test.1 · 纯网页版（正式版UI复刻）",
-          "path": "apps/video/javdb/javdb_local_test_v410_t1.txt",
+          "build": 2026121505,
+          "displayVersion": "测试版 4.1.0-test.2 · 纯网页版（正式版UI复刻）",
+          "path": "apps/video/javdb/javdb_local_test_v410_t2.txt",
           "mode": "local",
           "updatedAt": "2026-12-15",
           "recommended": false,
-          "desc": "全新单文件纯网页架构（去除失效 App 接口），1:1 复刻正式版 4.0.0 翠绿界面并继承全部本地收藏/历史/自定义搜索配置。支持自动域名故障转移与公告页发现、X5 WebView 一键登录与 CF Cookie 捕获、分类筛选、排行/演员/系列/片商/导演、6 路磁链云盘直连与共享「JAV 聚合播放引擎」。",
+          "desc": "全新单文件纯网页架构（去除失效 App 接口），1:1 复刻正式版 4.0.0 翠绿界面并继承全部本地收藏/历史/自定义搜索配置；4.1.0-test.2 修复从旧版升级时 .tiankong-owner 目录标记不匹配导致无法写入的问题。支持自动域名故障转移与公告页发现、X5 WebView 一键登录与 CF Cookie 捕获、6 路磁链云盘直连与共享「JAV 聚合播放引擎」。",
           "highlights": [
+            "修复从旧版（4.0.0/4.0.1-test）直接升级时的目录标记校验问题（tiankong-javdb-v3）",
             "彻底去除失效 App 线路，全页面改走公开网页与自动镜像域名容灾",
             "完整保留正式版 4.0.0 UI 风格与所有本地收藏/历史/自定义搜索数据",
-            "支持 X5 WebView 登录与 CF 验证 Cookie 自动捕获（无码/FC2/多维标签登录解锁）",
-            "详情页与更多播放同步热加载共享「JAV 聚合播放引擎」及 6 路磁链云盘直连"
+            "支持 X5 WebView 登录与 CF 验证 Cookie 自动捕获及共享「JAV 聚合播放引擎」"
           ],
           "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/javdb/assets/v4/logo.png"
         }
