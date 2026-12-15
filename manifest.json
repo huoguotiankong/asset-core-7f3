@@ -1,8 +1,8 @@
 {
   "schema": 8,
-  "revision": "202612152124",
+  "revision": "202612152158",
   "name": "天空的海阔云仓库",
-  "updated": "2026-12-15 21:24",
+  "updated": "2026-12-15 21:58",
   "taxonomy": {
     "categories": [
       {
@@ -409,8 +409,8 @@
     {
       "id": "javdb-v3",
       "name": "JavDB v3",
-      "version": "Stable 4.0.0 / Test 4.1.0-test.1",
-      "desc": "Stable 4.0.0 / Build2026120604 保持不动；Test 4.1.0-test.1 / Build2026121504 去除失效 App 线路改为纯网页架构并复刻正式版翠绿 UI，支持自动域名容灾、X5 网页登录/CF Cookie 捕获、共享播放引擎与云盘磁链长按。",
+      "version": "Stable 4.0.0 / Test 4.1.0-test.2",
+      "desc": "Stable 4.0.0 / Build2026120604 保持不动；Test 4.1.0-test.2 / Build2026121505 改为纯网页架构并修复旧版升级目录标记校验，支持自动域名容灾、X5 网页登录/CF Cookie 捕获、共享播放引擎与云盘磁链长按。",
       "path": "apps/video/javdb/javdb_local_v400.txt",
       "entryType": "channel-group",
       "channelsPath": "apps/video/javdb/channels.json",
