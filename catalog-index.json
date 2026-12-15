@@ -1,10 +1,10 @@
 {
   "schema": 2,
-  "sourceCommit": "3367e17281e7230c59e212bd5fd0b3d94276ed13",
+  "sourceCommit": "2927e87f739a4989843aae334f625cb2659a452d",
   "sourceMode": "public-actions",
   "revision": "202612152233",
   "updated": "2026-12-15 22:33",
-  "indexUpdatedAt": "2026-12-15 23:13",
+  "indexUpdatedAt": "2026-12-15 23:47",
   "manifestSha256": "4a659e6630d6c238e7a4d18ac62bc3e39a5bdb196c830f9d2545ca57f43fac7d",
   "channelCount": 33,
   "manifest": {
@@ -1918,7 +1918,7 @@
       "id": "myav",
       "name": "MyAv",
       "versionPolicy": "tiankong-two-channel-v1",
-      "updatedAt": "2026-12-14 23:50",
+      "updatedAt": "2026-12-15 23:47",
       "channels": [
         {
           "channel": "stable",
@@ -1948,20 +1948,19 @@
           "label": "测试版",
           "id": "myav-test",
           "name": "MyAv",
-          "version": "1.0.0-test.2",
+          "version": "1.0.0-test.3",
           "baseVersion": "0.1.0",
-          "build": 20002,
-          "displayVersion": "测试版 1.0.0-test.2 · Build 20002 · 6大频道修复 + atob解包/Base64磁力/9维筛选/VOD直连",
-          "path": "apps/video/myav/myav_local_test_v100_t2.txt",
+          "build": 20003,
+          "displayVersion": "测试版 1.0.0-test.3 · 搜索修复",
+          "path": "apps/video/myav/myav_local_test_v100_t3.txt",
           "mode": "local",
-          "updatedAt": "2026-12-14",
+          "updatedAt": "2026-12-15",
           "recommended": false,
-          "desc": "MyAv V1.0.0-test.2（Build 20002）：对照参考规则补全无码（u10.mp23.top）/ FC2（fc2-bt.top）/ 在线视频（v03 + double-Base64 .m3u8）6大频道；新增 atob() DOM解包、#Magnet-cont Base64URL 磁力解码（GiB/MiB/KiB）、Ttype=2 全部 9 维筛选 + 首页快捷筛选、14类 tagslist 索引 + 热门标签页、td 精确详情作用域与 5 区 SearchType 搜索；保留 JavDB v3「JAV 聚合播放引擎」、6 项云盘长按与「自定义搜索」。",
+          "desc": "修复中文关键词重复编码，首页、全局搜索、历史和站内重搜使用相同关键词。支持直接改词、清空、翻页和加载失败重试。",
           "highlights": [
-            "修复无码/FC2/在线视频分类空白：sexbt.top 动态子站发现 + atob() 自动解包 + 在线视频双Base64 m3u8 直连播放",
-            "完整解码 #Magnet-cont Base64URL 加密磁力（GiB/MiB/KiB + 字幕/4K/高清筛选 + 6 项云盘长按）",
-            "有码 Ttype=2 全部 9 维筛选 + 首页内联快捷筛选 + 14 类 tagslist 官方索引 + 热门标签与片商新番页 + 长按跳页",
-            "精确 <td> 详情作用域防片商泄露 + 高清大图修复 + 5 区 SearchType（内容/女优/片商）+ 本地 favorites 安全升级"
+            "修复标题、输入框和搜索历史显示百分号编码",
+            "改词与清空即时生效，重复历史自动合并",
+            "修复中文翻页，欧美和国产区补齐内容、女优、片商搜索"
           ],
           "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/myav/assets/v1/logo.png"
         }
@@ -2059,27 +2058,27 @@
       "id": "rouvod",
       "name": "肉视频",
       "versionPolicy": "tiankong-two-channel-v1",
-      "updatedAt": "2026-12-13 23:02",
+      "updatedAt": "2026-12-15 23:47",
       "channels": [
         {
           "name": "肉视频",
-          "path": "apps/video/rouvod/rouvod_local_test_v1_0_0_test_1_b10001.txt",
+          "path": "apps/video/rouvod/rouvod_local_test_v1_0_0_test_2_b10002.txt",
           "mode": "local",
-          "updatedAt": "2026-12-13",
+          "updatedAt": "2026-12-15",
           "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/d1489833780e6d70803863c0f3009714e2deda2a/apps/video/rouvod/assets/logo.png",
-          "desc": "肉视频 · 仅限成年人。简体中文界面、精选轮播、分组目录、搜索、精选人气榜、收藏与稍后看。",
+          "desc": "首次主动确认年满 18 周岁后在本机记住，重新打开无需重复确认。可到设置重置。保留原有收藏、历史与稍后看。",
           "channel": "test",
           "label": "测试版",
           "id": "rouvod-test",
-          "version": "1.0.0-test.1",
+          "version": "1.0.0-test.2",
           "baseVersion": "1.0.0",
-          "build": 10001,
-          "displayVersion": "测试版 1.0.0-test.1",
+          "build": 10002,
+          "displayVersion": "测试版 1.0.0-test.2 · 记住本机确认",
           "recommended": true,
           "highlights": [
-            "片名、分类与标签本地转简体",
-            "精选分区和独立分类分页，支持双列或三列",
-            "当前作品单独播放，保留网页入口，待真机验证"
+            "升级后首次确认一次，首页、详情与搜索共用本机状态",
+            "设置中可单独重置年龄确认",
+            "首次确认前不加载内容"
           ]
         }
       ]
