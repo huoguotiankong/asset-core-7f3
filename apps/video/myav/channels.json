@@ -3,7 +3,7 @@
   "id": "myav",
   "name": "MyAv",
   "versionPolicy": "tiankong-two-channel-v1",
-  "updatedAt": "2026-12-14 23:50",
+  "updatedAt": "2026-12-15 23:47",
   "channels": [
     {
       "channel": "stable",
@@ -33,20 +33,19 @@
       "label": "测试版",
       "id": "myav-test",
       "name": "MyAv",
-      "version": "1.0.0-test.2",
+      "version": "1.0.0-test.3",
       "baseVersion": "0.1.0",
-      "build": 20002,
-      "displayVersion": "测试版 1.0.0-test.2 · Build 20002 · 6大频道修复 + atob解包/Base64磁力/9维筛选/VOD直连",
-      "path": "apps/video/myav/myav_local_test_v100_t2.txt",
+      "build": 20003,
+      "displayVersion": "测试版 1.0.0-test.3 · 搜索修复",
+      "path": "apps/video/myav/myav_local_test_v100_t3.txt",
       "mode": "local",
-      "updatedAt": "2026-12-14",
+      "updatedAt": "2026-12-15",
       "recommended": false,
-      "desc": "MyAv V1.0.0-test.2（Build 20002）：对照参考规则补全无码（u10.mp23.top）/ FC2（fc2-bt.top）/ 在线视频（v03 + double-Base64 .m3u8）6大频道；新增 atob() DOM解包、#Magnet-cont Base64URL 磁力解码（GiB/MiB/KiB）、Ttype=2 全部 9 维筛选 + 首页快捷筛选、14类 tagslist 索引 + 热门标签页、td 精确详情作用域与 5 区 SearchType 搜索；保留 JavDB v3「JAV 聚合播放引擎」、6 项云盘长按与「自定义搜索」。",
+      "desc": "修复中文关键词重复编码，首页、全局搜索、历史和站内重搜使用相同关键词。支持直接改词、清空、翻页和加载失败重试。",
       "highlights": [
-        "修复无码/FC2/在线视频分类空白：sexbt.top 动态子站发现 + atob() 自动解包 + 在线视频双Base64 m3u8 直连播放",
-        "完整解码 #Magnet-cont Base64URL 加密磁力（GiB/MiB/KiB + 字幕/4K/高清筛选 + 6 项云盘长按）",
-        "有码 Ttype=2 全部 9 维筛选 + 首页内联快捷筛选 + 14 类 tagslist 官方索引 + 热门标签与片商新番页 + 长按跳页",
-        "精确 <td> 详情作用域防片商泄露 + 高清大图修复 + 5 区 SearchType（内容/女优/片商）+ 本地 favorites 安全升级"
+        "修复标题、输入框和搜索历史显示百分号编码",
+        "改词与清空即时生效，重复历史自动合并",
+        "修复中文翻页，欧美和国产区补齐内容、女优、片商搜索"
       ],
       "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/myav/assets/v1/logo.png"
     }
