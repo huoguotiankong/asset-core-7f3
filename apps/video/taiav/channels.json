@@ -1,0 +1,30 @@
+{
+  "schema": 4,
+  "id": "taiav",
+  "name": "TaiAV",
+  "versionPolicy": "tiankong-two-channel-v1",
+  "updatedAt": "2026-12-15 20:46",
+  "channels": [
+    {
+      "name": "TaiAV",
+      "path": "apps/video/taiav/taiav_local_v100_test1.txt",
+      "mode": "local",
+      "updatedAt": "2026-12-15",
+      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/277f434bae63c9e07d58829a040c1efb3ed1167a/apps/video/taiav/assets/logo.png",
+      "desc": "TaiAV · 仅限成年人。分区精选、周月年榜、标签订阅、短剧选集和本地收藏。",
+      "channel": "test",
+      "label": "测试版",
+      "id": "taiav-test",
+      "version": "1.0.0-test.1",
+      "baseVersion": "1.0.0",
+      "build": 10001,
+      "displayVersion": "测试版 1.0.0-test.1",
+      "recommended": true,
+      "highlights": [
+        "按原站分区，支持搜索、热门排行和随机换片",
+        "分类原页切换，影片和标签独立收藏",
+        "单片与剧集按需获取 HLS 地址"
+      ]
+    }
+  ]
+}

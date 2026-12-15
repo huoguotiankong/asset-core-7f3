@@ -1,8 +1,8 @@
 {
   "schema": 8,
-  "revision": "202612150044",
+  "revision": "202612152046",
   "name": "天空的海阔云仓库",
-  "updated": "2026-12-15 00:44",
+  "updated": "2026-12-15 20:46",
   "taxonomy": {
     "categories": [
       {
@@ -943,7 +943,32 @@
       ],
       "sort": 67,
       "featured": false
+    },
+    {
+      "name": "TaiAV",
+      "path": "apps/video/taiav/taiav_local_v100_test1.txt",
+      "mode": "local",
+      "updatedAt": "2026-12-15",
+      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/277f434bae63c9e07d58829a040c1efb3ed1167a/apps/video/taiav/assets/logo.png",
+      "desc": "TaiAV · 仅限成年人。分区精选、周月年榜、标签订阅、短剧选集和本地收藏。",
+      "id": "taiav",
+      "version": "Test 1.0.0-test.1",
+      "entryType": "channel-group",
+      "channelsPath": "apps/video/taiav/channels.json",
+      "category": "video",
+      "categoryName": "视频",
+      "subCategory": "综合内容",
+      "tags": [
+        "本地",
+        "测试",
+        "视频",
+        "收藏",
+        "搜索",
+        "分类"
+      ],
+      "sort": 68,
+      "featured": false
     }
   ],
-  "updatedAt": "2026-12-15 00:44"
+  "updatedAt": "2026-12-15 20:46"
 }
