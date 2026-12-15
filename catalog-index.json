@@ -1,10 +1,10 @@
 {
   "schema": 2,
-  "sourceCommit": "2d86ec6ded44b11ff5442a61dfbc9201f54b233a",
+  "sourceCommit": "7a3cec342e82e80d4abe5317c0f5c9ee468a713e",
   "sourceMode": "public-actions",
   "revision": "202612150044",
   "updated": "2026-12-15 00:44",
-  "indexUpdatedAt": "2026-12-15 00:44",
+  "indexUpdatedAt": "2026-12-15 19:12",
   "manifestSha256": "ad74dbdb75c4eb0561217a97a11a3d9da2589d5bdd627cb66968a44fc2695154",
   "channelCount": 32,
   "manifest": {
@@ -1642,7 +1642,7 @@
       "id": "javdb-v3",
       "name": "JavDB v3",
       "versionPolicy": "tiankong-two-channel-v1",
-      "updatedAt": "2026-12-06 01:04",
+      "updatedAt": "2026-12-15 19:12",
       "channels": [
         {
           "channel": "stable",
@@ -1670,20 +1670,19 @@
           "label": "测试版",
           "id": "javdb-v3-test",
           "name": "JavDB v3",
-          "version": "4.0.0-test.3",
-          "baseVersion": "3.9.42",
-          "build": 2026120603,
-          "displayVersion": "测试版 4.0.0-test.3 · 1.9.39–1.9.43全量特性 + 更多播放直连共享引擎",
-          "path": "apps/video/javdb/javdb_local_test_v400_t3.txt",
+          "version": "4.0.1-test.1",
+          "baseVersion": "4.0.0",
+          "build": 2026121501,
+          "displayVersion": "测试版 4.0.1-test.1 · 首页备用列表与批量管理",
+          "path": "apps/video/javdb/javdb_local_v401_test1.txt",
           "mode": "local",
-          "updatedAt": "2026-12-06",
+          "updatedAt": "2026-12-15",
           "recommended": false,
-          "desc": "修复「更多播放」传参（jdb3_number），现在影片详情点「更多播放」直接调用可独立更新的「JAV 聚合播放引擎」（10 源 + 原站图标 + CF 自动嗅探），同时完整保留 JavDB VIP 播放、官方预览及全部 1.9.39–1.9.43 新功能。",
+          "desc": "接口要求升级时切换公开列表，提供网页搜索和简版详情。",
           "highlights": [
-            "1.9.43：LTX磁链 / LTX可播放 / 可播放(破解) 专区 + 封面破解可播/首种标签",
-            "1.9.42：看短评恢复「上周热评」「上月热评」切换",
-            "1.9.39：高级组合搜索 + 关注动态预设标签删除/一键加回 + 磁链 ED2K 标识",
-            "自动热加载 11 源「JAV 聚合播放引擎」，免更新小程序同步新播放源"
+            "本地影片、演员收藏和历史支持多选移除",
+            "磁链按日期、大小和文件数排序并记忆",
+            "详情标题翻译、文字分享卡与短评复制"
           ],
           "icon": "https://javdb.com/favicon.ico"
         }
