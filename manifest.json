@@ -1,8 +1,8 @@
 {
   "schema": 8,
-  "revision": "202612152233",
+  "revision": "202612161910",
   "name": "天空的海阔云仓库",
-  "updated": "2026-12-15 22:33",
+  "updated": "2026-12-16 19:10",
   "taxonomy": {
     "categories": [
       {
@@ -968,7 +968,32 @@
       ],
       "sort": 68,
       "featured": false
+    },
+    {
+      "name": "她欲",
+      "path": "apps/video/tayu/tayu_local_v100_test1.txt",
+      "mode": "local",
+      "updatedAt": "2026-12-16",
+      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/82fecb6caabac90e1c2493b7f0babbecd00852cf/apps/video/tayu/assets/logo.png",
+      "desc": "她欲 · 仅限成年人。视频与排行、精选合集、演员与标签、观影指南和小说阅读。",
+      "id": "tayu",
+      "version": "Test 1.0.0-test.1",
+      "entryType": "channel-group",
+      "channelsPath": "apps/video/tayu/channels.json",
+      "category": "video",
+      "categoryName": "视频",
+      "subCategory": "综合内容",
+      "tags": [
+        "本地",
+        "测试",
+        "视频",
+        "收藏",
+        "搜索",
+        "分类"
+      ],
+      "sort": 69,
+      "featured": false
     }
   ],
-  "updatedAt": "2026-12-15 22:33"
+  "updatedAt": "2026-12-16 19:10"
 }
