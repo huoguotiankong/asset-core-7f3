@@ -1,17 +1,17 @@
 {
   "schema": 2,
-  "sourceCommit": "55076ffcd2aa85927e6283574f6728bcf820c179",
+  "sourceCommit": "16d63a27b67e2ca1821bf433ea4d88e72bbd369d",
   "sourceMode": "public-actions",
-  "revision": "202612161910",
-  "updated": "2026-12-16 19:10",
-  "indexUpdatedAt": "2026-12-16 19:10",
-  "manifestSha256": "0faa71e44a07cd155a86669cf9f7adb21914c52906b3b03bee676d2a1e5d6edc",
+  "revision": "202612161922",
+  "updated": "2026-12-16 19:22",
+  "indexUpdatedAt": "2026-12-16 19:22",
+  "manifestSha256": "90f6c1b4aa6518e528561e594d125bee8fedc3c67ce4c3095e636479caca8287",
   "channelCount": 34,
   "manifest": {
     "schema": 8,
-    "revision": "202612161910",
+    "revision": "202612161922",
     "name": "天空的海阔云仓库",
-    "updated": "2026-12-16 19:10",
+    "updated": "2026-12-16 19:22",
     "taxonomy": {
       "categories": [
         {
@@ -418,8 +418,8 @@
       {
         "id": "javdb-v3",
         "name": "JavDB v3",
-        "version": "Stable 4.0.0 / Test 4.1.0-test.3",
-        "desc": "Stable 4.0.0 / Build2026120604 保持不动；Test 4.1.0-test.3 / Build2026121506 修复纯网页子页面 JavDB%20v3 跳转报错与分页加载，支持自动域名容灾、X5 网页登录/CF Cookie 捕获、共享播放引擎与云盘磁链长按。",
+        "version": "Stable 4.0.0 / Test 4.1.0-test.5",
+        "desc": "正式版 4.0.0 保持不变。纯网页测试版 4.1.0-test.5 修复网页账号与评论等入口登录报错，保留影片详情、演员筛选和共享播放引擎。",
         "path": "apps/video/javdb/javdb_local_v400.txt",
         "entryType": "channel-group",
         "channelsPath": "apps/video/javdb/channels.json",
@@ -440,7 +440,7 @@
           "界面"
         ],
         "mode": "local",
-        "updatedAt": "2026-12-15",
+        "updatedAt": "2026-12-16",
         "sort": 60,
         "featured": true,
         "icon": "https://javdb.com/favicon.ico",
@@ -1004,7 +1004,7 @@
         "featured": false
       }
     ],
-    "updatedAt": "2026-12-16 19:10"
+    "updatedAt": "2026-12-16 19:22"
   },
   "channels": {
     "apps/tools/rule-repo/channels.json": {
@@ -1692,7 +1692,7 @@
       "id": "javdb-v3",
       "name": "JavDB v3",
       "versionPolicy": "tiankong-two-channel-v1",
-      "updatedAt": "2026-12-15 23:13",
+      "updatedAt": "2026-12-16 19:22",
       "channels": [
         {
           "channel": "stable",
@@ -1720,19 +1720,19 @@
           "label": "测试版",
           "id": "javdb-v3-test",
           "name": "JavDB v3",
-          "version": "4.1.0-test.4",
+          "version": "4.1.0-test.5",
           "baseVersion": "4.0.0",
-          "build": 2026121507,
-          "displayVersion": "测试版 4.1.0-test.4 · 纯网页版",
-          "path": "apps/video/javdb/javdb_local_test_v410_t4.txt",
+          "build": 2026121601,
+          "displayVersion": "测试版 4.1.0-test.5 · 纯网页版",
+          "path": "apps/video/javdb/javdb_local_test_v410_t5.txt",
           "mode": "local",
-          "updatedAt": "2026-12-15",
+          "updatedAt": "2026-12-16",
           "recommended": false,
-          "desc": "纯网页线路。恢复影片详情的评论入口、演员头像和分区排版，修正重复番号与筛选组名。演员作品按网页提供的条件筛选、排序和翻页，保留本地收藏、历史与共享播放引擎。",
+          "desc": "修复网页登录时 mode 未定义导致的白屏。账号中心、评论、筛选和收藏共用登录入口，登录完成后返回刷新原页。",
           "highlights": [
-            "影片详情恢复评论、演员头像和相关推荐，支持网页分开加载的短评",
-            "演员页显示别名、作品数和网页提供的分类标签，按演员分别记住筛选",
-            "修正筛选分类重复、选中项对比度和番号前缀重复"
+            "修复点击网页登录时报错，保留原站登录和验证页面",
+            "登录完成后返回刷新，评论保留当前影片",
+            "兼容上一版覆盖安装，保留收藏、历史和设置"
           ],
           "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/javdb/assets/v4/logo.png"
         }
