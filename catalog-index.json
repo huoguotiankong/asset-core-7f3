@@ -1,17 +1,17 @@
 {
   "schema": 2,
-  "sourceCommit": "2927e87f739a4989843aae334f625cb2659a452d",
+  "sourceCommit": "55076ffcd2aa85927e6283574f6728bcf820c179",
   "sourceMode": "public-actions",
-  "revision": "202612152233",
-  "updated": "2026-12-15 22:33",
-  "indexUpdatedAt": "2026-12-15 23:47",
-  "manifestSha256": "4a659e6630d6c238e7a4d18ac62bc3e39a5bdb196c830f9d2545ca57f43fac7d",
-  "channelCount": 33,
+  "revision": "202612161910",
+  "updated": "2026-12-16 19:10",
+  "indexUpdatedAt": "2026-12-16 19:10",
+  "manifestSha256": "0faa71e44a07cd155a86669cf9f7adb21914c52906b3b03bee676d2a1e5d6edc",
+  "channelCount": 34,
   "manifest": {
     "schema": 8,
-    "revision": "202612152233",
+    "revision": "202612161910",
     "name": "天空的海阔云仓库",
-    "updated": "2026-12-15 22:33",
+    "updated": "2026-12-16 19:10",
     "taxonomy": {
       "categories": [
         {
@@ -977,9 +977,34 @@
         ],
         "sort": 68,
         "featured": false
+      },
+      {
+        "name": "她欲",
+        "path": "apps/video/tayu/tayu_local_v100_test1.txt",
+        "mode": "local",
+        "updatedAt": "2026-12-16",
+        "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/82fecb6caabac90e1c2493b7f0babbecd00852cf/apps/video/tayu/assets/logo.png",
+        "desc": "她欲 · 仅限成年人。视频与排行、精选合集、演员与标签、观影指南和小说阅读。",
+        "id": "tayu",
+        "version": "Test 1.0.0-test.1",
+        "entryType": "channel-group",
+        "channelsPath": "apps/video/tayu/channels.json",
+        "category": "video",
+        "categoryName": "视频",
+        "subCategory": "综合内容",
+        "tags": [
+          "本地",
+          "测试",
+          "视频",
+          "收藏",
+          "搜索",
+          "分类"
+        ],
+        "sort": 69,
+        "featured": false
       }
     ],
-    "updatedAt": "2026-12-15 22:33"
+    "updatedAt": "2026-12-16 19:10"
   },
   "channels": {
     "apps/tools/rule-repo/channels.json": {
@@ -2202,6 +2227,36 @@
             "分类、标签和 UP 作品独立打开，支持分组浏览和排序",
             "详情不再把当前用户当成 UP，展示分类标签与推荐作品",
             "新增糖女郎、榜单、短剧目录和社区图文入口"
+          ]
+        }
+      ]
+    },
+    "apps/video/tayu/channels.json": {
+      "schema": 4,
+      "id": "tayu",
+      "name": "她欲",
+      "versionPolicy": "tiankong-two-channel-v1",
+      "updatedAt": "2026-12-16 19:10",
+      "channels": [
+        {
+          "name": "她欲",
+          "path": "apps/video/tayu/tayu_local_v100_test1.txt",
+          "mode": "local",
+          "updatedAt": "2026-12-16",
+          "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/82fecb6caabac90e1c2493b7f0babbecd00852cf/apps/video/tayu/assets/logo.png",
+          "desc": "她欲 · 仅限成年人。视频与排行、精选合集、演员与标签、观影指南和小说阅读。",
+          "channel": "test",
+          "label": "测试版",
+          "id": "tayu-test",
+          "version": "1.0.0-test.1",
+          "baseVersion": "1.0.0",
+          "build": 10001,
+          "displayVersion": "测试版 1.0.0-test.1",
+          "recommended": true,
+          "highlights": [
+            "分类和排序原页切换，视频、观影指南与小说分别搜索",
+            "按作品获取正片地址，图文保留图片和作品链接",
+            "作品和演员分开收藏，支持标签订阅、稍后看与历史"
           ]
         }
       ]
