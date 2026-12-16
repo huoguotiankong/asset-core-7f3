@@ -1,8 +1,8 @@
 {
   "schema": 8,
-  "revision": "202612161910",
+  "revision": "202612161922",
   "name": "天空的海阔云仓库",
-  "updated": "2026-12-16 19:10",
+  "updated": "2026-12-16 19:22",
   "taxonomy": {
     "categories": [
       {
@@ -409,8 +409,8 @@
     {
       "id": "javdb-v3",
       "name": "JavDB v3",
-      "version": "Stable 4.0.0 / Test 4.1.0-test.3",
-      "desc": "Stable 4.0.0 / Build2026120604 保持不动；Test 4.1.0-test.3 / Build2026121506 修复纯网页子页面 JavDB%20v3 跳转报错与分页加载，支持自动域名容灾、X5 网页登录/CF Cookie 捕获、共享播放引擎与云盘磁链长按。",
+      "version": "Stable 4.0.0 / Test 4.1.0-test.5",
+      "desc": "正式版 4.0.0 保持不变。纯网页测试版 4.1.0-test.5 修复网页账号与评论等入口登录报错，保留影片详情、演员筛选和共享播放引擎。",
       "path": "apps/video/javdb/javdb_local_v400.txt",
       "entryType": "channel-group",
       "channelsPath": "apps/video/javdb/channels.json",
@@ -431,7 +431,7 @@
         "界面"
       ],
       "mode": "local",
-      "updatedAt": "2026-12-15",
+      "updatedAt": "2026-12-16",
       "sort": 60,
       "featured": true,
       "icon": "https://javdb.com/favicon.ico",
@@ -995,5 +995,5 @@
       "featured": false
     }
   ],
-  "updatedAt": "2026-12-16 19:10"
+  "updatedAt": "2026-12-16 19:22"
 }
