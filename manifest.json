@@ -1,8 +1,8 @@
 {
   "schema": 8,
-  "revision": "202612162009",
+  "revision": "202612162037",
   "name": "天空的海阔云仓库",
-  "updated": "2026-12-16 20:09",
+  "updated": "2026-12-16 20:37",
   "taxonomy": {
     "categories": [
       {
@@ -971,13 +971,13 @@
     },
     {
       "name": "她欲",
-      "path": "apps/video/tayu/tayu_local_v100_test1.txt",
+      "path": "apps/video/tayu/tayu_local_v100_test2.txt",
       "mode": "local",
       "updatedAt": "2026-12-16",
-      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/82fecb6caabac90e1c2493b7f0babbecd00852cf/apps/video/tayu/assets/logo.png",
-      "desc": "她欲 · 仅限成年人。视频与排行、精选合集、演员与标签、观影指南和小说阅读。",
+      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/9829397ec9220cbd1a01631d7c7321426c216220/apps/video/tayu/assets/logo.png",
+      "desc": "她欲 · 仅限成年人。修复视频、合集、主题、演员和指南图片，分类增加原站分组与 AV 标签入口。",
       "id": "tayu",
-      "version": "Test 1.0.0-test.1",
+      "version": "Test 1.0.0-test.2",
       "entryType": "channel-group",
       "channelsPath": "apps/video/tayu/channels.json",
       "category": "video",
@@ -995,5 +995,5 @@
       "featured": false
     }
   ],
-  "updatedAt": "2026-12-16 20:09"
+  "updatedAt": "2026-12-16 20:37"
 }
