@@ -1,17 +1,17 @@
 {
   "schema": 2,
-  "sourceCommit": "a81ed538e6edeae23978257a5fd3bc3ac513a02b",
+  "sourceCommit": "1521af8a2d1e5695dd85b1ebed7243304f7fc51f",
   "sourceMode": "public-actions",
-  "revision": "202612161948",
-  "updated": "2026-12-16 19:48",
-  "indexUpdatedAt": "2026-12-16 19:48",
-  "manifestSha256": "1b83024a89d888726533fb94b1729749ab08146a88d4dc15b0ed274daf04f4b4",
+  "revision": "202612162009",
+  "updated": "2026-12-16 20:09",
+  "indexUpdatedAt": "2026-12-16 20:09",
+  "manifestSha256": "338956e6ea33643e7785c054389015cb9a0f72753df8d0a2b0513f8fd15c8593",
   "channelCount": 34,
   "manifest": {
     "schema": 8,
-    "revision": "202612161948",
+    "revision": "202612162009",
     "name": "天空的海阔云仓库",
-    "updated": "2026-12-16 19:48",
+    "updated": "2026-12-16 20:09",
     "taxonomy": {
       "categories": [
         {
@@ -418,8 +418,8 @@
       {
         "id": "javdb-v3",
         "name": "JavDB v3",
-        "version": "Stable 4.0.0 / Test 4.1.0-test.6",
-        "desc": "正式版 4.0.0 保持不变。纯网页测试版 4.1.0-test.6 修复登录后未读取到影片短评，支持原站短评回退，保留本地数据和共享播放引擎。",
+        "version": "Stable 4.0.0 / Test 4.1.0-test.7",
+        "desc": "正式版 4.0.0 保持不变。测试版 4.1.0-test.7 使用网页数据和海阔原生短评列表，支持原页重试，保留登录状态和本地数据。",
         "path": "apps/video/javdb/javdb_local_v400.txt",
         "entryType": "channel-group",
         "channelsPath": "apps/video/javdb/channels.json",
@@ -1004,7 +1004,7 @@
         "featured": false
       }
     ],
-    "updatedAt": "2026-12-16 19:48"
+    "updatedAt": "2026-12-16 20:09"
   },
   "channels": {
     "apps/tools/rule-repo/channels.json": {
@@ -1692,7 +1692,7 @@
       "id": "javdb-v3",
       "name": "JavDB v3",
       "versionPolicy": "tiankong-two-channel-v1",
-      "updatedAt": "2026-12-16 19:48",
+      "updatedAt": "2026-12-16 20:09",
       "channels": [
         {
           "channel": "stable",
@@ -1720,19 +1720,19 @@
           "label": "测试版",
           "id": "javdb-v3-test",
           "name": "JavDB v3",
-          "version": "4.1.0-test.6",
+          "version": "4.1.0-test.7",
           "baseVersion": "4.0.0",
-          "build": 2026121602,
-          "displayVersion": "测试版 4.1.0-test.6 · 纯网页版",
-          "path": "apps/video/javdb/javdb_local_test_v410_t6.txt",
+          "build": 2026121603,
+          "displayVersion": "测试版 4.1.0-test.7 · 原生短评",
+          "path": "apps/video/javdb/javdb_local_test_v410_t7.txt",
           "mode": "local",
           "updatedAt": "2026-12-16",
           "recommended": false,
-          "desc": "修复网页登录后影片短评未显示的问题，优先显示原生评论，无法解析时打开当前影片的原站短评。",
+          "desc": "在小程序内直接展示影片短评，支持原生翻页和重试，移除自动打开影片网页的回退。",
           "highlights": [
-            "沿用当前影片页的会话和短评链接，支持分开加载的评论",
-            "兼容嵌套正文，区分登录提示和空评论",
-            "解析失败时自动切到原站短评，可在当前页重试"
+            "通过影片短评标签直接请求评论，按作者、日期和正文原生排版",
+            "移除网页评论展示，保留主动登录与验证",
+            "加载异常时原页重试，区分无评论和权限不足"
           ],
           "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/javdb/assets/v4/logo.png"
         }
