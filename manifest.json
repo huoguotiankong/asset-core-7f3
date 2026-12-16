@@ -1,8 +1,8 @@
 {
   "schema": 8,
-  "revision": "202612161922",
+  "revision": "202612161948",
   "name": "天空的海阔云仓库",
-  "updated": "2026-12-16 19:22",
+  "updated": "2026-12-16 19:48",
   "taxonomy": {
     "categories": [
       {
@@ -409,8 +409,8 @@
     {
       "id": "javdb-v3",
       "name": "JavDB v3",
-      "version": "Stable 4.0.0 / Test 4.1.0-test.5",
-      "desc": "正式版 4.0.0 保持不变。纯网页测试版 4.1.0-test.5 修复网页账号与评论等入口登录报错，保留影片详情、演员筛选和共享播放引擎。",
+      "version": "Stable 4.0.0 / Test 4.1.0-test.6",
+      "desc": "正式版 4.0.0 保持不变。纯网页测试版 4.1.0-test.6 修复登录后未读取到影片短评，支持原站短评回退，保留本地数据和共享播放引擎。",
       "path": "apps/video/javdb/javdb_local_v400.txt",
       "entryType": "channel-group",
       "channelsPath": "apps/video/javdb/channels.json",
@@ -995,5 +995,5 @@
       "featured": false
     }
   ],
-  "updatedAt": "2026-12-16 19:22"
+  "updatedAt": "2026-12-16 19:48"
 }
