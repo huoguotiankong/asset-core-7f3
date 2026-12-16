@@ -1,8 +1,8 @@
 {
   "schema": 8,
-  "revision": "202612162037",
+  "revision": "202612170013",
   "name": "天空的海阔云仓库",
-  "updated": "2026-12-16 20:37",
+  "updated": "2026-12-17 00:13",
   "taxonomy": {
     "categories": [
       {
@@ -993,7 +993,33 @@
       ],
       "sort": 69,
       "featured": false
+    },
+    {
+      "name": "每日大赛",
+      "path": "apps/video/mrds/mrds_local_v100_test1.txt",
+      "mode": "local",
+      "updatedAt": "2026-12-17",
+      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/19788009ddb864e1b39876a6002657069462029a/apps/video/mrds/assets/logo.png",
+      "desc": "每日大赛 · 仅限成年人。分类、搜索、图文、原生视频与评论，支持楼中楼、收藏和阅读历史。",
+      "id": "mrds",
+      "version": "Test 1.0.0-test.1",
+      "entryType": "channel-group",
+      "channelsPath": "apps/video/mrds/channels.json",
+      "category": "video",
+      "categoryName": "视频",
+      "subCategory": "吃瓜资讯",
+      "tags": [
+        "本地",
+        "测试",
+        "图文",
+        "搜索",
+        "收藏",
+        "评论",
+        "视频"
+      ],
+      "sort": 70,
+      "featured": false
     }
   ],
-  "updatedAt": "2026-12-16 20:37"
+  "updatedAt": "2026-12-17 00:13"
 }
