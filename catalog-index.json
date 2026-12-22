@@ -1,17 +1,17 @@
 {
   "schema": 2,
-  "sourceCommit": "b6e0016ea716cbb5aca3de203f125e1ee6a18654",
+  "sourceCommit": "84098bc20f19fea8b4a5a01b3a6e5d5b0a730a89",
   "sourceMode": "public-actions",
-  "revision": "202612222004",
-  "updated": "2026-12-22 20:04",
-  "indexUpdatedAt": "2026-12-22 20:04",
-  "manifestSha256": "f9104016d8c47e1b99bba24cf258d33a315aeff530acacccefb375cbce8baa58",
+  "revision": "202612222006",
+  "updated": "2026-12-22 20:06",
+  "indexUpdatedAt": "2026-12-22 20:06",
+  "manifestSha256": "596243e6b984a58ff1e12ad54a6dca9e93179e6250783cbf2bfbbe699a548863",
   "channelCount": 36,
   "manifest": {
     "schema": 8,
-    "revision": "202612222004",
+    "revision": "202612222006",
     "name": "天空的海阔云仓库",
-    "updated": "2026-12-22 20:04",
+    "updated": "2026-12-22 20:06",
     "taxonomy": {
       "categories": [
         {
@@ -503,9 +503,9 @@
       {
         "id": "xvideos",
         "name": "XVideos",
-        "version": "Test 0.1.1-test.1",
-        "desc": "Test 0.1.1-test.1 / Build10201 基于 Test7 / Build10107 原业务链完成 Local-First 迁移：15 层业务模块 + Local Overlay + 24 个 SVG 共 40 源进入本地 Runtime，历史 lazyRule Bootstrap 重入改走本地 Shim；等待实机验证。",
-        "path": "apps/video/xvideos/xvideos_remote_test_localfirst_v1_b10201.txt",
+        "version": "Test 1.0.0-test.1",
+        "desc": "Test 1.0.0-test.1 / Build10301 全新单文件 Local-First 重构，绯红 UI + 9 枚本地 PNG，展开 HLS 多画质与 MP4 直选、原生 JSON 评论、JPG 封面优先与预览片段、创作者/频道 JSON 翻页、内联搜索与四维分类收藏夹。",
+        "path": "apps/video/xvideos/xvideos_local_test_v100_t1.txt",
         "entryType": "channel-group",
         "channelsPath": "apps/video/xvideos/channels_v8_b10201_r1.json",
         "category": "video",
@@ -525,11 +525,11 @@
           "界面",
           "评论"
         ],
-        "mode": "remote",
-        "updatedAt": "2026-08-26",
+        "mode": "local",
+        "updatedAt": "2026-12-22",
         "sort": 59,
         "featured": true,
-        "icon": "https://cdn.jsdelivr.net/gh/huoguotiankong/asset-core-7f3@main/apps/video/xvideos/assets/brand.svg?v=2026082528"
+        "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/xvideos/assets/v1/logo.png"
       },
       {
         "id": "javmenu",
@@ -2482,7 +2482,7 @@
       "id": "xvideos",
       "name": "XVideos",
       "versionPolicy": "tiankong-two-channel-v1",
-      "updatedAt": "2026-12-06 11:22",
+      "updatedAt": "2026-12-22 20:06",
       "republish": "test-localfirst-011t1-r1",
       "cloudSnapshot": "apps/video/xvideos/channels_v8_b10201_r1.json",
       "channels": [
@@ -2491,21 +2491,21 @@
           "label": "测试版",
           "id": "xvideos-test",
           "name": "XVideos",
-          "version": "0.2.0-test.1",
-          "build": 10202,
-          "displayVersion": "测试版 0.2.0-test.1 · Tiankong 完整本地闭包",
-          "path": "apps/video/xvideos/xvideos_local_test_0_2_0_test_1.txt",
+          "version": "1.0.0-test.1",
+          "build": 10301,
+          "displayVersion": "测试版 1.0.0-test.1 · 全面重构版",
+          "path": "apps/video/xvideos/xvideos_local_test_v100_t1.txt",
           "mode": "local",
-          "updatedAt": "2026-12-06",
+          "updatedAt": "2026-12-22",
           "recommended": true,
-          "desc": "替换旧版条件性本地优先方案：完整内联 15 个 Test7 业务模块与 24 个 SVG 图标至 hiker://files/tiankong/XVideos/main.js，消除运行期下载与不安全 reset 重建，保留全部 Test7 协议与账号/X5 边界。",
+          "desc": "全新单文件 Local-First 重构（替代 15 层补丁 + 24 个内联 SVG），绯红 #E31B23 全新 UI + 9 枚本地 96×96 PNG 图标。支持 HLS 主清单自动展开 1080P/480P/360P + MP4 高/标清（附带 Referer+Origin 防盗链头）、原生 JSON 评论翻页、JPG 封面优先与预览片段、创作者/频道 JSON 接口翻页、内联输入框搜索、影片/创作者/分类标签四维本地收藏与自定义分组收藏夹。",
           "highlights": [
-            "15 个 Test7 模块 + 24 个 SVG 图标完整内联，零 GitHub 运行期依赖",
-            "消除旧版 local_bootstrap.js 与不安全 reset() 风险",
-            "保留 Test5/Test6/Test7 全部播放、账号、评论与 X5 边界",
-            "独立目录 hiker://files/tiankong/XVideos/main.js"
+            "HLS 主清单自动展开 1080P/480P/360P + MP4 双线路，详情页直选清晰度",
+            "原生 JSON 评论翻页、JPG 封面优先（避开 AVIF/blank.gif）、支持预览片段",
+            "全新绯红 #E31B23 UI + 9 枚本地 PNG 图标，内联搜索框与 7 路首页频道（含 v4 兼容）",
+            "影片/创作者/分类标签四维本地收藏与自定义分组，保留全部历史数据与 X5 安全会话"
           ],
-          "icon": "https://cdn.jsdelivr.net/gh/huoguotiankong/asset-core-7f3@main/apps/video/xvideos/assets/brand.svg?v=2026082528"
+          "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/xvideos/assets/v1/logo.png"
         }
       ]
     },
