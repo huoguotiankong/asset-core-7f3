@@ -1,8 +1,8 @@
 {
   "schema": 8,
-  "revision": "202612222004",
+  "revision": "202612222006",
   "name": "天空的海阔云仓库",
-  "updated": "2026-12-22 20:04",
+  "updated": "2026-12-22 20:06",
   "taxonomy": {
     "categories": [
       {
@@ -494,9 +494,9 @@
     {
       "id": "xvideos",
       "name": "XVideos",
-      "version": "Test 0.1.1-test.1",
-      "desc": "Test 0.1.1-test.1 / Build10201 基于 Test7 / Build10107 原业务链完成 Local-First 迁移：15 层业务模块 + Local Overlay + 24 个 SVG 共 40 源进入本地 Runtime，历史 lazyRule Bootstrap 重入改走本地 Shim；等待实机验证。",
-      "path": "apps/video/xvideos/xvideos_remote_test_localfirst_v1_b10201.txt",
+      "version": "Test 1.0.0-test.1",
+      "desc": "Test 1.0.0-test.1 / Build10301 全新单文件 Local-First 重构，绯红 UI + 9 枚本地 PNG，展开 HLS 多画质与 MP4 直选、原生 JSON 评论、JPG 封面优先与预览片段、创作者/频道 JSON 翻页、内联搜索与四维分类收藏夹。",
+      "path": "apps/video/xvideos/xvideos_local_test_v100_t1.txt",
       "entryType": "channel-group",
       "channelsPath": "apps/video/xvideos/channels_v8_b10201_r1.json",
       "category": "video",
@@ -516,11 +516,11 @@
         "界面",
         "评论"
       ],
-      "mode": "remote",
-      "updatedAt": "2026-08-26",
+      "mode": "local",
+      "updatedAt": "2026-12-22",
       "sort": 59,
       "featured": true,
-      "icon": "https://cdn.jsdelivr.net/gh/huoguotiankong/asset-core-7f3@main/apps/video/xvideos/assets/brand.svg?v=2026082528"
+      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/xvideos/assets/v1/logo.png"
     },
     {
       "id": "javmenu",
