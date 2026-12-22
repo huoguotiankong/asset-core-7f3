@@ -378,8 +378,8 @@
     {
       "id": "pornhub",
       "name": "Pornhub",
-      "version": "Stable 0.1.0 / Test 0.1.1-test.2",
-      "desc": "Stable 0.1.0 / Build10108 继续冻结。Test1 / Build10201 首装被远程残留硬门禁拦截并冻结；Test2 / Build10202 使用精确源码 marker、确定性 C.bootstrap/资产根本地化和逐模块残留定位，31 源闭包不变，等待实机验证。",
+      "version": "Stable 0.1.0 / Test 1.0.0-test.1",
+      "desc": "Stable 0.1.0 / Build10108 保持不动；Test 1.0.0-test.1 / Build10401 全新单文件 Local-First 重构，暖橙 UI + 9 枚本地 PNG，修复 HLS 防盗链头、多画质直选、Shorts 竖屏秒播、GIF MP4 直播、创作者与片单解析，保留全部本地数据与 X5 安全登录。",
       "path": "apps/video/pornhub/pornhub_remote_stable_v2_b10108.txt",
       "entryType": "channel-group",
       "channelsPath": "apps/video/pornhub/channels.json",
@@ -401,10 +401,10 @@
         "评论"
       ],
       "mode": "remote",
-      "updatedAt": "2026-12-05",
+      "updatedAt": "2026-12-22",
       "sort": 57,
       "featured": true,
-      "icon": "https://www.pornhub.com/favicon.ico"
+      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/pornhub/assets/v1/logo.png"
     },
     {
       "id": "javdb-v3",
