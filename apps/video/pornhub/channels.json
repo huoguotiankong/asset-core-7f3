@@ -3,7 +3,7 @@
   "id": "pornhub",
   "name": "Pornhub",
   "versionPolicy": "tiankong-two-channel-v1",
-  "updatedAt": "2026-12-22 19:43",
+  "updatedAt": "2026-12-22 22:52",
   "channels": [
     {
       "channel": "stable",
@@ -35,20 +35,20 @@
       "label": "测试版",
       "id": "pornhub-test",
       "name": "Pornhub",
-      "version": "1.0.0-test.2",
+      "version": "1.0.0-test.3",
       "baseVersion": "0.1.0",
-      "build": 10402,
-      "displayVersion": "测试版 1.0.0-test.2 · 分类收藏夹与参数修复",
-      "path": "apps/video/pornhub/pornhub_local_test_v100_t2.txt",
+      "build": 10403,
+      "displayVersion": "测试版 1.0.0-test.3 · 登录与详情页修复",
+      "path": "apps/video/pornhub/pornhub_local_test_v100_t3.txt",
       "mode": "local",
       "updatedAt": "2026-12-22",
       "recommended": false,
-      "desc": "修复海阔 Android 下 getParam() 未解码导致详情页/分类页全部加载失败与标题乱码问题；搜索框全面改用原生内联输入框（去除弹窗与扫码图标）；新增影片、创作者、片单、分类四维收藏夹与自定义分组（新建/重命名/删除/移动分组），首页顶部直达收藏库。",
+      "desc": "单文件 Local-First 测试版 1.0.0-test.3 (Build 10403)：重构官方登录系统（X5 容器自动捕获 Cookie + 内置浏览器 + 手动 Cookie 三重登录，耐受 Cookie 轮换并自动识别用户名）；修复详情页「评论 (,)」、过滤 SEO 模板文案、移除技术术语；修复创作者主页头像与文字重叠并升级 icon_small_4 四图标工具栏；补齐复制专用 PNG 图标（共 10 枚），全站统一 web://。",
       "highlights": [
-        "修复详情页、分类页、创作者、片单因 URL 参数未解码导致的加载失败与 %3A%2F%2F/%20 乱码",
-        "搜索中心/结果/创作者/GIF 全面改用原生内联输入框，去除弹窗与扫码图标",
-        "新增「影片 / 创作者 / 片单 / 分类」四维本地收藏与自定义分类收藏夹（增删改/移组）",
-        "首页顶部直达收藏库，横滑栏直达短视频与 GIF，保留全部原有数据与 X5 安全会话"
+        "重构官方登录：X5 容器自动捕获 Cookie + web:// 浏览器登录 + 手动 Cookie 兜底，Cookie 轮换不掉线",
+        "修复详情页异常：杜绝「评论 (,)」、过滤 SEO 模板废话、精简播放按钮文案、选项卡改 flex_button 高亮",
+        "修复创作者主页：头部改为短文案不再与头像重叠，操作栏升级 icon_small_4，创作者类型中文化",
+        "新增复制专用 PNG 图标（共 10 枚），扩充拉丁实体解码，全站 x5:// 统一替换 web://"
       ],
       "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/pornhub/assets/v1/logo.png"
     }
