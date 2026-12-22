@@ -3,27 +3,27 @@
   "id": "getav",
   "name": "GetAV",
   "versionPolicy": "tiankong-two-channel-v1",
-  "updatedAt": "2026-12-22 19:46",
+  "updatedAt": "2026-12-22 20:04",
   "channels": [
     {
       "name": "GetAV",
-      "path": "apps/video/getav/getav_local_v100_test2.txt",
+      "path": "apps/video/getav/getav_local_v100_test3.txt",
       "mode": "local",
       "updatedAt": "2026-12-22",
-      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/073404d240dbff74b75d714b2218e373d5eb4af2/apps/video/getav/assets/logo.png",
+      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/3cd4f59ba8c6175492b4b226e15f9cb4fff38948/apps/video/getav/assets/logo.png",
       "desc": "GetAV · 21+。中文片库、标签封面和本地收藏，优先最高可识别画质。",
       "channel": "test",
       "label": "测试版",
       "id": "getav-test",
-      "version": "1.0.0-test.2",
+      "version": "1.0.0-test.3",
       "baseVersion": "1.0.0",
-      "build": 10002,
-      "displayVersion": "测试版 1.0.0-test.2",
+      "build": 10003,
+      "displayVersion": "测试版 1.0.0-test.3",
       "recommended": true,
       "highlights": [
-        "逐批加载屏外封面，缺图时保留双列布局",
-        "修正播放请求头，增加系统和 X5 备用播放",
-        "真机播放待验"
+        "按影片编号补齐封面，可切换 JPG、缩略图、AVIF",
+        "原生多线路、嵌入页清单与最高画质优先",
+        "可切换站点，真机播放待验"
       ]
     }
   ]
