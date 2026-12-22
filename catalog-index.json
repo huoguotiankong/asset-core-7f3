@@ -1,11 +1,11 @@
 {
   "schema": 2,
-  "sourceCommit": "84098bc20f19fea8b4a5a01b3a6e5d5b0a730a89",
+  "sourceCommit": "f31bcb8acd3921e3de07902c84a1a3d49f46b9ed",
   "sourceMode": "public-actions",
   "revision": "202612222006",
   "updated": "2026-12-22 20:06",
-  "indexUpdatedAt": "2026-12-22 20:06",
-  "manifestSha256": "596243e6b984a58ff1e12ad54a6dca9e93179e6250783cbf2bfbbe699a548863",
+  "indexUpdatedAt": "2026-12-22 20:22",
+  "manifestSha256": "b891de875405d6e6a1db395568c50dd07a37c59ef778bb0afbeae0df623e605b",
   "channelCount": 36,
   "manifest": {
     "schema": 8,
@@ -503,9 +503,9 @@
       {
         "id": "xvideos",
         "name": "XVideos",
-        "version": "Test 1.0.0-test.1",
-        "desc": "Test 1.0.0-test.1 / Build10301 全新单文件 Local-First 重构，绯红 UI + 9 枚本地 PNG，展开 HLS 多画质与 MP4 直选、原生 JSON 评论、JPG 封面优先与预览片段、创作者/频道 JSON 翻页、内联搜索与四维分类收藏夹。",
-        "path": "apps/video/xvideos/xvideos_local_test_v100_t1.txt",
+        "version": "Test 1.0.0-test.2",
+        "desc": "Test 1.0.0-test.2 / Build10302 修复详情页封面 404 灰块、补全好评率百分号、精简画质与播放按钮文案、解析上传者订阅数与出镜演员、补齐 11 枚本地 PNG 与二级标签品牌红高亮。",
+        "path": "apps/video/xvideos/xvideos_local_test_v100_t2.txt",
         "entryType": "channel-group",
         "channelsPath": "apps/video/xvideos/channels_v8_b10201_r1.json",
         "category": "video",
@@ -2482,8 +2482,8 @@
       "id": "xvideos",
       "name": "XVideos",
       "versionPolicy": "tiankong-two-channel-v1",
-      "updatedAt": "2026-12-22 20:06",
-      "republish": "test-localfirst-011t1-r1",
+      "updatedAt": "2026-12-22 20:22",
+      "republish": "test-localfirst-100t2-r1",
       "cloudSnapshot": "apps/video/xvideos/channels_v8_b10201_r1.json",
       "channels": [
         {
@@ -2491,19 +2491,19 @@
           "label": "测试版",
           "id": "xvideos-test",
           "name": "XVideos",
-          "version": "1.0.0-test.1",
-          "build": 10301,
-          "displayVersion": "测试版 1.0.0-test.1 · 全面重构版",
-          "path": "apps/video/xvideos/xvideos_local_test_v100_t1.txt",
+          "version": "1.0.0-test.2",
+          "build": 10302,
+          "displayVersion": "测试版 1.0.0-test.2 · 详情页与二级页修复",
+          "path": "apps/video/xvideos/xvideos_local_test_v100_t2.txt",
           "mode": "local",
           "updatedAt": "2026-12-22",
           "recommended": true,
-          "desc": "全新单文件 Local-First 重构（替代 15 层补丁 + 24 个内联 SVG），绯红 #E31B23 全新 UI + 9 枚本地 96×96 PNG 图标。支持 HLS 主清单自动展开 1080P/480P/360P + MP4 高/标清（附带 Referer+Origin 防盗链头）、原生 JSON 评论翻页、JPG 封面优先与预览片段、创作者/频道 JSON 接口翻页、内联输入框搜索、影片/创作者/分类标签四维本地收藏与自定义分组收藏夹。",
+          "desc": "单文件 Local-First 测试版 1.0.0-test.2 (Build 10302)：修复详情页 _p.avif 改 .jpg 导致封面 404 空白灰块、补全好评率百分号、精简画质胶囊与播放按钮文案、解析上传者订阅数与出镜演员、补齐复制/刷新专用 PNG 图标及二级标签品牌红高亮。",
           "highlights": [
-            "HLS 主清单自动展开 1080P/480P/360P + MP4 双线路，详情页直选清晰度",
-            "原生 JSON 评论翻页、JPG 封面优先（避开 AVIF/blank.gif）、支持预览片段",
-            "全新绯红 #E31B23 UI + 9 枚本地 PNG 图标，内联搜索框与 7 路首页频道（含 v4 兼容）",
-            "影片/创作者/分类标签四维本地收藏与自定义分组，保留全部历史数据与 X5 安全会话"
+            "修复详情页与 API 视频封面：优先使用真实 JPG（og:image / setThumbUrl / 列表封面兜底），杜绝 _p.avif→.jpg 404 灰块",
+            "补全好评率百分号，解析上传者订阅数与出镜演员，创作者/评论无头像时回落至专用本地 PNG 图标",
+            "播放按钮与画质胶囊精简（1080P/480P/360P/自适应/MP4高清），移除技术术语并增加二级标签品牌红高亮",
+            "补齐复制链接与刷新解析 2 枚本地 96×96 PNG 图标（共 11 枚），支持从 0.2.0-test.1 / 1.0.0-test.1 平滑升级"
           ],
           "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/xvideos/assets/v1/logo.png"
         }
