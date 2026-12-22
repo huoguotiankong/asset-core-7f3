@@ -1,17 +1,17 @@
 {
   "schema": 2,
-  "sourceCommit": "357d5e372433db32888603e3f67f7cd90061e797",
+  "sourceCommit": "c414d0385a5e7d4e58e8b590e83fa3c1bc24d5e1",
   "sourceMode": "public-actions",
-  "revision": "202612170013",
-  "updated": "2026-12-17 00:13",
-  "indexUpdatedAt": "2026-12-17 00:13",
-  "manifestSha256": "ac7b0d43a57ed8fc46771372fe7346ddbf6aa899cd1acdedb0f6327413e3a2bd",
+  "revision": "202612221928",
+  "updated": "2026-12-22 19:28",
+  "indexUpdatedAt": "2026-12-22 19:28",
+  "manifestSha256": "c4bf1daa3453c19c30abbef7bcd523acf11655ab72998066872b30ae1ddf7f3f",
   "channelCount": 35,
   "manifest": {
     "schema": 8,
-    "revision": "202612170013",
+    "revision": "202612221928",
     "name": "天空的海阔云仓库",
-    "updated": "2026-12-17 00:13",
+    "updated": "2026-12-22 19:28",
     "taxonomy": {
       "categories": [
         {
@@ -387,8 +387,8 @@
       {
         "id": "pornhub",
         "name": "Pornhub",
-        "version": "Stable 0.1.0 / Test 0.1.1-test.2",
-        "desc": "Stable 0.1.0 / Build10108 继续冻结。Test1 / Build10201 首装被远程残留硬门禁拦截并冻结；Test2 / Build10202 使用精确源码 marker、确定性 C.bootstrap/资产根本地化和逐模块残留定位，31 源闭包不变，等待实机验证。",
+        "version": "Stable 0.1.0 / Test 1.0.0-test.1",
+        "desc": "Stable 0.1.0 / Build10108 保持不动；Test 1.0.0-test.1 / Build10401 全新单文件 Local-First 重构，暖橙 UI + 9 枚本地 PNG，修复 HLS 防盗链头、多画质直选、Shorts 竖屏秒播、GIF MP4 直播、创作者与片单解析，保留全部本地数据与 X5 安全登录。",
         "path": "apps/video/pornhub/pornhub_remote_stable_v2_b10108.txt",
         "entryType": "channel-group",
         "channelsPath": "apps/video/pornhub/channels.json",
@@ -410,10 +410,10 @@
           "评论"
         ],
         "mode": "remote",
-        "updatedAt": "2026-12-05",
+        "updatedAt": "2026-12-22",
         "sort": 57,
         "featured": true,
-        "icon": "https://www.pornhub.com/favicon.ico"
+        "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/pornhub/assets/v1/logo.png"
       },
       {
         "id": "javdb-v3",
@@ -2083,7 +2083,7 @@
       "id": "pornhub",
       "name": "Pornhub",
       "versionPolicy": "tiankong-two-channel-v1",
-      "updatedAt": "2026-12-06 22:33",
+      "updatedAt": "2026-12-22 19:28",
       "channels": [
         {
           "channel": "stable",
@@ -2115,22 +2115,22 @@
           "label": "测试版",
           "id": "pornhub-test",
           "name": "Pornhub",
-          "version": "0.3.0-test.2",
+          "version": "1.0.0-test.1",
           "baseVersion": "0.1.0",
-          "build": 10302,
-          "displayVersion": "测试版 0.3.0-test.2 · 账号会话修复",
-          "path": "apps/video/pornhub/pornhub_local_test_0_3_0_test_2.txt",
+          "build": 10401,
+          "displayVersion": "测试版 1.0.0-test.1 · 全面重构版",
+          "path": "apps/video/pornhub/pornhub_local_test_v100_t1.txt",
           "mode": "local",
-          "updatedAt": "2026-12-06",
+          "updatedAt": "2026-12-22",
           "recommended": false,
-          "desc": "账号会话修复测试版：不再从页面猜测用户名，会话变化后需重新同步并手动确认；保留原有本地收藏与历史。尚未真机验收。",
+          "desc": "全新单文件 Local-First 架构重构（替代多层补丁栈），默认中文站（支持 CN/WWW/JP/自定义域名切换），暖橙 #FF9000 全新 UI 与 9 枚本地 PNG 图标。修复 HLS 防盗链请求头（Referer+Origin+UA）、详情页多画质直选按钮、Shorts 竖屏 HLS 秒播、GIF MP4 原生直链播、performerCard 排名/认证解析与片单 chunk 翻页。完整保留历史本地收藏/足迹/搜索记录与 X5 安全登录模型。",
           "highlights": [
-            "禁止自动沿用不匹配的账号身份",
-            "通过官方 X5 登录并手动绑定用户名",
-            "账号操作从本地核心加载",
-            "保留本地收藏和历史；仍需真机验收"
+            "修复 HLS/MP4 防盗链播放头（自动注入 Referer + Origin + UA），详情页支持多画质直选",
+            "Shorts 三列竖屏 HLS 秒播、GIF 原生 MP4 直链播、创作者排名/认证完整解析",
+            "全新暖橙 #FF9000 界面与 9 枚内嵌本地 PNG 图标，零远程脚本依赖",
+            "默认中文站支持一键切域，100% 保留原有收藏/历史/X5 安全会话与 rule=&simple=true 路由"
           ],
-          "icon": "https://cdn.jsdelivr.net/gh/huoguotiankong/asset-core-7f3@main/apps/video/pornhub/assets/icon.svg?v=2026082355"
+          "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/pornhub/assets/v1/logo.png"
         }
       ]
     },
