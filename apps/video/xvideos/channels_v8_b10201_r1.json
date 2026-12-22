@@ -3,8 +3,8 @@
   "id": "xvideos",
   "name": "XVideos",
   "versionPolicy": "tiankong-two-channel-v1",
-  "updatedAt": "2026-12-22 20:22",
-  "republish": "test-localfirst-100t2-r1",
+  "updatedAt": "2026-12-22 22:27",
+  "republish": "test-localfirst-100t3-r1",
   "cloudSnapshot": "apps/video/xvideos/channels_v8_b10201_r1.json",
   "channels": [
     {
@@ -12,19 +12,19 @@
       "label": "测试版",
       "id": "xvideos-test",
       "name": "XVideos",
-      "version": "1.0.0-test.2",
-      "build": 10302,
-      "displayVersion": "测试版 1.0.0-test.2 · 详情页与二级页修复",
-      "path": "apps/video/xvideos/xvideos_local_test_v100_t2.txt",
+      "version": "1.0.0-test.3",
+      "build": 10303,
+      "displayVersion": "测试版 1.0.0-test.3 · 登录与创作者主页修复",
+      "path": "apps/video/xvideos/xvideos_local_test_v100_t3.txt",
       "mode": "local",
       "updatedAt": "2026-12-22",
       "recommended": true,
-      "desc": "单文件 Local-First 测试版 1.0.0-test.2 (Build 10302)：修复详情页 _p.avif 改 .jpg 导致封面 404 空白灰块、补全好评率百分号、精简画质胶囊与播放按钮文案、解析上传者订阅数与出镜演员、补齐复制/刷新专用 PNG 图标及二级标签品牌红高亮。",
+      "desc": "单文件 Local-First 测试版 1.0.0-test.3 (Build 10303)：重构官方登录系统（X5 容器自动捕获 Cookie + 内置浏览器 + 手动 Cookie 三重登录，对接真实 /videos-i-like、/watch-later、/history 接口并耐受 Cookie 轮换）；修复裸路径创作者主页（/profiles/<slug> API 与 /prof-video-click/ URL 归一化 + .profile-pic 头像 + icon_small_4 工具栏）；清除裸 HTML 标签、扩充拉丁实体解码与标准画质归一化（1080P/720P/480P/360P）。",
       "highlights": [
-        "修复详情页与 API 视频封面：优先使用真实 JPG（og:image / setThumbUrl / 列表封面兜底），杜绝 _p.avif→.jpg 404 灰块",
-        "补全好评率百分号，解析上传者订阅数与出镜演员，创作者/评论无头像时回落至专用本地 PNG 图标",
-        "播放按钮与画质胶囊精简（1080P/480P/360P/自适应/MP4高清），移除技术术语并增加二级标签品牌红高亮",
-        "补齐复制链接与刷新解析 2 枚本地 96×96 PNG 图标（共 11 枚），支持从 0.2.0-test.1 / 1.0.0-test.1 平滑升级"
+        "重构官方登录：X5 容器自动捕获 Cookie + web:// 浏览器登录 + 手动 Cookie 兜底，Cookie 轮换不自动掉线",
+        "对接真实账号列表：/videos-i-like、/watch-later、/history 及官方片单浏览器直达",
+        "修复创作者主页：裸路径自动回落 /profiles/<slug> API、归一化 /prof-video-click/ 链接并解析真实 JPG 头像",
+        "修复详情与二级页 UI：去除裸 <b>/<font> 标签、解码 org&iacute;a 等拉丁实体、归一化 1074P→1080P、创作者改用 icon_small_4"
       ],
       "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/xvideos/assets/v1/logo.png"
     }

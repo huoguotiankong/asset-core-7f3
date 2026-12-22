@@ -494,9 +494,9 @@
     {
       "id": "xvideos",
       "name": "XVideos",
-      "version": "Test 1.0.0-test.2",
-      "desc": "Test 1.0.0-test.2 / Build10302 修复详情页封面 404 灰块、补全好评率百分号、精简画质与播放按钮文案、解析上传者订阅数与出镜演员、补齐 11 枚本地 PNG 与二级标签品牌红高亮。",
-      "path": "apps/video/xvideos/xvideos_local_test_v100_t2.txt",
+      "version": "Test 1.0.0-test.3",
+      "desc": "Test 1.0.0-test.3 / Build10303 重构 X5 自动登录与真实账号列表接口，修复创作者裸路径主页与头像、清除裸 HTML 标签、扩充拉丁实体解码并归一化标准画质（1080P/480P/360P）。",
+      "path": "apps/video/xvideos/xvideos_local_test_v100_t3.txt",
       "entryType": "channel-group",
       "channelsPath": "apps/video/xvideos/channels_v8_b10201_r1.json",
       "category": "video",
