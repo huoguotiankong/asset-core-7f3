@@ -1,17 +1,17 @@
 {
   "schema": 2,
-  "sourceCommit": "f31bcb8acd3921e3de07902c84a1a3d49f46b9ed",
+  "sourceCommit": "8083c82ffbe5d58b7cd06ec9813a3a6c30b22ad0",
   "sourceMode": "public-actions",
-  "revision": "202612222006",
-  "updated": "2026-12-22 20:06",
-  "indexUpdatedAt": "2026-12-22 20:22",
-  "manifestSha256": "b891de875405d6e6a1db395568c50dd07a37c59ef778bb0afbeae0df623e605b",
+  "revision": "202612222024",
+  "updated": "2026-12-22 20:24",
+  "indexUpdatedAt": "2026-12-22 20:24",
+  "manifestSha256": "2676b5f435ce69269ac1deb9e96bc3a147a3e085b2d0592813ff3dae9bec7ade",
   "channelCount": 36,
   "manifest": {
     "schema": 8,
-    "revision": "202612222006",
+    "revision": "202612222024",
     "name": "天空的海阔云仓库",
-    "updated": "2026-12-22 20:06",
+    "updated": "2026-12-22 20:24",
     "taxonomy": {
       "categories": [
         {
@@ -1031,13 +1031,13 @@
       },
       {
         "name": "GetAV",
-        "path": "apps/video/getav/getav_local_v100_test3.txt",
+        "path": "apps/video/getav/getav_local_v100_test4.txt",
         "mode": "local",
         "updatedAt": "2026-12-22",
-        "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/3cd4f59ba8c6175492b4b226e15f9cb4fff38948/apps/video/getav/assets/logo.png",
+        "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/7833593b040ba927d4b27ae8510560c87484c334/apps/video/getav/assets/logo.png",
         "desc": "GetAV · 21+。中文片库、标签封面和本地收藏，优先最高可识别画质。",
         "id": "getav",
-        "version": "Test 1.0.0-test.3",
+        "version": "Test 1.0.0-test.4",
         "entryType": "channel-group",
         "channelsPath": "apps/video/getav/channels.json",
         "category": "video",
@@ -1055,7 +1055,7 @@
         "featured": false
       }
     ],
-    "updatedAt": "2026-12-22 20:04"
+    "updatedAt": "2026-12-22 20:24"
   },
   "channels": {
     "apps/tools/rule-repo/channels.json": {
@@ -1494,27 +1494,27 @@
       "id": "getav",
       "name": "GetAV",
       "versionPolicy": "tiankong-two-channel-v1",
-      "updatedAt": "2026-12-22 20:04",
+      "updatedAt": "2026-12-22 20:24",
       "channels": [
         {
           "name": "GetAV",
-          "path": "apps/video/getav/getav_local_v100_test3.txt",
+          "path": "apps/video/getav/getav_local_v100_test4.txt",
           "mode": "local",
           "updatedAt": "2026-12-22",
-          "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/3cd4f59ba8c6175492b4b226e15f9cb4fff38948/apps/video/getav/assets/logo.png",
+          "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/7833593b040ba927d4b27ae8510560c87484c334/apps/video/getav/assets/logo.png",
           "desc": "GetAV · 21+。中文片库、标签封面和本地收藏，优先最高可识别画质。",
           "channel": "test",
           "label": "测试版",
           "id": "getav-test",
-          "version": "1.0.0-test.3",
+          "version": "1.0.0-test.4",
           "baseVersion": "1.0.0",
-          "build": 10003,
-          "displayVersion": "测试版 1.0.0-test.3",
+          "build": 10004,
+          "displayVersion": "测试版 1.0.0-test.4",
           "recommended": true,
           "highlights": [
-            "按影片编号补齐封面，可切换 JPG、缩略图、AVIF",
-            "原生多线路、嵌入页清单与最高画质优先",
-            "可切换站点，真机播放待验"
+            "左下角分行标记，按识别到的版本选择最高画质",
+            "可用时优先精校中文，支持切换和关闭外挂字幕",
+            "原生查看评论与回复，原站兼容性待真机验证"
           ]
         }
       ]
