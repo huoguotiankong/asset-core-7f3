@@ -3,27 +3,27 @@
   "id": "getav",
   "name": "GetAV",
   "versionPolicy": "tiankong-two-channel-v1",
-  "updatedAt": "2026-12-22 20:24",
+  "updatedAt": "2026-12-22 22:08",
   "channels": [
     {
       "name": "GetAV",
-      "path": "apps/video/getav/getav_local_v100_test4.txt",
+      "path": "apps/video/getav/getav_local_v100_test5.txt",
       "mode": "local",
       "updatedAt": "2026-12-22",
-      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/7833593b040ba927d4b27ae8510560c87484c334/apps/video/getav/assets/logo.png",
+      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/f22468da27fc91b970b82ebc14082e1d34a9f96f/apps/video/getav/assets/logo.png",
       "desc": "GetAV · 21+。中文片库、标签封面和本地收藏，优先最高可识别画质。",
       "channel": "test",
       "label": "测试版",
       "id": "getav-test",
-      "version": "1.0.0-test.4",
+      "version": "1.0.0-test.5",
       "baseVersion": "1.0.0",
-      "build": 10004,
-      "displayVersion": "测试版 1.0.0-test.4",
+      "build": 10005,
+      "displayVersion": "测试版 1.0.0-test.5",
       "recommended": true,
       "highlights": [
-        "左下角分行标记，按识别到的版本选择最高画质",
-        "可用时优先精校中文，支持切换和关闭外挂字幕",
-        "原生查看评论与回复，原站兼容性待真机验证"
+        "读取主清单各档画质并保留音轨，新增画质与字幕检测",
+        "加载动态字幕轨，支持本地字幕缓存",
+        "读取异步评论列表，原站兼容性待真机验证"
       ]
     }
   ]

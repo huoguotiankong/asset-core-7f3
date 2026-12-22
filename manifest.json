@@ -1,8 +1,8 @@
 {
   "schema": 8,
-  "revision": "202612222024",
+  "revision": "202612222208",
   "name": "天空的海阔云仓库",
-  "updated": "2026-12-22 20:24",
+  "updated": "2026-12-22 22:08",
   "taxonomy": {
     "categories": [
       {
@@ -1022,13 +1022,13 @@
     },
     {
       "name": "GetAV",
-      "path": "apps/video/getav/getav_local_v100_test4.txt",
+      "path": "apps/video/getav/getav_local_v100_test5.txt",
       "mode": "local",
       "updatedAt": "2026-12-22",
-      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/7833593b040ba927d4b27ae8510560c87484c334/apps/video/getav/assets/logo.png",
+      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/f22468da27fc91b970b82ebc14082e1d34a9f96f/apps/video/getav/assets/logo.png",
       "desc": "GetAV · 21+。中文片库、标签封面和本地收藏，优先最高可识别画质。",
       "id": "getav",
-      "version": "Test 1.0.0-test.4",
+      "version": "Test 1.0.0-test.5",
       "entryType": "channel-group",
       "channelsPath": "apps/video/getav/channels.json",
       "category": "video",
@@ -1046,5 +1046,5 @@
       "featured": false
     }
   ],
-  "updatedAt": "2026-12-22 20:24"
+  "updatedAt": "2026-12-22 22:08"
 }
