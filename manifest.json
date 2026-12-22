@@ -1,8 +1,8 @@
 {
   "schema": 8,
-  "revision": "202612221930",
+  "revision": "202612221943",
   "name": "天空的海阔云仓库",
-  "updated": "2026-12-22 19:30",
+  "updated": "2026-12-22 19:43",
   "taxonomy": {
     "categories": [
       {
@@ -378,8 +378,8 @@
     {
       "id": "pornhub",
       "name": "Pornhub",
-      "version": "Stable 0.1.0 / Test 1.0.0-test.1",
-      "desc": "Stable 0.1.0 / Build10108 保持不动；Test 1.0.0-test.1 / Build10401 全新单文件 Local-First 重构，暖橙 UI + 9 枚本地 PNG，修复 HLS 防盗链头、多画质直选、Shorts 竖屏秒播、GIF MP4 直播、创作者与片单解析，保留全部本地数据与 X5 安全登录。",
+      "version": "Stable 0.1.0 / Test 1.0.0-test.2",
+      "desc": "Stable 0.1.0 / Build10108 保持不动；Test 1.0.0-test.2 / Build10402 修复详情/分类 URL 参数解码失败、改用内联搜索框，并新增影片/创作者/片单/分类四维本地收藏与自定义分组收藏夹。",
       "path": "apps/video/pornhub/pornhub_remote_stable_v2_b10108.txt",
       "entryType": "channel-group",
       "channelsPath": "apps/video/pornhub/channels.json",
