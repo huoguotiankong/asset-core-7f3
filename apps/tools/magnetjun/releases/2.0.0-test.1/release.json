@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "magnetjun",
+  "channel": "test",
+  "version": "2.0.0-test.1",
+  "build": 2026122301,
+  "ruleVersion": 2026122301,
+  "mode": "local",
+  "commit": "d76870588e8e60c79639e4977e07fb0b69b17828",
+  "main": "apps/tools/magnetjun/releases/2.0.0-test.1/main.js",
+  "mainUrl": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/d76870588e8e60c79639e4977e07fb0b69b17828/apps/tools/magnetjun/releases/2.0.0-test.1/main.js",
+  "mainSha256": "1dfacc2fca7c9acd6691e9e1d2f4e464251bc98425db33d90a3ecdbab9f0ee5b",
+  "mainBytes": 109245,
+  "icon": "apps/tools/magnetjun/assets/v1/logo.png",
+  "rule": "apps/tools/magnetjun/magnetjun_local_test_v200_t1.txt",
+  "ruleSha256": "06d71a1f67ed5ae64d234ea1e88f9ab5bdcf4f46b9048d52be826c4db9ae9a50",
+  "ruleBytes": 22787,
+  "updatedAt": "2026-12-23"
+}
