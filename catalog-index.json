@@ -1,17 +1,17 @@
 {
   "schema": 2,
-  "sourceCommit": "2ce73c4125657590a0af86c4f62a8837bd87b849",
+  "sourceCommit": "3384897c2f15cda7c2bcce296782fd99101a1363",
   "sourceMode": "public-actions",
-  "revision": "202612232130",
-  "updated": "2026-12-23 21:30",
-  "indexUpdatedAt": "2026-12-23 21:30",
-  "manifestSha256": "319089290b42eb92f04360ed7eb77eb2672cd7fa6fce7a9390512323adf12723",
+  "revision": "202612232142",
+  "updated": "2026-12-23 21:42",
+  "indexUpdatedAt": "2026-12-23 21:42",
+  "manifestSha256": "eb8055b242008d2fd16ae9376b3fc5b7792f2719de25b277d1d8213bc21d13ed",
   "channelCount": 40,
   "manifest": {
     "schema": 8,
-    "revision": "202612232130",
+    "revision": "202612232142",
     "name": "天空的海阔云仓库",
-    "updated": "2026-12-23 21:30",
+    "updated": "2026-12-23 21:42",
     "taxonomy": {
       "categories": [
         {
@@ -1134,9 +1134,9 @@
       {
         "id": "sehuatang",
         "name": "色花堂",
-        "version": "Test 1.0.0-test.1",
-        "desc": "色花堂 1.0.0-test.1（Build 2026122301）：Local-First 单文件重构，纯 HTTP 秒开 7 大分区（含 AI综合区），在线视频 play.php HLS 直连播放，磁链 6 路云盘接力与本地收藏/历史。",
-        "path": "apps/aggregate/sehuatang/sehuatang_local_test_v100_t1.txt",
+        "version": "Test 1.0.0-test.2",
+        "desc": "色花堂 1.0.0-test.2（Build 2026122302）：修复 Rhino 正则量词超限（最大值 20000 太大），保留纯 HTTP 秒开 7 大分区、play.php HLS 直连与 6 路云盘磁链接力。",
+        "path": "apps/aggregate/sehuatang/sehuatang_local_test_v100_t2.txt",
         "entryType": "channel-group",
         "channelsPath": "apps/aggregate/sehuatang/channels.json",
         "category": "aggregate",
@@ -1157,7 +1157,7 @@
         "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/aggregate/sehuatang/assets/v1/logo.png"
       }
     ],
-    "updatedAt": "2026-12-23 21:30"
+    "updatedAt": "2026-12-23 21:42"
   },
   "channels": {
     "apps/aggregate/sehuatang/channels.json": {
@@ -1165,30 +1165,27 @@
       "id": "sehuatang",
       "name": "色花堂",
       "versionPolicy": "test-first-v1",
-      "updatedAt": "2026-12-23 21:30",
+      "updatedAt": "2026-12-23 21:42",
       "channels": [
         {
           "channel": "test",
           "label": "测试版",
           "id": "sehuatang-test",
           "name": "色花堂",
-          "version": "1.0.0-test.1",
-          "baseVersion": "0.1.0-test.32",
+          "version": "1.0.0-test.2",
+          "baseVersion": "1.0.0-test.1",
           "targetVersion": "1.0.0",
-          "build": 2026122301,
-          "displayVersion": "Test 1.0.0-test.1 · Build 2026122301",
-          "path": "apps/aggregate/sehuatang/sehuatang_local_test_v100_t1.txt",
+          "build": 2026122302,
+          "displayVersion": "Test 1.0.0-test.2 · Build 2026122302",
+          "path": "apps/aggregate/sehuatang/sehuatang_local_test_v100_t2.txt",
           "mode": "local",
           "updatedAt": "2026-12-23",
           "recommended": true,
-          "desc": "单文件 Local-First 全面重构：纯 HTTP _safe 秒开、7 大分区（含 AI综合区）、N5 卡片与在线视频 play.php HLS 直连、6 路云盘磁链接力、本地收藏/历史与 19 枚本地 PNG 图标。",
+          "desc": "修复海阔 Android（Rhino）启动报「最大值 20000 太大」加载失败问题，支持从 1.0.0-test.1 平滑覆盖升级。",
           "highlights": [
-            "38 模块远程补丁叠罗汉合并为单文件 Local-First 核心",
-            "纯 HTTP _safe 声明式年龄握手，告别 25 秒 WebView 卡顿",
-            "forumlist=1 单请求载入全部分区（含新增 AI综合区）",
-            "在线视频区双列封面卡片 + play.php 直连 HLS 播放（实时换取 auth_key）",
-            "磁链 6 路云盘接力（115 / 迅雷 / PikPak fxlj / 光鸭动态 / 123云盘 / 复制）",
-            "新增本地收藏、浏览历史、搜索历史与 19 枚本地 96×96 PNG 图标"
+            "修复 parseFloors() 两处超出 Rhino 限制的大数值正则量词（{0,60000} / {1,120000}）",
+            "保留全部 1.0.0-test.1 功能：纯 HTTP _safe 秒开、7 大分区（含 AI综合区）、play.php HLS 直连、6 路云盘磁链接力",
+            "新增构建门禁与单元测试禁止大数值正则量词"
           ],
           "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/aggregate/sehuatang/assets/v1/logo.png"
         }
