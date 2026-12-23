@@ -3,25 +3,25 @@
   "id": "jav-playback",
   "name": "JAV 聚合播放引擎",
   "versionPolicy": "tiankong-two-channel-v1",
-  "updatedAt": "2026-12-15 22:33",
+  "updatedAt": "2026-12-23 21:40",
   "channels": [
     {
       "channel": "test",
       "label": "测试版",
       "id": "jav-playback-test",
       "name": "JAV 聚合播放引擎",
-      "version": "2.0.0-test.5",
-      "build": 20005,
-      "displayVersion": "测试版 2.0.0-test.5 · 五列小图标",
-      "path": "shared/jav-playback/jav_playback_local_test_v200_t5.txt",
+      "version": "2.0.0-test.6",
+      "build": 20006,
+      "displayVersion": "测试版 2.0.0-test.6 · GetAV 选版",
+      "path": "shared/jav-playback/jav_playback_local_test_v200_t6.txt",
       "mode": "local",
-      "updatedAt": "2026-12-15",
+      "updatedAt": "2026-12-23",
       "recommended": true,
-      "desc": "恢复五列小图标和纯文本名称。保留 MissAV、123AV、Jable、7MMTV、麻豆社、TaiAV 的播放顺序。",
+      "desc": "新增 GetAV，按影片选择无码或原版，优先所选版本的最高可识别画质。保留原六个来源。",
       "highlights": [
-        "引擎首页和影片详情恢复每行五个图标",
-        "修复名称显示 HTML 标签的问题",
-        "新增源自动顺排换行，六源解析与顺序不变"
+        "GetAV 位于 MissAV 后，共七个来源",
+        "按可用版本选片，匹配画质和字幕",
+        "实站取源与手机播放待验"
       ],
       "icon": "https://www.google.com/s2/favicons?domain=missav.ai&sz=128"
     }

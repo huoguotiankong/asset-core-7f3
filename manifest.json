@@ -1,8 +1,8 @@
 {
   "schema": 8,
-  "revision": "202612232130",
+  "revision": "202612232140",
   "name": "天空的海阔云仓库",
-  "updated": "2026-12-23 21:30",
+  "updated": "2026-12-23 21:40",
   "taxonomy": {
     "categories": [
       {
@@ -76,13 +76,13 @@
       "subCategory": "共享脚本",
       "type": "tool",
       "mode": "local",
-      "version": "2.0.0-test.5",
-      "build": 20005,
-      "updatedAt": "2026-12-15",
-      "path": "shared/jav-playback/jav_playback_local_test_v200_t5.txt",
+      "version": "2.0.0-test.6",
+      "build": 20006,
+      "updatedAt": "2026-12-23",
+      "path": "shared/jav-playback/jav_playback_local_test_v200_t6.txt",
       "channelsPath": "shared/jav-playback/channels.json",
       "icon": "https://www.google.com/s2/favicons?domain=missav.ai&sz=128",
-      "desc": "恢复五列小图标和纯文本名称。保留 MissAV、123AV、Jable、7MMTV、麻豆社、TaiAV 的播放顺序。",
+      "desc": "新增 GetAV，按影片选择无码或原版，优先所选版本的最高可识别画质。保留原六个来源。",
       "tags": [
         "共享脚本",
         "JAV播放",
@@ -1148,5 +1148,5 @@
       "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/aggregate/sehuatang/assets/v1/logo.png"
     }
   ],
-  "updatedAt": "2026-12-23 21:30"
+  "updatedAt": "2026-12-23 21:40"
 }
