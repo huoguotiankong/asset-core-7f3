@@ -3,30 +3,32 @@
   "id": "sehuatang",
   "name": "色花堂",
   "versionPolicy": "test-first-v1",
-  "updatedAt": "2026-09-24 19:06",
+  "updatedAt": "2026-12-23 21:30",
   "channels": [
     {
       "channel": "test",
       "label": "测试版",
       "id": "sehuatang-test",
       "name": "色花堂",
-      "version": "0.1.0-test.32",
-      "baseVersion": "0.1.0-test.31",
-      "targetVersion": "0.1.0",
-      "build": 10132,
-      "displayVersion": "Test 0.1.0-test.32 · Build 10132",
-      "path": "apps/aggregate/sehuatang/sehuatang_remote_test_v32_b10132.txt",
-      "mode": "remote-direct-loader",
-      "updatedAt": "2026-09-24",
+      "version": "1.0.0-test.1",
+      "baseVersion": "0.1.0-test.32",
+      "targetVersion": "1.0.0",
+      "build": 2026122301,
+      "displayVersion": "Test 1.0.0-test.1 · Build 2026122301",
+      "path": "apps/aggregate/sehuatang/sehuatang_local_test_v100_t1.txt",
+      "mode": "local",
+      "updatedAt": "2026-12-23",
       "recommended": true,
-      "desc": "修复帖子磁链PikPak按钮误打开Android PikPak APP，改为调用海阔PikPak小程序外部接力页。",
+      "desc": "单文件 Local-First 全面重构：纯 HTTP _safe 秒开、7 大分区（含 AI综合区）、N5 卡片与在线视频 play.php HLS 直连、6 路云盘磁链接力、本地收藏/历史与 19 枚本地 PNG 图标。",
       "highlights": [
-        "PikPak按钮不再使用pikpakapp:// Android深链",
-        "改为hiker://page/fxlj?rule=PikPak并通过realurl传递完整magnet",
-        "复用PikPak小程序既有handoff会话与临时文件清理语义",
-        "115、迅雷、帖子正文、评论、Guide、搜索与Test31性能逻辑保持不变"
+        "38 模块远程补丁叠罗汉合并为单文件 Local-First 核心",
+        "纯 HTTP _safe 声明式年龄握手，告别 25 秒 WebView 卡顿",
+        "forumlist=1 单请求载入全部分区（含新增 AI综合区）",
+        "在线视频区双列封面卡片 + play.php 直连 HLS 播放（实时换取 auth_key）",
+        "磁链 6 路云盘接力（115 / 迅雷 / PikPak fxlj / 光鸭动态 / 123云盘 / 复制）",
+        "新增本地收藏、浏览历史、搜索历史与 19 枚本地 96×96 PNG 图标"
       ],
-      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/aggregate/sehuatang/assets/v1/logo.svg"
+      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/aggregate/sehuatang/assets/v1/logo.png"
     }
   ]
 }

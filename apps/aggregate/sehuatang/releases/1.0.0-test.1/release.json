@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "sehuatang-test",
+  "name": "色花堂",
+  "version": "1.0.0-test.1",
+  "build": 2026122301,
+  "ref": "main",
+  "mode": "local",
+  "delivery": "local-first-single-file",
+  "corePath": "apps/aggregate/sehuatang/releases/1.0.0-test.1/main.js",
+  "coreCommit": "ca12e3620a109fa34e219b6ed8ae450f86f8651b",
+  "coreUrl": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/ca12e3620a109fa34e219b6ed8ae450f86f8651b/apps/aggregate/sehuatang/releases/1.0.0-test.1/main.js",
+  "bytes": 167451,
+  "sha256": "e9ce4e41713eb739e879094d037ca74dcbf1d341ed2f06f7e217613ee77671a0",
+  "rulePath": "apps/aggregate/sehuatang/sehuatang_local_test_v100_t1.txt",
+  "ruleSha256": "d2a88ac6996f562bd61aa4cc71920f7423e49593f3ad17db80a2f86b904e4e12",
+  "localDir": "hiker://files/tiankong/SeHuaTang",
+  "owner": "tiankong-sehuatang",
+  "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/aggregate/sehuatang/assets/v1/logo.png",
+  "baseStable": null,
+  "previousTest": {
+    "version": "0.1.0-test.32",
+    "build": 10132,
+    "release": "apps/aggregate/sehuatang/releases/0.1.0-test.32/release.json"
+  },
+  "notes": "Single-file Local-First rebuild replacing the 38-module remote overlay stack. Adds fast pure-HTTP _safe age-gate handshake, N5 forumlist=1 7-tab catalog (including AI综合区), native N5 card & fid=41 video parsers, play.php direct HLS playback, 6-way cloud-drive magnet menu, local favorites/history, and 19 embedded 96x96 local PNG icons."
+}

@@ -1,8 +1,8 @@
 {
   "schema": 8,
-  "revision": "202612232109",
+  "revision": "202612232130",
   "name": "天空的海阔云仓库",
-  "updated": "2026-12-23 21:09",
+  "updated": "2026-12-23 21:30",
   "taxonomy": {
     "categories": [
       {
@@ -1121,7 +1121,32 @@
       ],
       "sort": 72,
       "featured": false
+    },
+    {
+      "id": "sehuatang",
+      "name": "色花堂",
+      "version": "Test 1.0.0-test.1",
+      "desc": "色花堂 1.0.0-test.1（Build 2026122301）：Local-First 单文件重构，纯 HTTP 秒开 7 大分区（含 AI综合区），在线视频 play.php HLS 直连播放，磁链 6 路云盘接力与本地收藏/历史。",
+      "path": "apps/aggregate/sehuatang/sehuatang_local_test_v100_t1.txt",
+      "entryType": "channel-group",
+      "channelsPath": "apps/aggregate/sehuatang/channels.json",
+      "category": "aggregate",
+      "categoryName": "聚合",
+      "subCategory": "论坛社区",
+      "tags": [
+        "本地",
+        "测试",
+        "搜索",
+        "收藏",
+        "评论",
+        "界面"
+      ],
+      "mode": "local",
+      "updatedAt": "2026-12-23",
+      "sort": 60,
+      "featured": true,
+      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/aggregate/sehuatang/assets/v1/logo.png"
     }
   ],
-  "updatedAt": "2026-12-23 21:09"
+  "updatedAt": "2026-12-23 21:30"
 }
