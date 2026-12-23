@@ -6,19 +6,19 @@
   "mode": "local",
   "test": "apps/aggregate/sehuatang/test.json",
   "channels": "apps/aggregate/sehuatang/channels.json",
-  "defaultVersion": "1.0.0-test.1",
-  "defaultBuild": 2026122301,
-  "testVersion": "1.0.0-test.1",
-  "testBuild": 2026122301,
-  "testShellVersion": "1.0.0-test.1",
-  "testRule": "apps/aggregate/sehuatang/sehuatang_local_test_v100_t1.txt",
-  "testRelease": "apps/aggregate/sehuatang/releases/1.0.0-test.1/release.json",
+  "defaultVersion": "1.0.0-test.2",
+  "defaultBuild": 2026122302,
+  "testVersion": "1.0.0-test.2",
+  "testBuild": 2026122302,
+  "testShellVersion": "1.0.0-test.2",
+  "testRule": "apps/aggregate/sehuatang/sehuatang_local_test_v100_t2.txt",
+  "testRelease": "apps/aggregate/sehuatang/releases/1.0.0-test.2/release.json",
   "changelog": "apps/aggregate/sehuatang/CHANGELOG.md",
   "migration": {
-    "stage": "local-first-v1",
+    "stage": "local-first-v1-fix-rhino",
     "managerVersion": "local-first-v1",
     "stableExists": false,
-    "previousTest": "0.1.0-test.32",
-    "note": "Rebuilt into single-file Local-First architecture with embedded PNG icons, fast HTTP _safe handshake, N5 parsers, direct play.php HLS, and 6-way cloud-drive magnet menu."
+    "previousTest": "1.0.0-test.1",
+    "note": "Fixes Rhino NativeRegExp quantifier overflow in parseFloors()."
   }
 }
