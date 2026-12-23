@@ -1,8 +1,8 @@
 {
   "schema": 8,
-  "revision": "202612232141",
+  "revision": "202612232143",
   "name": "天空的海阔云仓库",
-  "updated": "2026-12-23 21:41",
+  "updated": "2026-12-23 21:43",
   "taxonomy": {
     "categories": [
       {
@@ -1148,5 +1148,5 @@
       "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/aggregate/sehuatang/assets/v1/logo.png"
     }
   ],
-  "updatedAt": "2026-12-23 21:41"
+  "updatedAt": "2026-12-23 21:43"
 }

@@ -3,7 +3,7 @@
   "id": "jav-playback",
   "name": "JAV 聚合播放引擎",
   "versionPolicy": "tiankong-two-channel-v1",
-  "updatedAt": "2026-12-23 21:40",
+  "updatedAt": "2026-12-23 21:43",
   "channels": [
     {
       "channel": "test",
