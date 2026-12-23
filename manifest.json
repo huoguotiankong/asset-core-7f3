@@ -1,8 +1,8 @@
 {
   "schema": 8,
-  "revision": "202612232102",
+  "revision": "202612232109",
   "name": "天空的海阔云仓库",
-  "updated": "2026-12-23 21:02",
+  "updated": "2026-12-23 21:09",
   "taxonomy": {
     "categories": [
       {
@@ -1096,7 +1096,32 @@
       "sort": 59,
       "featured": true,
       "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/cloud/pan115/assets/v1/logo.png"
+    },
+    {
+      "name": "九色",
+      "path": "apps/video/jiuse/jiuse_local_v100_test1.txt",
+      "mode": "local",
+      "updatedAt": "2026-12-23",
+      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/b469aa199a407e025394070819a99582c86f0524/apps/video/jiuse/assets/logo.png",
+      "desc": "九色 · 18+。三频道、标签搜索与本地收藏，部分播放源受原站限制。",
+      "id": "jiuse",
+      "version": "Test 1.0.0-test.1",
+      "entryType": "channel-group",
+      "channelsPath": "apps/video/jiuse/channels.json",
+      "category": "video",
+      "categoryName": "视频",
+      "subCategory": "综合内容",
+      "tags": [
+        "本地",
+        "测试",
+        "视频",
+        "搜索",
+        "收藏",
+        "分类"
+      ],
+      "sort": 72,
+      "featured": false
     }
   ],
-  "updatedAt": "2026-12-23 21:02"
+  "updatedAt": "2026-12-23 21:09"
 }
