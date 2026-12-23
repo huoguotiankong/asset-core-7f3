@@ -1,17 +1,17 @@
 {
   "schema": 2,
-  "sourceCommit": "36fc39746dc9ce36af924fd8de9b87ef99b29c72",
+  "sourceCommit": "87f9a030e32f7cb73fb748746396e35b9012fe4f",
   "sourceMode": "public-actions",
-  "revision": "202612232141",
-  "updated": "2026-12-23 21:41",
-  "indexUpdatedAt": "2026-12-23 21:42",
-  "manifestSha256": "97543c1c9b47143d26e2248a441f0bcfd1df691036f9af2e4751e329ec2382fa",
+  "revision": "202612232143",
+  "updated": "2026-12-23 21:43",
+  "indexUpdatedAt": "2026-12-23 21:43",
+  "manifestSha256": "43d2d3ce81f3f207036009495ec30dbc5a11437797f1edb295ec6b0cd16ff009",
   "channelCount": 40,
   "manifest": {
     "schema": 8,
-    "revision": "202612232141",
+    "revision": "202612232143",
     "name": "天空的海阔云仓库",
-    "updated": "2026-12-23 21:41",
+    "updated": "2026-12-23 21:43",
     "taxonomy": {
       "categories": [
         {
@@ -1157,7 +1157,7 @@
         "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/aggregate/sehuatang/assets/v1/logo.png"
       }
     ],
-    "updatedAt": "2026-12-23 21:41"
+    "updatedAt": "2026-12-23 21:43"
   },
   "channels": {
     "apps/aggregate/sehuatang/channels.json": {
@@ -2766,7 +2766,7 @@
       "id": "jav-playback",
       "name": "JAV 聚合播放引擎",
       "versionPolicy": "tiankong-two-channel-v1",
-      "updatedAt": "2026-12-23 21:40",
+      "updatedAt": "2026-12-23 21:43",
       "channels": [
         {
           "channel": "test",
