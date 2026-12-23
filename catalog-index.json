@@ -1,17 +1,17 @@
 {
   "schema": 2,
-  "sourceCommit": "c29d2d8cb5b8cff2dd04d541ae68e4ee8ca0fa65",
+  "sourceCommit": "79ceeba7b954f8ca80aa6615a04e87b8df1f6b57",
   "sourceMode": "public-actions",
-  "revision": "202612232202",
-  "updated": "2026-12-23 22:02",
-  "indexUpdatedAt": "2026-12-23 22:02",
-  "manifestSha256": "30f17ff5835c45e45d0b3febc9424d1f5f1122b54bde47dd0a81df1192677a01",
+  "revision": "202612232228",
+  "updated": "2026-12-23 22:28",
+  "indexUpdatedAt": "2026-12-23 22:28",
+  "manifestSha256": "c58419fd9d7837f64f1ca8d76f614b8dfa02823b549f966a889ffd6f05623b02",
   "channelCount": 41,
   "manifest": {
     "schema": 8,
-    "revision": "202612232202",
+    "revision": "202612232228",
     "name": "天空的海阔云仓库",
-    "updated": "2026-12-23 22:02",
+    "updated": "2026-12-23 22:28",
     "taxonomy": {
       "categories": [
         {
@@ -1182,7 +1182,7 @@
         "featured": false
       }
     ],
-    "updatedAt": "2026-12-23 22:02"
+    "updatedAt": "2026-12-23 22:28"
   },
   "channels": {
     "apps/aggregate/sehuatang/channels.json": {
@@ -1311,7 +1311,7 @@
       "id": "rule-repo",
       "name": "我的规则仓库",
       "versionPolicy": "tiankong-two-channel-v1",
-      "updatedAt": "2026-12-05 23:39",
+      "updatedAt": "2026-12-23 22:28",
       "channels": [
         {
           "channel": "stable",
@@ -1339,21 +1339,21 @@
           "label": "测试版",
           "id": "rule-repo-test",
           "name": "我的规则仓库",
-          "version": "4.0.2-test.1",
-          "baseVersion": "4.0.1",
-          "targetVersion": "4.0.2",
-          "build": 502,
-          "displayVersion": "测试版 4.0.2-test.1 · Build 502 · 跨上下文文件缓存同步",
-          "path": "apps/tools/rule-repo/rule_repo_test_v402_t1.txt",
+          "version": "4.0.3-test.1",
+          "baseVersion": "4.0.2",
+          "targetVersion": "4.0.3",
+          "build": 504,
+          "displayVersion": "测试版 4.0.3-test.1 · Build 504 · 修复已安装与新版检测",
+          "path": "apps/tools/rule-repo/rule_repo_test_v403_t1.txt",
           "mode": "local",
-          "updatedAt": "2026-12-05",
+          "updatedAt": "2026-12-23",
           "recommended": false,
-          "desc": "彻底修复 WebView 同步不生效问题：集中目录缓存改存本地文件 catalog-cache.json（跨上下文共享），所有动作显式绑定 ?rule=我的规则仓库，内置最新目录种子；与正式版同名可直接互相覆盖升级/回退。",
+          "desc": "彻底修复「全部已安装却只显示 3 个」、「JavDB v3 误报有新版」与「其它小程序新版不提示」：新增跨上下文 presence-cache.json / installed-cache.json，读取本机真实 rule.version 与 /releases/<ver>/main.js，严格 Semver 预发布比较与分通道更新检测，提供一键离线「扫描本机」按钮。",
           "highlights": [
-            "修复 WebView 跨上下文同步失效",
-            "目录缓存独立文件 catalog-cache.json",
-            "严格双通道（正式/测试同名互覆盖）",
-            "内置最新目录与版本种子"
+            "跨上下文持久化已安装扫描与导入记录（presence-cache.json / installed-cache.json）",
+            "读取本机真实规则版本与通道，消除 JavDB v3 旧记录导致的永久误报",
+            "修复 Semver 预发布比较（4.0.0 > 4.0.0-test.3）与分通道更新检测",
+            "详情页频道卡片标明「当前已安装 / 有新版」，管理与更新页新增一键「扫描本机」"
           ],
           "icon": "https://cdn.jsdelivr.net/gh/huoguotiankong/asset-core-7f3@main/apps/tools/rule-repo/assets/icon.svg"
         }
