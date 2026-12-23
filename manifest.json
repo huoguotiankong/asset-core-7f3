@@ -1,8 +1,8 @@
 {
   "schema": 8,
-  "revision": "202612232150",
+  "revision": "202612232202",
   "name": "天空的海阔云仓库",
-  "updated": "2026-12-23 21:50",
+  "updated": "2026-12-23 22:02",
   "taxonomy": {
     "categories": [
       {
@@ -1146,7 +1146,32 @@
       "sort": 60,
       "featured": true,
       "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/aggregate/sehuatang/assets/v1/logo.png"
+    },
+    {
+      "name": "KanAV",
+      "path": "apps/video/kanav/kanav_local_v100_test1.txt",
+      "mode": "local",
+      "updatedAt": "2026-12-23",
+      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/9e299848b6e2e25171d06081ae48056f6ee88a84/apps/video/kanav/assets/logo.png",
+      "desc": "KanAV · 18+。原生分类、热榜、标签筛选、搜索与本地收藏。",
+      "id": "kanav",
+      "version": "Test 1.0.0-test.1",
+      "entryType": "channel-group",
+      "channelsPath": "apps/video/kanav/channels.json",
+      "category": "video",
+      "categoryName": "视频",
+      "subCategory": "综合内容",
+      "tags": [
+        "本地",
+        "测试",
+        "视频",
+        "搜索",
+        "收藏",
+        "分类"
+      ],
+      "sort": 73,
+      "featured": false
     }
   ],
-  "updatedAt": "2026-12-23 21:50"
+  "updatedAt": "2026-12-23 22:02"
 }
