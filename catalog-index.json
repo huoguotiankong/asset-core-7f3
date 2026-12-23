@@ -1,17 +1,17 @@
 {
   "schema": 2,
-  "sourceCommit": "b977fed2c066c549b43a6eacd9e08744dfb6641d",
+  "sourceCommit": "5bb456d138e155aba6baf4e9a8f80a4379e6dae8",
   "sourceMode": "public-actions",
-  "revision": "202612232102",
-  "updated": "2026-12-23 21:02",
-  "indexUpdatedAt": "2026-12-23 21:02",
-  "manifestSha256": "a04e224eb942613fa9ba9748085405ec502e1427ac7fb0a0bd7ade2dc3f544bb",
-  "channelCount": 38,
+  "revision": "202612232109",
+  "updated": "2026-12-23 21:09",
+  "indexUpdatedAt": "2026-12-23 21:09",
+  "manifestSha256": "ffebe3c99d0447a1778b9021315253f98431050e9f81d886b3e71f90d6ca103e",
+  "channelCount": 39,
   "manifest": {
     "schema": 8,
-    "revision": "202612232102",
+    "revision": "202612232109",
     "name": "天空的海阔云仓库",
-    "updated": "2026-12-23 21:02",
+    "updated": "2026-12-23 21:09",
     "taxonomy": {
       "categories": [
         {
@@ -1105,9 +1105,34 @@
         "sort": 59,
         "featured": true,
         "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/cloud/pan115/assets/v1/logo.png"
+      },
+      {
+        "name": "九色",
+        "path": "apps/video/jiuse/jiuse_local_v100_test1.txt",
+        "mode": "local",
+        "updatedAt": "2026-12-23",
+        "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/b469aa199a407e025394070819a99582c86f0524/apps/video/jiuse/assets/logo.png",
+        "desc": "九色 · 18+。三频道、标签搜索与本地收藏，部分播放源受原站限制。",
+        "id": "jiuse",
+        "version": "Test 1.0.0-test.1",
+        "entryType": "channel-group",
+        "channelsPath": "apps/video/jiuse/channels.json",
+        "category": "video",
+        "categoryName": "视频",
+        "subCategory": "综合内容",
+        "tags": [
+          "本地",
+          "测试",
+          "视频",
+          "搜索",
+          "收藏",
+          "分类"
+        ],
+        "sort": 72,
+        "featured": false
       }
     ],
-    "updatedAt": "2026-12-23 21:02"
+    "updatedAt": "2026-12-23 21:09"
   },
   "channels": {
     "apps/cloud/pan115/channels.json": {
@@ -1990,6 +2015,36 @@
             "内置「自定义搜索」（显示名@@小程序名@@图片链接）增删改排序与 4 种展示样式，详情与搜索页联动"
           ],
           "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/javmenu/assets/v1/logo.png"
+        }
+      ]
+    },
+    "apps/video/jiuse/channels.json": {
+      "schema": 4,
+      "id": "jiuse",
+      "name": "九色",
+      "versionPolicy": "tiankong-two-channel-v1",
+      "updatedAt": "2026-12-23 21:09",
+      "channels": [
+        {
+          "name": "九色",
+          "path": "apps/video/jiuse/jiuse_local_v100_test1.txt",
+          "mode": "local",
+          "updatedAt": "2026-12-23",
+          "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/b469aa199a407e025394070819a99582c86f0524/apps/video/jiuse/assets/logo.png",
+          "desc": "九色 · 18+。三频道、标签搜索与本地收藏，部分播放源受原站限制。",
+          "channel": "test",
+          "label": "测试版",
+          "id": "jiuse-test",
+          "version": "1.0.0-test.1",
+          "baseVersion": "1.0.0",
+          "build": 10001,
+          "displayVersion": "测试版 1.0.0-test.1",
+          "recommended": true,
+          "highlights": [
+            "九色、蝌蚪、精品和标签索引",
+            "本地收藏，浏览与搜索记录默认关闭",
+            "部分源仅返回短片段，手机播放待验"
+          ]
         }
       ]
     },
