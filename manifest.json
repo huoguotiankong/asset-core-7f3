@@ -1,8 +1,8 @@
 {
   "schema": 8,
-  "revision": "202612231906",
+  "revision": "202612231950",
   "name": "天空的海阔云仓库",
-  "updated": "2026-12-23 19:06",
+  "updated": "2026-12-23 19:50",
   "taxonomy": {
     "categories": [
       {
@@ -1048,9 +1048,9 @@
     {
       "id": "pikpak",
       "name": "PikPak",
-      "version": "Test 1.0.0-test.1",
-      "desc": "PikPak 网盘 1.0.0-test.1（Build 2026122301）：单文件本地优先重构，全面优化 Web Session 登录与验证码指引、电光蓝 UI 与播放策略，完整保留跨小程序 Magnet 调用与自动回收。",
-      "path": "apps/cloud/pikpak/pikpak_local_test_v100_t1.txt",
+      "version": "Test 1.0.0-test.2",
+      "desc": "PikPak 网盘 1.0.0-test.2（Build 2026122302）：修复官方网页已登录但校验不通过（明文 deviceid、域名/验证码隔离、captcha 与过期令牌自动自愈、脱敏诊断），完整保留跨小程序 Magnet 调用与播放策略。",
+      "path": "apps/cloud/pikpak/pikpak_local_test_v100_t2.txt",
       "entryType": "channel-group",
       "channelsPath": "apps/cloud/pikpak/channels.json",
       "category": "cloud",
@@ -1072,5 +1072,5 @@
       "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/cloud/pikpak/assets/v1/logo.png"
     }
   ],
-  "updatedAt": "2026-12-23 19:06"
+  "updatedAt": "2026-12-23 19:50"
 }

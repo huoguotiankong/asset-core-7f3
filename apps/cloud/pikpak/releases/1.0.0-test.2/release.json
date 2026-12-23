@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "pikpak",
+  "channel": "test",
+  "version": "1.0.0-test.2",
+  "build": 2026122302,
+  "ruleVersion": 2026122302,
+  "mode": "local",
+  "commit": "8f478612a1522e5c3355cfe9c812eccf6f56483a",
+  "main": "apps/cloud/pikpak/releases/1.0.0-test.2/main.js",
+  "mainUrl": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/8f478612a1522e5c3355cfe9c812eccf6f56483a/apps/cloud/pikpak/releases/1.0.0-test.2/main.js",
+  "mainSha256": "089f96a2938b884cd2437814b8d9f9c748717b0049658685fb573e28d1ff137d",
+  "mainBytes": 171541,
+  "icon": "apps/cloud/pikpak/assets/v1/logo.png",
+  "rule": "apps/cloud/pikpak/pikpak_local_test_v100_t2.txt",
+  "ruleSha256": "fd2e3604a3a23eab78cac625d0497edb90ce2369c4d9e3aa4ab927d4209294ab",
+  "ruleBytes": 24221,
+  "updatedAt": "2026-12-23"
+}

@@ -6,20 +6,20 @@
   "mode": "local",
   "test": "apps/cloud/pikpak/test.json",
   "channels": "apps/cloud/pikpak/channels.json",
-  "defaultVersion": "1.0.0-test.1",
-  "defaultBuild": 2026122301,
-  "testVersion": "1.0.0-test.1",
-  "testBuild": 2026122301,
-  "testShellVersion": "1.0.0-test.1",
-  "testRule": "apps/cloud/pikpak/pikpak_local_test_v100_t1.txt",
-  "testRelease": "apps/cloud/pikpak/releases/1.0.0-test.1/release.json",
+  "defaultVersion": "1.0.0-test.2",
+  "defaultBuild": 2026122302,
+  "testVersion": "1.0.0-test.2",
+  "testBuild": 2026122302,
+  "testShellVersion": "1.0.0-test.2",
+  "testRule": "apps/cloud/pikpak/pikpak_local_test_v100_t2.txt",
+  "testRelease": "apps/cloud/pikpak/releases/1.0.0-test.2/release.json",
   "changelog": "apps/cloud/pikpak/CHANGELOG.md",
   "migration": {
-    "stage": "local-first-v100-test1",
+    "stage": "local-first-v100-test2-login-heal",
     "managerVersion": "local-installer-v1",
     "stableExists": false,
     "sourceVersion": 1,
-    "supersedesUnvalidatedBuild": 10129,
-    "note": "Full single-file local-first rebuild preserving pikpak_v2_ keys, fxlj magnet handoff, and Test23 PlayModel contract. Real-device member login, seek, and cross-app handoff pending."
+    "supersedesUnvalidatedBuild": 2026122301,
+    "note": "Fixes web login verification (plain deviceid, host/captcha isolation, captcha/token self-heal, fy_bridge_app preference, manual verify & retry buttons)."
   }
 }
