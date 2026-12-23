@@ -1074,9 +1074,9 @@
     {
       "id": "pan115",
       "name": "115.简",
-      "version": "Test 2.0.0-test.2",
-      "desc": "115.简 2.0.0-test.2（Build 2026122302）：修复「找不到 115.%E7%AE%80」路由编码错误与首页文件列表 405 WAF 失败（自动回退 aps.115.com/natsort/files.php），可见化错误与登录状态，兼容末尾分号 Cookie。",
-      "path": "apps/cloud/pan115/pan115_local_test_v200_t2.txt",
+      "version": "Test 2.0.0-test.3",
+      "desc": "115.简 2.0.0-test.3（Build 2026122303）：修复磁链调用报 decode fail!（lixianssp 强制 115Browser UA，离线流程切回 baseClient），支持 10008 去重与秒离复查，保留全部 2.0.0-test.2 修复。",
+      "path": "apps/cloud/pan115/pan115_local_test_v200_t3.txt",
       "entryType": "channel-group",
       "channelsPath": "apps/cloud/pan115/channels.json",
       "category": "cloud",

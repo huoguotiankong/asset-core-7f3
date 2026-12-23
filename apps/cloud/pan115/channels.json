@@ -22,22 +22,22 @@
       "channel": "test",
       "label": "测试版（本地优先重构）",
       "name": "115.简",
-      "version": "2.0.0-test.2",
-      "build": 2026122302,
-      "ruleVersion": 2026122302,
-      "path": "apps/cloud/pan115/pan115_local_test_v200_t2.txt",
-      "release": "apps/cloud/pan115/releases/2.0.0-test.2/release.json",
+      "version": "2.0.0-test.3",
+      "build": 2026122303,
+      "ruleVersion": 2026122303,
+      "path": "apps/cloud/pan115/pan115_local_test_v200_t3.txt",
+      "release": "apps/cloud/pan115/releases/2.0.0-test.3/release.json",
       "mode": "local",
       "recommended": true,
       "status": "active-test-pending-device-validation",
       "updatedAt": "2026-12-23",
-      "desc": "修复「找不到 115.%E7%AE%80 小程序」中文路由编码错误与首页文件列表 405 请求失败，支持从 2.0.0-test.1 平滑升级。",
+      "desc": "修复磁链离线调用报 decode fail!（lixianssp 强制 115Browser UA，离线页与操作切回 baseClient），增强 10008 去重、秒离等待与单条错误透出，支持从 2.0.0-test.1/test.2 平滑升级。",
       "highlights": [
-        "内部路由统一改用 rule=&simple=true，彻底修复中文规则名被编码为 115.%E7%AE%80",
-        "getFiles() 自动从 webapi.115.com/files (405 WAF) 回退至 aps.115.com/natsort/files.php",
-        "errorBox 改用 text_1 展示真实错误原因并附带重新登录与诊断入口",
-        "首页真实反映 getUser/getInfo 登录状态，不再误显「已连接」",
-        "Credential.fromCookie 兼容末尾分号与值内等号，保留 100% 播放与磁链联动"
+        "addOfflineTaskURIs() 固定携带 115Browser/27.0.5.7 UA，修复 lixianssp 返回非 JSON decode fail!",
+        "offline() / offlineResult() 及离线中心操作统一改用 baseClient()，避免被 Chrome UA 触发解密失败",
+        "新增 10008 已存在任务深翻去重、秒离 1.2s 自动复查与单条 result[0].state===false 错误透出",
+        "完成但无主视频时显式提示打开结果目录，避免空白区域",
+        "保留 2.0.0-test.1 与 2.0.0-test.2 摘要，支持无损本地升级与全部磁链/播放契约"
       ]
     },
     {
