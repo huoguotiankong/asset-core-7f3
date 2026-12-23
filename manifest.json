@@ -1,8 +1,8 @@
 {
   "schema": 8,
-  "revision": "202612232045",
+  "revision": "202612232102",
   "name": "天空的海阔云仓库",
-  "updated": "2026-12-23 20:45",
+  "updated": "2026-12-23 21:02",
   "taxonomy": {
     "categories": [
       {
@@ -1074,9 +1074,9 @@
     {
       "id": "pan115",
       "name": "115.简",
-      "version": "Test 2.0.0-test.1",
-      "desc": "115.简 2.0.0-test.1（Build 2026122301）：单文件本地优先重构，内联 115Api/m115 驱动，天蓝色 UI + 10 枚本地 PNG，支持 6 客户端扫码/网页一键登录、原画+云端 HLS 多线路/中文字幕，完整保留跨小程序磁链与分享调用。",
-      "path": "apps/cloud/pan115/pan115_local_test_v200_t1.txt",
+      "version": "Test 2.0.0-test.2",
+      "desc": "115.简 2.0.0-test.2（Build 2026122302）：修复「找不到 115.%E7%AE%80」路由编码错误与首页文件列表 405 WAF 失败（自动回退 aps.115.com/natsort/files.php），可见化错误与登录状态，兼容末尾分号 Cookie。",
+      "path": "apps/cloud/pan115/pan115_local_test_v200_t2.txt",
       "entryType": "channel-group",
       "channelsPath": "apps/cloud/pan115/channels.json",
       "category": "cloud",
@@ -1098,5 +1098,5 @@
       "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/cloud/pan115/assets/v1/logo.png"
     }
   ],
-  "updatedAt": "2026-12-23 20:45"
+  "updatedAt": "2026-12-23 21:02"
 }

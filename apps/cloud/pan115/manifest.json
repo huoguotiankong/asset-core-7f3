@@ -13,11 +13,11 @@
     "status": "device-validated"
   },
   "currentTest": {
-    "version": "2.0.0-test.1",
-    "build": 2026122301,
-    "ruleVersion": 2026122301,
-    "release": "apps/cloud/pan115/releases/2.0.0-test.1/release.json",
-    "path": "apps/cloud/pan115/pan115_local_test_v200_t1.txt",
+    "version": "2.0.0-test.2",
+    "build": 2026122302,
+    "ruleVersion": 2026122302,
+    "release": "apps/cloud/pan115/releases/2.0.0-test.2/release.json",
+    "path": "apps/cloud/pan115/pan115_local_test_v200_t2.txt",
     "mode": "local",
     "status": "active-test-pending-device-validation"
   },

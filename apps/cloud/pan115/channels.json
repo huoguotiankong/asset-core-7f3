@@ -22,22 +22,22 @@
       "channel": "test",
       "label": "测试版（本地优先重构）",
       "name": "115.简",
-      "version": "2.0.0-test.1",
-      "build": 2026122301,
-      "ruleVersion": 2026122301,
-      "path": "apps/cloud/pan115/pan115_local_test_v200_t1.txt",
-      "release": "apps/cloud/pan115/releases/2.0.0-test.1/release.json",
+      "version": "2.0.0-test.2",
+      "build": 2026122302,
+      "ruleVersion": 2026122302,
+      "path": "apps/cloud/pan115/pan115_local_test_v200_t2.txt",
+      "release": "apps/cloud/pan115/releases/2.0.0-test.2/release.json",
       "mode": "local",
       "recommended": true,
       "status": "active-test-pending-device-validation",
       "updatedAt": "2026-12-23",
-      "desc": "单文件本地优先全面重构：基于原版 115.简.hk小程序.zip 内联 115Api/m115 驱动，天蓝色 #1E78FF 全新 UI 与 10 枚本地 PNG 图标，升级 6 客户端扫码+X5 网页一键登录、原画/云端 HLS 多线路+中文字幕播放，100% 保留磁链调用 115Offline?add= 与分享调用 115Share?sc=。",
+      "desc": "修复「找不到 115.%E7%AE%80 小程序」中文路由编码错误与首页文件列表 405 请求失败，支持从 2.0.0-test.1 平滑升级。",
       "highlights": [
-        "单文件本地优先（254 KB / 10 枚本地 PNG / 25 页），免依赖旧版累计补丁链",
-        "保留全部 115Cookie / 离线目录 / 最近播放 / 收藏 / 缓存存储键与 115Api 导出",
-        "登录升级：6 客户端扫码（Web/TV/Android/iOS/微信/支付宝）+ X5 网页一键读取 Cookie + 粘贴 Cookie",
-        "播放升级：原画直链优先（可选云端转码 HLS）、详情页手动切线、自动中文字幕、最近播放缩略图无泄链",
-        "100% 保留 115Offline?add= 跨小程序磁链调用、BTIH 去重、自定义目录优先级与原生批量操作"
+        "内部路由统一改用 rule=&simple=true，彻底修复中文规则名被编码为 115.%E7%AE%80",
+        "getFiles() 自动从 webapi.115.com/files (405 WAF) 回退至 aps.115.com/natsort/files.php",
+        "errorBox 改用 text_1 展示真实错误原因并附带重新登录与诊断入口",
+        "首页真实反映 getUser/getInfo 登录状态，不再误显「已连接」",
+        "Credential.fromCookie 兼容末尾分号与值内等号，保留 100% 播放与磁链联动"
       ]
     },
     {

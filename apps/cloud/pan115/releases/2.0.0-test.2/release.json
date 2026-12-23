@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "pan115",
+  "channel": "test",
+  "version": "2.0.0-test.2",
+  "build": 2026122302,
+  "ruleVersion": 2026122302,
+  "mode": "local",
+  "commit": "e1a915fc63833a81b1f15e476d9c1977dea0b174",
+  "main": "apps/cloud/pan115/releases/2.0.0-test.2/main.js",
+  "mainUrl": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/e1a915fc63833a81b1f15e476d9c1977dea0b174/apps/cloud/pan115/releases/2.0.0-test.2/main.js",
+  "mainSha256": "2853d0e6f908a475e5dcac0bdcf99f8e87f35af35262af3e1e0e6b2ac4c0c305",
+  "mainBytes": 255825,
+  "icon": "apps/cloud/pan115/assets/v1/logo.png",
+  "rule": "apps/cloud/pan115/pan115_local_test_v200_t2.txt",
+  "ruleSha256": "7c537d6fe712b6ef8973b3f9753bb883f04f9ff08909f6a3fb9ca9112f750fed",
+  "ruleBytes": 25442,
+  "updatedAt": "2026-12-23"
+}
