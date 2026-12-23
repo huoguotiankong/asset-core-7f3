@@ -3,23 +3,23 @@
   "channel": "test",
   "id": "sehuatang-test",
   "name": "色花堂",
-  "version": "1.0.0-test.2",
-  "baseVersion": "1.0.0-test.1",
+  "version": "1.0.0-test.3",
+  "baseVersion": "1.0.0-test.2",
   "targetVersion": "1.0.0",
-  "build": 2026122302,
-  "shellVersion": "1.0.0-test.2",
-  "shellRuleVersion": 2026122302,
+  "build": 2026122303,
+  "shellVersion": "1.0.0-test.3",
+  "shellRuleVersion": 2026122303,
   "managerVersion": "local-first-v1",
   "delivery": "local-first-single-file",
-  "release": "apps/aggregate/sehuatang/releases/1.0.0-test.2/release.json",
-  "core": "apps/aggregate/sehuatang/releases/1.0.0-test.2/main.js",
-  "rule": "apps/aggregate/sehuatang/sehuatang_local_test_v100_t2.txt",
+  "release": "apps/aggregate/sehuatang/releases/1.0.0-test.3/release.json",
+  "core": "apps/aggregate/sehuatang/releases/1.0.0-test.3/main.js",
+  "rule": "apps/aggregate/sehuatang/sehuatang_local_test_v100_t3.txt",
   "updatedAt": "2026-12-23",
   "status": "active-test-pending-device-validation",
   "previousTest": {
-    "version": "1.0.0-test.1",
-    "build": 2026122301,
-    "release": "apps/aggregate/sehuatang/releases/1.0.0-test.1/release.json"
+    "version": "1.0.0-test.2",
+    "build": 2026122302,
+    "release": "apps/aggregate/sehuatang/releases/1.0.0-test.2/release.json"
   },
-  "notes": "V1.0.0-test.2 修复 Rhino 正则量词超限（最大值 20000 太大）导致本地程序加载失败。"
+  "notes": "V1.0.0-test.3 首页 UI 与排版优化，支持从 1.0.0-test.1 / test.2 平滑覆盖升级。"
 }

@@ -3,27 +3,28 @@
   "id": "sehuatang",
   "name": "色花堂",
   "versionPolicy": "test-first-v1",
-  "updatedAt": "2026-12-23 21:42",
+  "updatedAt": "2026-12-23 21:50",
   "channels": [
     {
       "channel": "test",
       "label": "测试版",
       "id": "sehuatang-test",
       "name": "色花堂",
-      "version": "1.0.0-test.2",
-      "baseVersion": "1.0.0-test.1",
+      "version": "1.0.0-test.3",
+      "baseVersion": "1.0.0-test.2",
       "targetVersion": "1.0.0",
-      "build": 2026122302,
-      "displayVersion": "Test 1.0.0-test.2 · Build 2026122302",
-      "path": "apps/aggregate/sehuatang/sehuatang_local_test_v100_t2.txt",
+      "build": 2026122303,
+      "displayVersion": "Test 1.0.0-test.3 · Build 2026122303",
+      "path": "apps/aggregate/sehuatang/sehuatang_local_test_v100_t3.txt",
       "mode": "local",
       "updatedAt": "2026-12-23",
       "recommended": true,
-      "desc": "修复海阔 Android（Rhino）启动报「最大值 20000 太大」加载失败问题，支持从 1.0.0-test.1 平滑覆盖升级。",
+      "desc": "首页 UI 精细优化：单行 5 枚紧凑快捷图标、修正搜索框占位与按钮文案、横向滑动导读与分区标签、首屏直显论坛分区与双列子版块。",
       "highlights": [
-        "修复 parseFloors() 两处超出 Rhino 限制的大数值正则量词（{0,60000} / {1,120000}）",
-        "保留全部 1.0.0-test.1 功能：纯 HTTP _safe 秒开、7 大分区（含 AI综合区）、play.php HLS 直连、6 路云盘磁链接力",
-        "新增构建门禁与单元测试禁止大数值正则量词"
+        "修复 icon_small_5 导致图标巨大换行为 3+2 的问题，改用标准单行 icon_5",
+        "修复搜索框与自定义域名输入框 title/desc 写反的问题",
+        "导读与 7 大分区切换改为横向单行 scroll_button，修复选中态 textColor 高亮",
+        "紧凑化首页层次，今日发帖数以 (+N) 内嵌于子版块标题，首屏直显版块网格"
       ],
       "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/aggregate/sehuatang/assets/v1/logo.png"
     }

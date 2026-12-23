@@ -1,8 +1,8 @@
 {
   "schema": 8,
-  "revision": "202612232143",
+  "revision": "202612232150",
   "name": "天空的海阔云仓库",
-  "updated": "2026-12-23 21:43",
+  "updated": "2026-12-23 21:50",
   "taxonomy": {
     "categories": [
       {
@@ -1125,9 +1125,9 @@
     {
       "id": "sehuatang",
       "name": "色花堂",
-      "version": "Test 1.0.0-test.2",
-      "desc": "色花堂 1.0.0-test.2（Build 2026122302）：修复 Rhino 正则量词超限（最大值 20000 太大），保留纯 HTTP 秒开 7 大分区、play.php HLS 直连与 6 路云盘磁链接力。",
-      "path": "apps/aggregate/sehuatang/sehuatang_local_test_v100_t2.txt",
+      "version": "Test 1.0.0-test.3",
+      "desc": "色花堂 1.0.0-test.3（Build 2026122303）：优化首页 UI（单行 5 图标、搜索框与滑动标签修正、首屏直显 7 大分区与子版块网格）。",
+      "path": "apps/aggregate/sehuatang/sehuatang_local_test_v100_t3.txt",
       "entryType": "channel-group",
       "channelsPath": "apps/aggregate/sehuatang/channels.json",
       "category": "aggregate",
@@ -1148,5 +1148,5 @@
       "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/aggregate/sehuatang/assets/v1/logo.png"
     }
   ],
-  "updatedAt": "2026-12-23 21:43"
+  "updatedAt": "2026-12-23 21:50"
 }

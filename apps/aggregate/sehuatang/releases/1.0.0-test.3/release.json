@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "sehuatang-test",
+  "name": "色花堂",
+  "version": "1.0.0-test.3",
+  "build": 2026122303,
+  "ref": "main",
+  "mode": "local",
+  "delivery": "local-first-single-file",
+  "corePath": "apps/aggregate/sehuatang/releases/1.0.0-test.3/main.js",
+  "coreCommit": "0ad67fc395ab5a0dea619e0083ce36331a3400cf",
+  "coreUrl": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/0ad67fc395ab5a0dea619e0083ce36331a3400cf/apps/aggregate/sehuatang/releases/1.0.0-test.3/main.js",
+  "bytes": 167696,
+  "sha256": "06b82ec85f412941b1d470364b78acca27bf3cd7d311a657ef20bb4d810eedac",
+  "rulePath": "apps/aggregate/sehuatang/sehuatang_local_test_v100_t3.txt",
+  "ruleSha256": "6ebd7115a1fb41e139dff1ef99a9ed93b499401de8a807c6fd75dd0b247228b6",
+  "localDir": "hiker://files/tiankong/SeHuaTang",
+  "owner": "tiankong-sehuatang",
+  "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/aggregate/sehuatang/assets/v1/logo.png",
+  "baseStable": null,
+  "previousTest": {
+    "version": "1.0.0-test.2",
+    "build": 2026122302,
+    "release": "apps/aggregate/sehuatang/releases/1.0.0-test.2/release.json"
+  },
+  "notes": "Home UI optimization: icon_small_5 -> icon_5 single row, input title/desc corrected, flex_button -> scroll_button with textColor #FFFFFF, compact header/section layout showing forum tabs and boards above the fold."
+}

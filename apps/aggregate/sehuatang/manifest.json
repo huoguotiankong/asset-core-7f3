@@ -6,19 +6,19 @@
   "mode": "local",
   "test": "apps/aggregate/sehuatang/test.json",
   "channels": "apps/aggregate/sehuatang/channels.json",
-  "defaultVersion": "1.0.0-test.2",
-  "defaultBuild": 2026122302,
-  "testVersion": "1.0.0-test.2",
-  "testBuild": 2026122302,
-  "testShellVersion": "1.0.0-test.2",
-  "testRule": "apps/aggregate/sehuatang/sehuatang_local_test_v100_t2.txt",
-  "testRelease": "apps/aggregate/sehuatang/releases/1.0.0-test.2/release.json",
+  "defaultVersion": "1.0.0-test.3",
+  "defaultBuild": 2026122303,
+  "testVersion": "1.0.0-test.3",
+  "testBuild": 2026122303,
+  "testShellVersion": "1.0.0-test.3",
+  "testRule": "apps/aggregate/sehuatang/sehuatang_local_test_v100_t3.txt",
+  "testRelease": "apps/aggregate/sehuatang/releases/1.0.0-test.3/release.json",
   "changelog": "apps/aggregate/sehuatang/CHANGELOG.md",
   "migration": {
-    "stage": "local-first-v1-fix-rhino",
+    "stage": "local-first-v1-ui-polish",
     "managerVersion": "local-first-v1",
     "stableExists": false,
-    "previousTest": "1.0.0-test.1",
-    "note": "Fixes Rhino NativeRegExp quantifier overflow in parseFloors()."
+    "previousTest": "1.0.0-test.2",
+    "note": "Polishes home UI layout: icon_5 row, input title/desc order, scroll_button tabs with textColor highlight, compact above-the-fold board grid."
   }
 }
