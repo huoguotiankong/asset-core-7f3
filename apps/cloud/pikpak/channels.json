@@ -3,29 +3,29 @@
   "id": "pikpak",
   "name": "PikPak",
   "versionPolicy": "test-first-v1",
-  "updatedAt": "2026-10-16",
+  "updatedAt": "2026-12-23",
   "channels": [
     {
       "channel": "test",
       "label": "测试版",
       "id": "pikpak-test",
       "name": "PikPak",
-      "version": "0.1.0-test.27",
-      "baseVersion": "uploaded-v1",
-      "targetVersion": "0.1.0",
-      "build": 10129,
-      "displayVersion": "Test 0.1.0-test.27 · Build 10129",
-      "path": "apps/cloud/pikpak/pikpak_remote_test_v27_b10129.txt",
-      "mode": "remote-direct-loader",
-      "updatedAt": "2026-10-16",
+      "version": "1.0.0-test.1",
+      "baseVersion": "0.1.0-test.27",
+      "targetVersion": "1.0.0",
+      "build": 2026122301,
+      "displayVersion": "Test 1.0.0-test.1 · Build 2026122301",
+      "path": "apps/cloud/pikpak/pikpak_local_test_v100_t1.txt",
+      "mode": "local",
+      "updatedAt": "2026-12-23",
       "recommended": true,
-      "desc": "Test26 login confirmed; playback enhancement with opt-in balanced/fresh-link modes, diagnostics and local play history.",
+      "desc": "单文件本地优先重构：全面优化 Web Session 登录与验证码指引、电光蓝 #306EFF UI 排版及播放策略（4 种起播模式/过期重取/中文字幕优先），100% 保留跨小程序 Magnet fxlj 调用与自动回收。",
       "highlights": [
-        "原 Test26 登录状态保持，默认 Test23 播放线路输出不变",
-        "可选 720P/1080P 均衡画质优先；不默认重排线路",
-        "可选每次重新取链以排查短效签名 URL 缓存问题",
-        "播放诊断与最近播放记录，无 Token/媒体 URL 泄露",
-        "待海阔实机对比首帧/拖动缓冲和 Magnet，Stable 尚未建立"
+        "单文件本地优先 core（162 KB / 10 枚本地 PNG 图标），替换原 51 模块远程补丁栈",
+        "登录升级：X5 会话 + X-Captcha-Token 捕获、双桥接兼容、手动导入 Refresh Token / JSON、JWT 到期主动预刷新",
+        "播放升级：保留 Test23 PlayModel 契约，过滤隐藏/配额受限线路，支持官方/最高/均衡720P/原文件直链与过期重取",
+        "UI 升级：#306EFF 电光蓝风格、海报/列表视图切换、目录筛选排序、详情多线路胶囊、零裸 HTML/零 x5://",
+        "100% 保留 fxlj 跨小程序 Magnet 调用、My Pack 秒传+离线回退与退出仅 batchTrash 自动回收"
       ]
     }
   ]
