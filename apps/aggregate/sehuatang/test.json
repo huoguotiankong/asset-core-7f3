@@ -3,23 +3,23 @@
   "channel": "test",
   "id": "sehuatang-test",
   "name": "色花堂",
-  "version": "1.0.0-test.1",
-  "baseVersion": "0.1.0-test.32",
+  "version": "1.0.0-test.2",
+  "baseVersion": "1.0.0-test.1",
   "targetVersion": "1.0.0",
-  "build": 2026122301,
-  "shellVersion": "1.0.0-test.1",
-  "shellRuleVersion": 2026122301,
+  "build": 2026122302,
+  "shellVersion": "1.0.0-test.2",
+  "shellRuleVersion": 2026122302,
   "managerVersion": "local-first-v1",
   "delivery": "local-first-single-file",
-  "release": "apps/aggregate/sehuatang/releases/1.0.0-test.1/release.json",
-  "core": "apps/aggregate/sehuatang/releases/1.0.0-test.1/main.js",
-  "rule": "apps/aggregate/sehuatang/sehuatang_local_test_v100_t1.txt",
+  "release": "apps/aggregate/sehuatang/releases/1.0.0-test.2/release.json",
+  "core": "apps/aggregate/sehuatang/releases/1.0.0-test.2/main.js",
+  "rule": "apps/aggregate/sehuatang/sehuatang_local_test_v100_t2.txt",
   "updatedAt": "2026-12-23",
   "status": "active-test-pending-device-validation",
   "previousTest": {
-    "version": "0.1.0-test.32",
-    "build": 10132,
-    "release": "apps/aggregate/sehuatang/releases/0.1.0-test.32/release.json"
+    "version": "1.0.0-test.1",
+    "build": 2026122301,
+    "release": "apps/aggregate/sehuatang/releases/1.0.0-test.1/release.json"
   },
-  "notes": "V1.0.0-test.1 Local-First 全面重构，替代旧版 38 模块远程补丁栈。"
+  "notes": "V1.0.0-test.2 修复 Rhino 正则量词超限（最大值 20000 太大）导致本地程序加载失败。"
 }
