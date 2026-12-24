@@ -3,27 +3,27 @@
   "id": "91sanji",
   "name": "91三级片",
   "versionPolicy": "tiankong-two-channel-v1",
-  "updatedAt": "2026-12-14 22:54",
+  "updatedAt": "2026-12-24 19:22",
   "channels": [
     {
       "name": "91三级片",
-      "path": "apps/video/91sanji/91sanji_local_test_v1_0_0_test_5_b10005.txt",
+      "path": "apps/video/91sanji/91sanji_local_test_v1_0_0_test_6_b10006.txt",
       "mode": "local",
-      "updatedAt": "2026-12-14",
+      "updatedAt": "2026-12-24",
       "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/f7e99c7c942ee1aeb854ea7e2bb60be52295c400/apps/video/91sanji/assets/logo.png",
-      "desc": "91三级片 · 仅限成年人。明星、资讯等主分类两行常显，播放列表只标记可播放内容。",
+      "desc": "91三级片 · 修复全部封面、演员头像与播放地址因 CDN 域名轮换（xafakw.cn / bustvg.cn）导致的失效问题，并支持动态 x-cdn-auth 请求头。",
       "channel": "test",
       "label": "测试版",
       "id": "91sanji-test",
-      "version": "1.0.0-test.5",
+      "version": "1.0.0-test.6",
       "baseVersion": "1.0.0",
-      "build": 10005,
-      "displayVersion": "测试版 1.0.0-test.5",
+      "build": 10006,
+      "displayVersion": "测试版 1.0.0-test.6",
       "recommended": true,
       "highlights": [
-        "首页和分类首屏直接显示电影、AI剧场、明星、资讯、榜单和全部分类",
-        "原生选集只标记播放项，排除收藏、原网页等操作",
-        "修复最新上映第二页地址，保留同页分类切换"
+        "修复封面与演员头像域名轮换（pic.xafakw.cn 等），继续沿用 crypto-image-protocol.js AES 解密",
+        "修复单片/剧集 HLS 播放域名轮换（yd-vwbr-long.bustvg.cn 等）并动态注入 x-cdn-auth 请求头",
+        "保留 1.0.0-test.1~5 摘要，支持无损覆盖升级与全部本地收藏/关注/历史"
       ]
     }
   ]
