@@ -1,0 +1,31 @@
+{
+  "schema": 4,
+  "id": "rxing",
+  "name": "R星精选",
+  "versionPolicy": "tiankong-two-channel-v1",
+  "updatedAt": "2026-12-24 20:50",
+  "channels": [
+    {
+      "name": "R星精选",
+      "path": "apps/aggregate/rxing/rxing_local_test_v1_0_0_test_1_b10001.txt",
+      "mode": "local",
+      "updatedAt": "2026-12-24",
+      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/3e4e836b963d39715a785a3accb93f9390704405/apps/aggregate/rxing/assets/logo.png",
+      "desc": "R星精选 · 18+。全新重构 Local-First 聚合版，覆盖视频、漫画、小说、动漫、有声漫、抖阴短视频六大活跃频道；双线路自动容灾、智能魔数图片解密、原生章节阅读续看、三端聚合搜索与演员主页。",
+      "channel": "test",
+      "label": "测试版",
+      "id": "rxing-test",
+      "version": "1.0.0-test.1",
+      "baseVersion": "1.0.0-test.1",
+      "build": 10001,
+      "displayVersion": "测试版 1.0.0-test.1",
+      "recommended": true,
+      "highlights": [
+        "切换至现役 API 集群（smmm.bahfn.cn 主线 + igtcqqindd4.icu 备线），支持自动重签 Token 与一键测速",
+        "升级星耀品红 UI 与 13 枚纯本地精绘 PNG 图标，零原始 HTML、无作者锁、无 x5://",
+        "新增视频/动漫独立详情页、演员主页、漫画/小说分段目录与阅读续看、有声漫多线路播听",
+        "智能魔数 ImageAdapter（明文直通 + AES-ECB + Base64 + 前 100 字节 XOR）杜绝花屏"
+      ]
+    }
+  ]
+}

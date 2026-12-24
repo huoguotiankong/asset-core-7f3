@@ -1,8 +1,8 @@
 {
   "schema": 8,
-  "revision": "202612242015",
+  "revision": "202612242050",
   "name": "天空的海阔云仓库",
-  "updated": "2026-12-24 20:15",
+  "updated": "2026-12-24 20:50",
   "taxonomy": {
     "categories": [
       {
@@ -1223,7 +1223,35 @@
       "sort": 74,
       "featured": true,
       "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/efd55d5a74008ece037dd83e3dd7a6fa68c44cbc/apps/video/xhongyan/assets/logo.png"
+    },
+    {
+      "id": "rxing",
+      "name": "R星精选",
+      "version": "Test 1.0.0-test.1",
+      "desc": "R星精选 · 18+。全新重构 Local-First 聚合版：视频、漫画、小说、动漫、有声漫、抖阴短视频六大活跃频道；双线路容灾、智能魔数解密、分段目录续看、演员主页与三端搜索。",
+      "path": "apps/aggregate/rxing/rxing_local_test_v1_0_0_test_1_b10001.txt",
+      "entryType": "channel-group",
+      "channelsPath": "apps/aggregate/rxing/channels.json",
+      "category": "aggregate",
+      "categoryName": "聚合",
+      "subCategory": "综合多媒体",
+      "tags": [
+        "本地",
+        "测试",
+        "视频",
+        "漫画",
+        "小说",
+        "搜索",
+        "收藏",
+        "演员",
+        "界面"
+      ],
+      "mode": "local",
+      "updatedAt": "2026-12-24",
+      "sort": 61,
+      "featured": true,
+      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/3e4e836b963d39715a785a3accb93f9390704405/apps/aggregate/rxing/assets/logo.png"
     }
   ],
-  "updatedAt": "2026-12-24 20:15"
+  "updatedAt": "2026-12-24 20:50"
 }
