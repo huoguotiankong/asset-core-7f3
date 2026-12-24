@@ -1,8 +1,8 @@
 {
   "schema": 8,
-  "revision": "202612242238",
+  "revision": "202612242252",
   "name": "天空的海阔云仓库",
-  "updated": "2026-12-24 22:38",
+  "updated": "2026-12-24 22:52",
   "taxonomy": {
     "categories": [
       {
@@ -1227,9 +1227,9 @@
     {
       "id": "rxing",
       "name": "R星精选",
-      "version": "Test 1.0.0-test.3",
-      "desc": "R星精选 · 18+。回归并精修原版玫瑰粉 UI，修复漫画/书库/小说简介，补齐视频详情页与收藏，升级全部查看更多本地图标，抖阴默认直播。",
-      "path": "apps/aggregate/rxing/rxing_local_test_v1_0_0_test_3_b10003.txt",
+      "version": "Test 1.0.0-test.4",
+      "desc": "R星精选 · 18+。修复视频/漫画/小说查看更多、演员主页与搜索无法下拉加载更多（补齐 page=fypage），视频专题新增排序切换。",
+      "path": "apps/aggregate/rxing/rxing_local_test_v1_0_0_test_4_b10004.txt",
       "entryType": "channel-group",
       "channelsPath": "apps/aggregate/rxing/channels.json",
       "category": "aggregate",
@@ -1253,5 +1253,5 @@
       "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/5ee83a56124b7bf9db465c64d27b7d334fb40adb/apps/aggregate/rxing/assets/logo.png"
     }
   ],
-  "updatedAt": "2026-12-24 22:38"
+  "updatedAt": "2026-12-24 22:52"
 }
