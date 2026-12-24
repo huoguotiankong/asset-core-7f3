@@ -1,17 +1,17 @@
 {
   "schema": 2,
-  "sourceCommit": "c9906067dcc1d880c338628614f2b23248fc94d7",
+  "sourceCommit": "f6749595b79b42c26acfad3d7abf461207c2efb1",
   "sourceMode": "public-actions",
-  "revision": "202612242252",
-  "updated": "2026-12-24 22:52",
-  "indexUpdatedAt": "2026-12-24 22:52",
-  "manifestSha256": "b5e1a2a195ad1b3c572088f7a2aea032e03de255725b49c9764c31ea13fbcae9",
-  "channelCount": 44,
+  "revision": "202612242347",
+  "updated": "2026-12-24 23:47",
+  "indexUpdatedAt": "2026-12-24 23:47",
+  "manifestSha256": "643e5eb1d8bfa80ef871d6c0c3ad3d2ee21ee3425c03a078ac98a18d4d2db270",
+  "channelCount": 45,
   "manifest": {
     "schema": 8,
-    "revision": "202612242252",
+    "revision": "202612242347",
     "name": "天空的海阔云仓库",
-    "updated": "2026-12-24 22:52",
+    "updated": "2026-12-24 23:47",
     "taxonomy": {
       "categories": [
         {
@@ -1260,9 +1260,37 @@
         "sort": 61,
         "featured": true,
         "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/5ee83a56124b7bf9db465c64d27b7d334fb40adb/apps/aggregate/rxing/assets/logo.png"
+      },
+      {
+        "id": "sehu",
+        "name": "色虎视频",
+        "version": "Test 1.0.0-test.1",
+        "desc": "色虎视频 · 18+。十大视频分区与三排序、吃瓜热点、女优库、精选专题、成人漫画（XOR 自动解密）、小说书库（AES 解密阅读）与全站搜索。",
+        "path": "apps/video/sehu/sehu_local_test_v1_0_0_test_1_b10001.txt",
+        "entryType": "channel-group",
+        "channelsPath": "apps/video/sehu/channels.json",
+        "category": "video",
+        "categoryName": "视频",
+        "subCategory": "综合内容",
+        "tags": [
+          "本地",
+          "测试",
+          "视频",
+          "漫画",
+          "搜索",
+          "收藏",
+          "演员",
+          "标签",
+          "界面"
+        ],
+        "mode": "local",
+        "updatedAt": "2026-12-24",
+        "sort": 75,
+        "featured": true,
+        "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/7f3c17fbbed7c4857581a5cd4cdd3293e226d207/apps/video/sehu/assets/logo.png"
       }
     ],
-    "updatedAt": "2026-12-24 22:52"
+    "updatedAt": "2026-12-24 23:47"
   },
   "channels": {
     "apps/aggregate/rxing/channels.json": {
@@ -2665,6 +2693,37 @@
             "升级后首次确认一次，首页、详情与搜索共用本机状态",
             "设置中可单独重置年龄确认",
             "首次确认前不加载内容"
+          ]
+        }
+      ]
+    },
+    "apps/video/sehu/channels.json": {
+      "schema": 4,
+      "id": "sehu",
+      "name": "色虎视频",
+      "versionPolicy": "tiankong-two-channel-v1",
+      "updatedAt": "2026-12-24 23:47",
+      "channels": [
+        {
+          "name": "色虎视频",
+          "path": "apps/video/sehu/sehu_local_test_v1_0_0_test_1_b10001.txt",
+          "mode": "local",
+          "updatedAt": "2026-12-24",
+          "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/7f3c17fbbed7c4857581a5cd4cdd3293e226d207/apps/video/sehu/assets/logo.png",
+          "desc": "色虎视频 · 18+。虎橙 Local-First 全新开发版，支持十大视频分区与安全标签筛选、三排序、吃瓜热点、女优库、精选专题、成人漫画（XOR 0x88 纯 Java 自动解密）、小说书库（AES-128-CBC 章节解密阅读）与全站搜索。",
+          "channel": "test",
+          "label": "测试版",
+          "id": "sehu-test",
+          "version": "1.0.0-test.1",
+          "baseVersion": "1.0.0-test.1",
+          "build": 10001,
+          "displayVersion": "测试版 1.0.0-test.1",
+          "recommended": true,
+          "highlights": [
+            "纯本地 Local-First 单文件 Rhino ES5 架构，内置 AES-128-CBC ZeroPadding 与 MD5 签名协议",
+            "支持十大视频分区、三排序、安全标签筛选、自动过滤广告项与 HLS 高清 + MP4 备用播放",
+            "内置吃瓜热点、女优库（自动去重）、精选专题、成人漫画（XOR 0x88 自动解密 + 沉浸看图）与小说书库（AES 解密排版）",
+            "全站视频/漫画/小说三端搜索、个人空间（收藏/想看/历史）与自定义路线/连通诊断"
           ]
         }
       ]
