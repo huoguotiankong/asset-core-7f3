@@ -1,8 +1,8 @@
 {
   "schema": 8,
-  "revision": "202612232228",
+  "revision": "202612242015",
   "name": "天空的海阔云仓库",
-  "updated": "2026-12-23 22:28",
+  "updated": "2026-12-24 20:15",
   "taxonomy": {
     "categories": [
       {
@@ -1196,7 +1196,34 @@
       ],
       "sort": 73,
       "featured": false
+    },
+    {
+      "id": "xhongyan",
+      "name": "X红颜",
+      "version": "Test 1.0.0-test.1",
+      "desc": "X红颜 · 18+。精品推荐、四大分类与三排序、470+ 标签广场、全站搜索、按需评论、预览图集与实时签名 MP4 直链起播。",
+      "path": "apps/video/xhongyan/xhongyan_local_test_v1_0_0_test_1_b10001.txt",
+      "entryType": "channel-group",
+      "channelsPath": "apps/video/xhongyan/channels.json",
+      "category": "video",
+      "categoryName": "视频",
+      "subCategory": "综合内容",
+      "tags": [
+        "本地",
+        "测试",
+        "视频",
+        "搜索",
+        "收藏",
+        "标签",
+        "评论",
+        "界面"
+      ],
+      "mode": "local",
+      "updatedAt": "2026-12-24",
+      "sort": 74,
+      "featured": true,
+      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/efd55d5a74008ece037dd83e3dd7a6fa68c44cbc/apps/video/xhongyan/assets/logo.png"
     }
   ],
-  "updatedAt": "2026-12-23 22:28"
+  "updatedAt": "2026-12-24 20:15"
 }
