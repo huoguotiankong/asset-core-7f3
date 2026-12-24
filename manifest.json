@@ -1,8 +1,8 @@
 {
   "schema": 8,
-  "revision": "202612250000",
+  "revision": "202612250004",
   "name": "天空的海阔云仓库",
-  "updated": "2026-12-25 00:00",
+  "updated": "2026-12-25 00:04",
   "taxonomy": {
     "categories": [
       {
@@ -1255,9 +1255,9 @@
     {
       "id": "sehu",
       "name": "色虎视频",
-      "version": "Test 1.0.0-test.1",
-      "desc": "色虎视频 · 18+。十大视频分区与三排序、吃瓜热点、女优库、精选专题、成人漫画（XOR 自动解密）、小说书库（AES 解密阅读）与全站搜索。",
-      "path": "apps/video/sehu/sehu_local_test_v1_0_0_test_1_b10001.txt",
+      "version": "Test 1.0.0-test.2",
+      "desc": "色虎视频 · 18+。修复首页/详情页图标、改用原生 Java BitSet 极速解密大封面并修复详情页标签点击跳转。",
+      "path": "apps/video/sehu/sehu_local_test_v1_0_0_test_2_b10002.txt",
       "entryType": "channel-group",
       "channelsPath": "apps/video/sehu/channels.json",
       "category": "video",
@@ -1275,7 +1275,7 @@
         "界面"
       ],
       "mode": "local",
-      "updatedAt": "2026-12-24",
+      "updatedAt": "2026-12-25",
       "sort": 75,
       "featured": true,
       "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/7f3c17fbbed7c4857581a5cd4cdd3293e226d207/apps/video/sehu/assets/logo.png"
@@ -1307,5 +1307,5 @@
       "featured": false
     }
   ],
-  "updatedAt": "2026-12-25 00:00"
+  "updatedAt": "2026-12-25 00:04"
 }
