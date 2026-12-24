@@ -72,9 +72,9 @@
     {
       "id": "magnetjun",
       "name": "磁力君.简",
-      "version": "Test 2.0.0-test.1",
-      "desc": "磁力君.简 2.0.0-test.1（Build 2026122301）：移除 7 个失效旧源，精选 11 个直链/Hash 高速引擎（Knaben/BT4G-RSS/PirateBay/YTS/磁力多/搜番/Sukebei/Nyaa/BTDigg/蜜柑计划/动漫花园），并发流式搜索、5 分钟缓存秒排、跨源去重与一键测速。",
-      "path": "apps/tools/magnetjun/magnetjun_local_test_v200_t1.txt",
+      "version": "Test 2.0.0-test.2",
+      "desc": "磁力君.简 2.0.0-test.2（Build 2026122401）：升级混合模式规则管理（11 个内置直链源打底 + 支持单独导入 RSS/JSON/HTML/脚本规则、删除、置顶/上下排序、自定义分类与单源测速）。",
+      "path": "apps/tools/magnetjun/magnetjun_local_test_v200_t2.txt",
       "entryType": "channel-group",
       "channelsPath": "apps/tools/magnetjun/channels.json",
       "category": "tools",
@@ -89,7 +89,7 @@
         "磁力"
       ],
       "mode": "local",
-      "updatedAt": "2026-12-23",
+      "updatedAt": "2026-12-24",
       "sort": 15,
       "featured": true,
       "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/tools/magnetjun/assets/v1/logo.png"

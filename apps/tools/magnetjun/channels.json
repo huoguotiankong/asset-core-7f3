@@ -2,28 +2,28 @@
   "schema": 1,
   "id": "magnetjun",
   "name": "磁力君.简",
-  "updatedAt": "2026-12-23",
+  "updatedAt": "2026-12-24",
   "channels": [
     {
       "channel": "test",
       "label": "测试版（本地优先重构）",
       "name": "磁力君.简",
-      "version": "2.0.0-test.1",
-      "build": 2026122301,
-      "ruleVersion": 2026122301,
-      "path": "apps/tools/magnetjun/magnetjun_local_test_v200_t1.txt",
-      "release": "apps/tools/magnetjun/releases/2.0.0-test.1/release.json",
+      "version": "2.0.0-test.2",
+      "build": 2026122401,
+      "ruleVersion": 2026122401,
+      "path": "apps/tools/magnetjun/magnetjun_local_test_v200_t2.txt",
+      "release": "apps/tools/magnetjun/releases/2.0.0-test.2/release.json",
       "mode": "local",
       "recommended": true,
       "status": "active-test-pending-device-validation",
-      "updatedAt": "2026-12-23",
-      "desc": "单文件本地优先全面重构：移除 7 个失效/拦截旧源，精选 11 个实测可用直链/Hash 高速引擎，新增并发流式上屏、5 分钟缓存秒排、跨源去重合并、本地收藏与一键并发测速。",
+      "updatedAt": "2026-12-24",
+      "desc": "升级混合模式搜索源管理：保留 11 个实测可用内置直链引擎打底，新增自定义规则单独导入（RSS/JSON/HTML/脚本/订阅链接）、导出、删除、排序（置顶/上移/下移）、自定义分类及单源测速。",
       "highlights": [
-        "移除 7 个失效/拦截旧源：磁力酷、磁力狐、东京图书馆、SOBT、BTSOW、磁力发、磁力地球",
-        "保留并升级 4 源：BT4G 改走 RSS 直连规避 403、搜番列表直提 Hash 零二次请求、磁力多、BTDigg",
-        "新增 7 个实测高速源：Knaben JSON、PirateBay API、YTS 高清电影、Sukebei RSS、Nyaa RSS、蜜柑计划、动漫花园（Base32 自动转 Hex）",
-        "并发流式搜索 + 5 分钟本地缓存，切换排序（综合/热度/体积/最新）与筛选（精准/≥500MB/中字高清）零联网秒重排",
-        "靛青渐变全新 UI、8 枚内嵌 96×96 本地 PNG 图标、收藏夹、WhatsLink 元数据预览图与 115.简/PikPak/迅雷/光鸭/123 完整联动"
+        "混合模式：11 个内置直链高速引擎稳定保底，不可误删、随时可恢复默认",
+        "单独导入自定义规则：免写代码支持 RSS / JSON / HTML 模板，同时兼容旧版 ciliSimpleRules 脚本与 HTTPS 订阅链接",
+        "完整管理操作：支持删除自定义源、导出备份 JSON、置顶/上移/下移自定义排序（同步影响首页标签栏顺序）",
+        "自定义分类分组：支持新建/删除分组、自由修改每个引擎所属分类，一键按分组并发搜索",
+        "新增单源立即测速，保留 2.0.0-test.1 摘要支持无损覆盖升级"
       ]
     }
   ]
