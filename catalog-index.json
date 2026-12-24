@@ -1,17 +1,17 @@
 {
   "schema": 2,
-  "sourceCommit": "968ab5e74a17c10438b58a06a44b446445eb98fe",
+  "sourceCommit": "35e216e18bdbb76e0ec649d5a61d2a42b48529f1",
   "sourceMode": "public-actions",
-  "revision": "202612242050",
-  "updated": "2026-12-24 20:50",
-  "indexUpdatedAt": "2026-12-24 20:50",
-  "manifestSha256": "03f76dcf5e3be29189909ad4b5ba6f0babbf2097e31b40e01c9d9b014e5d9529",
+  "revision": "202612242125",
+  "updated": "2026-12-24 21:25",
+  "indexUpdatedAt": "2026-12-24 21:25",
+  "manifestSha256": "ad2e4f09e47c9bc24e4c90a113cef45e2f003ee1eb1db712131965db593b1111",
   "channelCount": 44,
   "manifest": {
     "schema": 8,
-    "revision": "202612242050",
+    "revision": "202612242125",
     "name": "天空的海阔云仓库",
-    "updated": "2026-12-24 20:50",
+    "updated": "2026-12-24 21:25",
     "taxonomy": {
       "categories": [
         {
@@ -1236,9 +1236,9 @@
       {
         "id": "rxing",
         "name": "R星精选",
-        "version": "Test 1.0.0-test.1",
-        "desc": "R星精选 · 18+。全新重构 Local-First 聚合版：视频、漫画、小说、动漫、有声漫、抖阴短视频六大活跃频道；双线路容灾、智能魔数解密、分段目录续看、演员主页与三端搜索。",
-        "path": "apps/aggregate/rxing/rxing_local_test_v1_0_0_test_1_b10001.txt",
+        "version": "Test 1.0.0-test.2",
+        "desc": "R星精选 · 18+。修复封面/漫画图片自包含纯 Java 解密、修复 HLS 播放头格式并支持抖阴短视频点击直接播放。",
+        "path": "apps/aggregate/rxing/rxing_local_test_v1_0_0_test_2_b10002.txt",
         "entryType": "channel-group",
         "channelsPath": "apps/aggregate/rxing/channels.json",
         "category": "aggregate",
@@ -1262,7 +1262,7 @@
         "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/3e4e836b963d39715a785a3accb93f9390704405/apps/aggregate/rxing/assets/logo.png"
       }
     ],
-    "updatedAt": "2026-12-24 20:50"
+    "updatedAt": "2026-12-24 21:25"
   },
   "channels": {
     "apps/aggregate/rxing/channels.json": {
@@ -1270,28 +1270,28 @@
       "id": "rxing",
       "name": "R星精选",
       "versionPolicy": "tiankong-two-channel-v1",
-      "updatedAt": "2026-12-24 20:50",
+      "updatedAt": "2026-12-24 21:25",
       "channels": [
         {
           "name": "R星精选",
-          "path": "apps/aggregate/rxing/rxing_local_test_v1_0_0_test_1_b10001.txt",
+          "path": "apps/aggregate/rxing/rxing_local_test_v1_0_0_test_2_b10002.txt",
           "mode": "local",
           "updatedAt": "2026-12-24",
           "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/3e4e836b963d39715a785a3accb93f9390704405/apps/aggregate/rxing/assets/logo.png",
-          "desc": "R星精选 · 18+。全新重构 Local-First 聚合版，覆盖视频、漫画、小说、动漫、有声漫、抖阴短视频六大活跃频道；双线路自动容灾、智能魔数图片解密、原生章节阅读续看、三端聚合搜索与演员主页。",
+          "desc": "R星精选 · 18+。修复封面/漫画图片自包含纯 Java 解密、修复 HLS 播放头格式并支持抖阴短视频点击直接播放。",
           "channel": "test",
           "label": "测试版",
           "id": "rxing-test",
-          "version": "1.0.0-test.1",
+          "version": "1.0.0-test.2",
           "baseVersion": "1.0.0-test.1",
-          "build": 10001,
-          "displayVersion": "测试版 1.0.0-test.1",
+          "build": 10002,
+          "displayVersion": "测试版 1.0.0-test.2",
           "recommended": true,
           "highlights": [
-            "切换至现役 API 集群（smmm.bahfn.cn 主线 + igtcqqindd4.icu 备线），支持自动重签 Token 与一键测速",
-            "升级星耀品红 UI 与 13 枚纯本地精绘 PNG 图标，零原始 HTML、无作者锁、无 x5://",
-            "新增视频/动漫独立详情页、演员主页、漫画/小说分段目录与阅读续看、有声漫多线路播听",
-            "智能魔数 ImageAdapter（明文直通 + AES-ECB + Base64 + 前 100 字节 XOR）杜绝花屏"
+            "修复所有封面与漫画图空白：改用内联自包含纯 Java 解密（XOR / AES-ECB / Base64），零 $.require、零 &&",
+            "修复所有视频播放失败：#isVideo=true# 前置并去除 User-Agent 内嵌分号，兼容 AES-128-CBC HLS 直播",
+            "抖阴短视频频道默认点击直接起播，长按可进入详情页查看标签与收藏",
+            "保留 1.0.0-test.1 摘要，支持无损覆盖升级"
           ]
         }
       ]
