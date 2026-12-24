@@ -1,17 +1,17 @@
 {
   "schema": 2,
-  "sourceCommit": "b24cfd423c5e20142fcdd8d7bbb4a6e7e0338db7",
+  "sourceCommit": "c3b050a48ceb5d785c15dd029ab8e7c81c877d35",
   "sourceMode": "public-actions",
-  "revision": "202612250004",
-  "updated": "2026-12-25 00:04",
-  "indexUpdatedAt": "2026-12-25 00:04",
-  "manifestSha256": "d83bc6b17dc748aed0dd4930063450f72afdbe6a153632892768830e8d9e5b63",
+  "revision": "202612250011",
+  "updated": "2026-12-25 00:11",
+  "indexUpdatedAt": "2026-12-25 00:11",
+  "manifestSha256": "b5782fae8b858e71e14a9710d11a5c97dd9081956e3697c8e9cb0257a3bead64",
   "channelCount": 46,
   "manifest": {
     "schema": 8,
-    "revision": "202612250004",
+    "revision": "202612250011",
     "name": "天空的海阔云仓库",
-    "updated": "2026-12-25 00:04",
+    "updated": "2026-12-25 00:11",
     "taxonomy": {
       "categories": [
         {
@@ -1291,13 +1291,13 @@
       },
       {
         "name": "溏心次元",
-        "path": "apps/video/txcy/txcy_local_v100_test1.txt",
+        "path": "apps/video/txcy/txcy_local_v100_test2.txt",
         "mode": "local",
         "updatedAt": "2026-12-25",
         "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/a106b4bb2ccbfa25a8c097cbdebdc1b054c7f1ef/apps/video/txcy/assets/logo.png",
         "desc": "溏心次元 · 18+。演员广场、分类检索、自定义域名和本地收藏。",
         "id": "txcy",
-        "version": "Test 1.0.0-test.1",
+        "version": "Test 1.0.0-test.2",
         "entryType": "channel-group",
         "channelsPath": "apps/video/txcy/channels.json",
         "category": "video",
@@ -1316,7 +1316,7 @@
         "featured": false
       }
     ],
-    "updatedAt": "2026-12-25 00:04"
+    "updatedAt": "2026-12-25 00:11"
   },
   "channels": {
     "apps/aggregate/rxing/channels.json": {
@@ -2911,11 +2911,11 @@
       "id": "txcy",
       "name": "溏心次元",
       "versionPolicy": "tiankong-two-channel-v1",
-      "updatedAt": "2026-12-25 00:00",
+      "updatedAt": "2026-12-25 00:11",
       "channels": [
         {
           "name": "溏心次元",
-          "path": "apps/video/txcy/txcy_local_v100_test1.txt",
+          "path": "apps/video/txcy/txcy_local_v100_test2.txt",
           "mode": "local",
           "updatedAt": "2026-12-25",
           "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/a106b4bb2ccbfa25a8c097cbdebdc1b054c7f1ef/apps/video/txcy/assets/logo.png",
@@ -2923,15 +2923,14 @@
           "channel": "test",
           "label": "测试版",
           "id": "txcy-test",
-          "version": "1.0.0-test.1",
+          "version": "1.0.0-test.2",
           "baseVersion": "1.0.0",
-          "build": 20001,
-          "displayVersion": "测试版 1.0.0-test.1",
+          "build": 20002,
+          "displayVersion": "测试版 1.0.0-test.2",
           "recommended": true,
           "highlights": [
-            "演员与作品",
-            "分类检索与自定义域名",
-            "真机播放待验"
+            "修复旧版目录读取标记失败",
+            "兼容旧版和新版，保留原标记及用户文件"
           ]
         }
       ]
