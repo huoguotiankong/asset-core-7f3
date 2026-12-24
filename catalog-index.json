@@ -1,17 +1,17 @@
 {
   "schema": 2,
-  "sourceCommit": "6c26b847936a3196d75b240e7941b8c9f8dec58d",
+  "sourceCommit": "b24cfd423c5e20142fcdd8d7bbb4a6e7e0338db7",
   "sourceMode": "public-actions",
-  "revision": "202612250000",
-  "updated": "2026-12-25 00:00",
-  "indexUpdatedAt": "2026-12-25 00:00",
-  "manifestSha256": "7ae195df5fbd56efec1fdbc0485903aa3d5bfc208db6568c85dd4a1c7b952e8b",
+  "revision": "202612250004",
+  "updated": "2026-12-25 00:04",
+  "indexUpdatedAt": "2026-12-25 00:04",
+  "manifestSha256": "d83bc6b17dc748aed0dd4930063450f72afdbe6a153632892768830e8d9e5b63",
   "channelCount": 46,
   "manifest": {
     "schema": 8,
-    "revision": "202612250000",
+    "revision": "202612250004",
     "name": "天空的海阔云仓库",
-    "updated": "2026-12-25 00:00",
+    "updated": "2026-12-25 00:04",
     "taxonomy": {
       "categories": [
         {
@@ -1264,9 +1264,9 @@
       {
         "id": "sehu",
         "name": "色虎视频",
-        "version": "Test 1.0.0-test.1",
-        "desc": "色虎视频 · 18+。十大视频分区与三排序、吃瓜热点、女优库、精选专题、成人漫画（XOR 自动解密）、小说书库（AES 解密阅读）与全站搜索。",
-        "path": "apps/video/sehu/sehu_local_test_v1_0_0_test_1_b10001.txt",
+        "version": "Test 1.0.0-test.2",
+        "desc": "色虎视频 · 18+。修复首页/详情页图标、改用原生 Java BitSet 极速解密大封面并修复详情页标签点击跳转。",
+        "path": "apps/video/sehu/sehu_local_test_v1_0_0_test_2_b10002.txt",
         "entryType": "channel-group",
         "channelsPath": "apps/video/sehu/channels.json",
         "category": "video",
@@ -1284,7 +1284,7 @@
           "界面"
         ],
         "mode": "local",
-        "updatedAt": "2026-12-24",
+        "updatedAt": "2026-12-25",
         "sort": 75,
         "featured": true,
         "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/7f3c17fbbed7c4857581a5cd4cdd3293e226d207/apps/video/sehu/assets/logo.png"
@@ -1316,7 +1316,7 @@
         "featured": false
       }
     ],
-    "updatedAt": "2026-12-25 00:00"
+    "updatedAt": "2026-12-25 00:04"
   },
   "channels": {
     "apps/aggregate/rxing/channels.json": {
@@ -2728,28 +2728,27 @@
       "id": "sehu",
       "name": "色虎视频",
       "versionPolicy": "tiankong-two-channel-v1",
-      "updatedAt": "2026-12-24 23:47",
+      "updatedAt": "2026-12-25 00:03",
       "channels": [
         {
           "name": "色虎视频",
-          "path": "apps/video/sehu/sehu_local_test_v1_0_0_test_1_b10001.txt",
+          "path": "apps/video/sehu/sehu_local_test_v1_0_0_test_2_b10002.txt",
           "mode": "local",
-          "updatedAt": "2026-12-24",
+          "updatedAt": "2026-12-25",
           "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/7f3c17fbbed7c4857581a5cd4cdd3293e226d207/apps/video/sehu/assets/logo.png",
-          "desc": "色虎视频 · 18+。虎橙 Local-First 全新开发版，支持十大视频分区与安全标签筛选、三排序、吃瓜热点、女优库、精选专题、成人漫画（XOR 0x88 纯 Java 自动解密）、小说书库（AES-128-CBC 章节解密阅读）与全站搜索。",
+          "desc": "色虎视频 · 18+。修复首页分类与详情页工具图标不显示、改用原生 Java BitSet 极速 XOR 解密大体积封面（提速并修复大图加载失败）、补齐 search 路由修复详情页标签点击无反应。",
           "channel": "test",
           "label": "测试版",
           "id": "sehu-test",
-          "version": "1.0.0-test.1",
-          "baseVersion": "1.0.0-test.1",
-          "build": 10001,
-          "displayVersion": "测试版 1.0.0-test.1",
+          "version": "1.0.0-test.2",
+          "baseVersion": "1.0.0-test.2",
+          "build": 10002,
+          "displayVersion": "测试版 1.0.0-test.2",
           "recommended": true,
           "highlights": [
-            "纯本地 Local-First 单文件 Rhino ES5 架构，内置 AES-128-CBC ZeroPadding 与 MD5 签名协议",
-            "支持十大视频分区、三排序、安全标签筛选、自动过滤广告项与 HLS 高清 + MP4 备用播放",
-            "内置吃瓜热点、女优库（自动去重）、精选专题、成人漫画（XOR 0x88 自动解密 + 沉浸看图）与小说书库（AES 解密排版）",
-            "全站视频/漫画/小说三端搜索、个人空间（收藏/想看/历史）与自定义路线/连通诊断"
+            "修复首页分类与详情页收藏/想看/复制/网页图标不显示（改为 file:// 本地 PNG 缓存）",
+            "改用原生 Java BitSet.xor 极速解密封面，消除 JS 逐字节循环瓶颈，修复大体积 PNG 视频/专题封面超时失败",
+            "补齐 rule.pages 中的 search 路由，修复二级详情页标签点击与全站搜索跳转无反应"
           ]
         }
       ]
