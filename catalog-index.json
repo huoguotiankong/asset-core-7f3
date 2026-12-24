@@ -1,17 +1,17 @@
 {
   "schema": 2,
-  "sourceCommit": "e372dadcd5e1e0f75fe8593c2b80d55c05f0113e",
+  "sourceCommit": "68305a7640dde2ea536a26e3cfbf67055bc97058",
   "sourceMode": "public-actions",
-  "revision": "202612232228",
-  "updated": "2026-12-23 22:28",
-  "indexUpdatedAt": "2026-12-24 19:22",
-  "manifestSha256": "5b751b27d876e9a4962ff690d59003baddd3fbbb8613fbdbd8e5332ea8fb3c2e",
-  "channelCount": 42,
+  "revision": "202612242015",
+  "updated": "2026-12-24 20:15",
+  "indexUpdatedAt": "2026-12-24 20:15",
+  "manifestSha256": "303559139fc140065036b37ad58492a2834d22a7400ad49a83122d833d21658f",
+  "channelCount": 43,
   "manifest": {
     "schema": 8,
-    "revision": "202612232228",
+    "revision": "202612242015",
     "name": "天空的海阔云仓库",
-    "updated": "2026-12-23 22:28",
+    "updated": "2026-12-24 20:15",
     "taxonomy": {
       "categories": [
         {
@@ -1205,9 +1205,36 @@
         ],
         "sort": 73,
         "featured": false
+      },
+      {
+        "id": "xhongyan",
+        "name": "X红颜",
+        "version": "Test 1.0.0-test.1",
+        "desc": "X红颜 · 18+。精品推荐、四大分类与三排序、470+ 标签广场、全站搜索、按需评论、预览图集与实时签名 MP4 直链起播。",
+        "path": "apps/video/xhongyan/xhongyan_local_test_v1_0_0_test_1_b10001.txt",
+        "entryType": "channel-group",
+        "channelsPath": "apps/video/xhongyan/channels.json",
+        "category": "video",
+        "categoryName": "视频",
+        "subCategory": "综合内容",
+        "tags": [
+          "本地",
+          "测试",
+          "视频",
+          "搜索",
+          "收藏",
+          "标签",
+          "评论",
+          "界面"
+        ],
+        "mode": "local",
+        "updatedAt": "2026-12-24",
+        "sort": 74,
+        "featured": true,
+        "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/efd55d5a74008ece037dd83e3dd7a6fa68c44cbc/apps/video/xhongyan/assets/logo.png"
       }
     ],
-    "updatedAt": "2026-12-23 22:28"
+    "updatedAt": "2026-12-24 20:15"
   },
   "channels": {
     "apps/aggregate/sehuatang/channels.json": {
@@ -2838,6 +2865,37 @@
           ],
           "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/xchina/assets/v1/logo.png",
           "baseVersion": "1.0.0-test.4"
+        }
+      ]
+    },
+    "apps/video/xhongyan/channels.json": {
+      "schema": 4,
+      "id": "xhongyan",
+      "name": "X红颜",
+      "versionPolicy": "tiankong-two-channel-v1",
+      "updatedAt": "2026-12-24 20:15",
+      "channels": [
+        {
+          "name": "X红颜",
+          "path": "apps/video/xhongyan/xhongyan_local_test_v1_0_0_test_1_b10001.txt",
+          "mode": "local",
+          "updatedAt": "2026-12-24",
+          "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/efd55d5a74008ece037dd83e3dd7a6fa68c44cbc/apps/video/xhongyan/assets/logo.png",
+          "desc": "X红颜 · 18+。胭脂绯红 Local-First 新开发版，支持精品推荐/最新/精选/原档/OnlyFans/网黄/品牌、分类三排序、470+ 标签广场、全站搜索、按需评论、预览图集与实时签名 MP4 直链起播。",
+          "channel": "test",
+          "label": "测试版",
+          "id": "xhongyan-test",
+          "version": "1.0.0-test.1",
+          "baseVersion": "1.0.0-test.1",
+          "build": 10001,
+          "displayVersion": "测试版 1.0.0-test.1",
+          "recommended": true,
+          "highlights": [
+            "纯本地 Local-First 单文件架构，无广告解析、无年龄验证拦截",
+            "支持首页双分区、最新、精选、四大分类与最新/最热/高分三排序",
+            "实时解析 player_data 时效签名 MP4 直链（自动兼容加密解码与 CDN 302 跳转）",
+            "内置 470+ 标签广场本地筛选、按需加载站内评论、预览图集与收藏/稍后看/历史"
+          ]
         }
       ]
     },
