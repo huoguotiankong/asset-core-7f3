@@ -3,11 +3,11 @@
   "id": "txcy",
   "name": "溏心次元",
   "versionPolicy": "tiankong-two-channel-v1",
-  "updatedAt": "2026-12-25 00:00",
+  "updatedAt": "2026-12-25 00:11",
   "channels": [
     {
       "name": "溏心次元",
-      "path": "apps/video/txcy/txcy_local_v100_test1.txt",
+      "path": "apps/video/txcy/txcy_local_v100_test2.txt",
       "mode": "local",
       "updatedAt": "2026-12-25",
       "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/a106b4bb2ccbfa25a8c097cbdebdc1b054c7f1ef/apps/video/txcy/assets/logo.png",
@@ -15,15 +15,14 @@
       "channel": "test",
       "label": "测试版",
       "id": "txcy-test",
-      "version": "1.0.0-test.1",
+      "version": "1.0.0-test.2",
       "baseVersion": "1.0.0",
-      "build": 20001,
-      "displayVersion": "测试版 1.0.0-test.1",
+      "build": 20002,
+      "displayVersion": "测试版 1.0.0-test.2",
       "recommended": true,
       "highlights": [
-        "演员与作品",
-        "分类检索与自定义域名",
-        "真机播放待验"
+        "修复旧版目录读取标记失败",
+        "兼容旧版和新版，保留原标记及用户文件"
       ]
     }
   ]
