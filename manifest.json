@@ -1,8 +1,8 @@
 {
   "schema": 8,
-  "revision": "202612242252",
+  "revision": "202612250000",
   "name": "天空的海阔云仓库",
-  "updated": "2026-12-24 22:52",
+  "updated": "2026-12-25 00:00",
   "taxonomy": {
     "categories": [
       {
@@ -1251,7 +1251,33 @@
       "sort": 61,
       "featured": true,
       "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/5ee83a56124b7bf9db465c64d27b7d334fb40adb/apps/aggregate/rxing/assets/logo.png"
+    },
+    {
+      "name": "溏心次元",
+      "path": "apps/video/txcy/txcy_local_v100_test1.txt",
+      "mode": "local",
+      "updatedAt": "2026-12-25",
+      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/a106b4bb2ccbfa25a8c097cbdebdc1b054c7f1ef/apps/video/txcy/assets/logo.png",
+      "desc": "溏心次元 · 18+。演员广场、分类检索、自定义域名和本地收藏。",
+      "id": "txcy",
+      "version": "Test 1.0.0-test.1",
+      "entryType": "channel-group",
+      "channelsPath": "apps/video/txcy/channels.json",
+      "category": "video",
+      "categoryName": "视频",
+      "subCategory": "综合内容",
+      "tags": [
+        "本地",
+        "测试",
+        "视频",
+        "搜索",
+        "收藏",
+        "分类",
+        "演员"
+      ],
+      "sort": 75,
+      "featured": false
     }
   ],
-  "updatedAt": "2026-12-24 22:52"
+  "updatedAt": "2026-12-25 00:00"
 }
