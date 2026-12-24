@@ -3,27 +3,27 @@
   "id": "javday",
   "name": "JAVDAY",
   "versionPolicy": "tiankong-two-channel-v1",
-  "updatedAt": "2026-12-13 23:52",
+  "updatedAt": "2026-12-24 18:55",
   "channels": [
     {
       "name": "JAVDAY",
-      "path": "apps/video/javday/javday_local_test_v1_0_0_test_3_b10003.txt",
+      "path": "apps/video/javday/javday_local_test_v1_0_0_test_4_b10004.txt",
       "mode": "local",
-      "updatedAt": "2026-12-13",
+      "updatedAt": "2026-12-24",
       "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/d76be9312994ba2e4774090b1ca09dbb8629a7fe/apps/video/javday/assets/logo.png",
-      "desc": "JAVDAY · 仅限成年人。修复详情页选集缺失，保留原站分集标题、小数集号和番外。",
+      "desc": "JAVDAY · 去除年龄验证提示，打开直进首页与搜索；完整保留原站分集标题、小数集号、番外与原生点播。",
       "channel": "test",
       "label": "测试版",
       "id": "javday-test",
-      "version": "1.0.0-test.3",
-      "baseVersion": "1.0.0-test.2",
-      "build": 10003,
-      "displayVersion": "测试版 1.0.0-test.3",
+      "version": "1.0.0-test.4",
+      "baseVersion": "1.0.0-test.3",
+      "build": 10004,
+      "displayVersion": "测试版 1.0.0-test.4",
       "recommended": true,
       "highlights": [
-        "保留原站分集标题和顺序，支持小数集及番外",
-        "长标题单列显示，短集号使用三列",
-        "播放器标题与点播历史同步使用分集名"
+        "彻底移除每次进入重复弹出的年龄验证页与 accept 门禁",
+        "保留 1.0.0-test.1/2/3 摘要，支持无损覆盖升级",
+        "保留原站分集标题和顺序，支持小数集及番外"
       ]
     }
   ]
