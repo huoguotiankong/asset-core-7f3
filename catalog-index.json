@@ -1,17 +1,17 @@
 {
   "schema": 2,
-  "sourceCommit": "97851eb0b75778c586d0845b3d18667e961b2875",
+  "sourceCommit": "97e4203edcbc0e711f9a8326a2d0f233d09464b8",
   "sourceMode": "public-actions",
-  "revision": "202612252143",
-  "updated": "2026-12-25 21:43",
-  "indexUpdatedAt": "2026-12-25 21:43",
-  "manifestSha256": "6ed33dade0ac6bb8e19ec268238d805fab51b76ea9af6553ea1a1862dacdf0c9",
+  "revision": "202612252211",
+  "updated": "2026-12-25 22:11",
+  "indexUpdatedAt": "2026-12-25 22:11",
+  "manifestSha256": "868cc6c9d9e91ef480b51f2f0a2aab7c02942b97a01056cce562e6de1729dc17",
   "channelCount": 50,
   "manifest": {
     "schema": 8,
-    "revision": "202612252143",
+    "revision": "202612252211",
     "name": "天空的海阔云仓库",
-    "updated": "2026-12-25 21:43",
+    "updated": "2026-12-25 22:11",
     "taxonomy": {
       "categories": [
         {
@@ -1396,9 +1396,9 @@
       {
         "id": "guru",
         "name": "Guru",
-        "version": "Test 1.0.0-test.2",
-        "desc": "Guru · 汉化高清影院（jav.guru）。修复全线路播放失败（统一 Chrome PLAY_UA、直连跟随重定向解包、STREAM LU 优先双线 HLS）。",
-        "path": "apps/video/guru/guru_local_test_v1_0_0_test_2_b10002.txt",
+        "version": "Test 1.0.0-test.3",
+        "desc": "Guru · 汉化高清影院（jav.guru）。自动最高画质直连（零弹窗选画质），SB 1080p 优先，全量打通 VI/JK/LU/VO 直连 HLS。",
+        "path": "apps/video/guru/guru_local_test_v1_0_0_test_3_b10003.txt",
         "entryType": "channel-group",
         "channelsPath": "apps/video/guru/channels.json",
         "category": "video",
@@ -1422,7 +1422,7 @@
         "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/6b918c8d62d3eaada949b35ef61d77e04a8ae1e3/apps/video/guru/assets/logo.png"
       }
     ],
-    "updatedAt": "2026-12-25 21:43"
+    "updatedAt": "2026-12-25 22:11"
   },
   "channels": {
     "apps/aggregate/rxing/channels.json": {
@@ -2105,28 +2105,28 @@
       "id": "guru",
       "name": "Guru",
       "versionPolicy": "tiankong-two-channel-v1",
-      "updatedAt": "2026-12-25 21:43",
+      "updatedAt": "2026-12-25 22:11",
       "channels": [
         {
           "name": "Guru",
-          "path": "apps/video/guru/guru_local_test_v1_0_0_test_2_b10002.txt",
+          "path": "apps/video/guru/guru_local_test_v1_0_0_test_3_b10003.txt",
           "mode": "local",
           "updatedAt": "2026-12-25",
           "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/6b918c8d62d3eaada949b35ef61d77e04a8ae1e3/apps/video/guru/assets/logo.png",
-          "desc": "Guru · 汉化高清影院（jav.guru）。修复全线路播放失败（统一无分号 Chrome PLAY_UA 消除 tnmr.org 403、直连跟随重定向解包 searcho、优先 STREAM LU + SB 双线 HLS 并修复备用线路回退）。",
+          "desc": "Guru · 汉化高清影院（jav.guru）。优化全线路播放：自动直连最高画质（零弹窗选画质/选线路），STREAM SB 1080p 优先，新增 VI（vidara 1080p）、JK（maxstream 720p）、VO（VOE 2026 解码保留音轨）直连 HLS，并修复 LU 内联 Chrome UA。",
           "channel": "test",
           "label": "测试版",
           "id": "guru-test",
-          "version": "1.0.0-test.2",
+          "version": "1.0.0-test.3",
           "baseVersion": "1.0.0",
-          "build": 10002,
-          "displayVersion": "测试版 1.0.0-test.2",
+          "build": 10003,
+          "displayVersion": "测试版 1.0.0-test.3",
           "recommended": true,
           "highlights": [
-            "修复 tnmr.org 拒绝裸 Mozilla/5.0 UA 返回 403 的问题，统一使用无分号 Chrome PLAY_UA 拉取与播放",
-            "searcho/?<k>r= 改为直连跟随重定向解包 P.A.C.K.E.R.，彻底避免回退到 about:blank 广告遮罩页",
-            "自动播放调整为 STREAM LU 优先（实测 206 video/MP2T）并合并 STREAM SB 为双线 HLS",
-            "非 PACKER 线路（VO/VI/DD/JK）正确回退至真实嵌入页 video:// 地址"
+            "自动播放改为直接返回单条带内联请求头的直连播放地址（url;{Referer@&&Origin@&&User-Agent@}#isVideo=true#），不再弹出手动选线路/选画质对话框",
+            "自动解析 master.m3u8 并选择最高 RESOLUTION/BANDWIDTH 分辨率（SB/VI 直连 1080p），检测到独立 TYPE=AUDIO 音轨时保留 master 避免无声",
+            "调整为 STREAM SB 优先，并补齐 STREAM VI（vidara.to POST /api/stream 1080p）、STREAM JK（maxstream.org 720p）、STREAM VO（VOE 2026 JSON 解码）与 STREAM LU（720p 内联 UA）全部 5 条直连线路",
+            "STREAM DD（Cloudflare 验证码）保持诚实 video:// 回退，不绕过任何验证码"
           ]
         }
       ]
