@@ -1,17 +1,17 @@
 {
   "schema": 2,
-  "sourceCommit": "36e3cb3dd983ea73a18d0e097bfdfa2b7eb6987e",
+  "sourceCommit": "d195de3b0929b7e333f75e30e1d7283dfc3f4035",
   "sourceMode": "public-actions",
-  "revision": "202612251849",
-  "updated": "2026-12-25 18:49",
-  "indexUpdatedAt": "2026-12-25 18:49",
-  "manifestSha256": "9e7874d668f8f0f7ac5eb26ead852c71dd9eac51e3da4a2a22f1c07bc3ee1b66",
-  "channelCount": 47,
+  "revision": "202612251950",
+  "updated": "2026-12-25 19:50",
+  "indexUpdatedAt": "2026-12-25 19:50",
+  "manifestSha256": "bac90d164c40468aa50629f3f9cb319381512a907744e4ef4b011d071a5f4641",
+  "channelCount": 48,
   "manifest": {
     "schema": 8,
-    "revision": "202612251849",
+    "revision": "202612251950",
     "name": "天空的海阔云仓库",
-    "updated": "2026-12-25 18:49",
+    "updated": "2026-12-25 19:50",
     "taxonomy": {
       "categories": [
         {
@@ -1340,9 +1340,35 @@
         "sort": 77,
         "featured": true,
         "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/bd6a2632fdb332457f632efc16abc7225b4fcc83/apps/video/motv/assets/logo.png"
+      },
+      {
+        "id": "kissjav",
+        "name": "KissJAV",
+        "version": "Test 1.0.0-test.1",
+        "desc": "KissJAV · 亚洲高清影院。黑橙精致 UI，14 个频道标签、分类封面墙、精选片单、搜索分页、直连高清 MP4 播放与收藏/想看/历史。",
+        "path": "apps/video/kissjav/kissjav_local_test_v1_0_0_test_1_b10001.txt",
+        "entryType": "channel-group",
+        "channelsPath": "apps/video/kissjav/channels.json",
+        "category": "video",
+        "categoryName": "视频",
+        "subCategory": "综合内容",
+        "tags": [
+          "本地",
+          "测试",
+          "视频",
+          "搜索",
+          "收藏",
+          "片单",
+          "界面"
+        ],
+        "mode": "local",
+        "updatedAt": "2026-12-25",
+        "sort": 78,
+        "featured": true,
+        "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/0c0d86a4be0c708b902b183dec48126cae8e378a/apps/video/kissjav/assets/logo.png"
       }
     ],
-    "updatedAt": "2026-12-25 18:49"
+    "updatedAt": "2026-12-25 19:50"
   },
   "channels": {
     "apps/aggregate/rxing/channels.json": {
@@ -2378,6 +2404,37 @@
             "分类、热榜与标签检索",
             "本地收藏和可选历史记录",
             "手机播放和拖动待验"
+          ]
+        }
+      ]
+    },
+    "apps/video/kissjav/channels.json": {
+      "schema": 4,
+      "id": "kissjav",
+      "name": "KissJAV",
+      "versionPolicy": "tiankong-two-channel-v1",
+      "updatedAt": "2026-12-25 19:50",
+      "channels": [
+        {
+          "name": "KissJAV",
+          "path": "apps/video/kissjav/kissjav_local_test_v1_0_0_test_1_b10001.txt",
+          "mode": "local",
+          "updatedAt": "2026-12-25",
+          "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/0c0d86a4be0c708b902b183dec48126cae8e378a/apps/video/kissjav/assets/logo.png",
+          "desc": "KissJAV · 亚洲高清影院。黑橙精致 UI，支持 14 个频道标签、分类封面墙、精选片单、搜索与分页、直连 MP4（302 自动跟随 + 实时签名刷新）与本地收藏/想看/历史。",
+          "channel": "test",
+          "label": "测试版",
+          "id": "kissjav-test",
+          "version": "1.0.0-test.1",
+          "baseVersion": "1.0.0",
+          "build": 10001,
+          "displayVersion": "测试版 1.0.0-test.1",
+          "recommended": true,
+          "highlights": [
+            "延续原站黑橙主题 #FF8500 / #161616，内置 12 枚本地生成 PNG 图标并磁盘缓存为 file:// URI",
+            "支持 14 个首页频道（最新/热榜/KVIP/JVIP/FC2PPV/无码JAV/韩国Porn/韩国BJ/MyFans/国产），显式传入 sort_by=post_date 确保翻页零重叠",
+            "支持可视化分类封面墙、精选片单与片单详情、5 档排序、关键词搜索与历史记录",
+            "内置纯 ES5 Base64 与 KVS function/0/ 解码器，播放时实时重抓详情页获取最新签名 MP4 直链（实测 206 video/mp4）"
           ]
         }
       ]
