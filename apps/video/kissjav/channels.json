@@ -3,28 +3,28 @@
   "id": "kissjav",
   "name": "KissJAV",
   "versionPolicy": "tiankong-two-channel-v1",
-  "updatedAt": "2026-12-25 19:50",
+  "updatedAt": "2026-12-25 20:00",
   "channels": [
     {
       "name": "KissJAV",
-      "path": "apps/video/kissjav/kissjav_local_test_v1_0_0_test_1_b10001.txt",
+      "path": "apps/video/kissjav/kissjav_local_test_v1_0_0_test_2_b10002.txt",
       "mode": "local",
       "updatedAt": "2026-12-25",
       "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/0c0d86a4be0c708b902b183dec48126cae8e378a/apps/video/kissjav/assets/logo.png",
-      "desc": "KissJAV · 亚洲高清影院。黑橙精致 UI，支持 14 个频道标签、分类封面墙、精选片单、搜索与分页、直连 MP4（302 自动跟随 + 实时签名刷新）与本地收藏/想看/历史。",
+      "desc": "KissJAV · 亚洲高清影院。修复二级详情页参数读取遮蔽、$.require 路径错误、韩/日文 URL 路径百分号编码直连 200 OK 与卡片 img 字段对齐。",
       "channel": "test",
       "label": "测试版",
       "id": "kissjav-test",
-      "version": "1.0.0-test.1",
+      "version": "1.0.0-test.2",
       "baseVersion": "1.0.0",
-      "build": 10001,
-      "displayVersion": "测试版 1.0.0-test.1",
+      "build": 10002,
+      "displayVersion": "测试版 1.0.0-test.2",
       "recommended": true,
       "highlights": [
-        "延续原站黑橙主题 #FF8500 / #161616，内置 12 枚本地生成 PNG 图标并磁盘缓存为 file:// URI",
-        "支持 14 个首页频道（最新/热榜/KVIP/JVIP/FC2PPV/无码JAV/韩国Porn/韩国BJ/MyFans/国产），显式传入 sort_by=post_date 确保翻页零重叠",
-        "支持可视化分类封面墙、精选片单与片单详情、5 档排序、关键词搜索与历史记录",
-        "内置纯 ES5 Base64 与 KVS function/0/ 解码器，播放时实时重抓详情页获取最新签名 MP4 直链（实测 206 video/mp4）"
+        "修复 local getParam 遮蔽海阔宿主全局 getParam() 导致二级详情页无法读取 id/slug 的问题",
+        "修复 $.require(\"hiker://page/ruleRepoCore\") → $.require(\"ruleRepoCore\")，恢复播放/收藏/想看/设置动作",
+        "新增 encodeUrlPath() 对韩/日文路径段百分号编码并精简详情路由为 {id, slug}，Android OkHttp 直连 200 OK（零 301 跳转）",
+        "统一 rule=&simple=true 置于路由末尾，对齐卡片 img 字段与 pic_1_full 标题，补齐韩/日文安全过滤词"
       ]
     }
   ]

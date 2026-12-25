@@ -1,8 +1,8 @@
 {
   "schema": 8,
-  "revision": "202612251950",
+  "revision": "202612252000",
   "name": "天空的海阔云仓库",
-  "updated": "2026-12-25 19:50",
+  "updated": "2026-12-25 20:00",
   "taxonomy": {
     "categories": [
       {
@@ -1335,9 +1335,9 @@
     {
       "id": "kissjav",
       "name": "KissJAV",
-      "version": "Test 1.0.0-test.1",
-      "desc": "KissJAV · 亚洲高清影院。黑橙精致 UI，14 个频道标签、分类封面墙、精选片单、搜索分页、直连高清 MP4 播放与收藏/想看/历史。",
-      "path": "apps/video/kissjav/kissjav_local_test_v1_0_0_test_1_b10001.txt",
+      "version": "Test 1.0.0-test.2",
+      "desc": "KissJAV · 亚洲高清影院。修复二级详情页报错（getParam 遮蔽、ruleRepoCore 路径、韩/日文 URL 编码直连 200 OK 与 img 字段对齐）。",
+      "path": "apps/video/kissjav/kissjav_local_test_v1_0_0_test_2_b10002.txt",
       "entryType": "channel-group",
       "channelsPath": "apps/video/kissjav/channels.json",
       "category": "video",
@@ -1359,5 +1359,5 @@
       "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/0c0d86a4be0c708b902b183dec48126cae8e378a/apps/video/kissjav/assets/logo.png"
     }
   ],
-  "updatedAt": "2026-12-25 19:50"
+  "updatedAt": "2026-12-25 20:00"
 }
