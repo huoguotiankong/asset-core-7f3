@@ -1,8 +1,8 @@
 {
   "schema": 8,
-  "revision": "202612252000",
+  "revision": "202612252031",
   "name": "天空的海阔云仓库",
-  "updated": "2026-12-25 20:00",
+  "updated": "2026-12-25 20:31",
   "taxonomy": {
     "categories": [
       {
@@ -1357,7 +1357,33 @@
       "sort": 78,
       "featured": true,
       "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/0c0d86a4be0c708b902b183dec48126cae8e378a/apps/video/kissjav/assets/logo.png"
+    },
+    {
+      "id": "cospie",
+      "name": "Cospie",
+      "version": "Test 1.0.0-test.1",
+      "desc": "Cospie · 高画质 Cosplay 合集。莓粉主题 UI，14 个精选分类、分类/标签/Coser 目录、ID/关键词搜索、相关推荐与内置嗅探播放。",
+      "path": "apps/video/cospie/cospie_local_test_v1_0_0_test_1_b10001.txt",
+      "entryType": "channel-group",
+      "channelsPath": "apps/video/cospie/channels.json",
+      "category": "video",
+      "categoryName": "视频",
+      "subCategory": "Cosplay",
+      "tags": [
+        "本地",
+        "测试",
+        "视频",
+        "搜索",
+        "收藏",
+        "演员",
+        "界面"
+      ],
+      "mode": "local",
+      "updatedAt": "2026-12-25",
+      "sort": 79,
+      "featured": true,
+      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/f7b8199ecad6211bcc3c0874d0cc23abd6158fa6/apps/video/cospie/assets/logo.png"
     }
   ],
-  "updatedAt": "2026-12-25 20:00"
+  "updatedAt": "2026-12-25 20:31"
 }
