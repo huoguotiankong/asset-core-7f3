@@ -1,17 +1,17 @@
 {
   "schema": 2,
-  "sourceCommit": "381bd4a18a3c7b68dad05626121097f3c5a842dd",
+  "sourceCommit": "65ae264a36e48e099482b837ebae026f44a5fb5e",
   "sourceMode": "public-actions",
-  "revision": "202612252258",
-  "updated": "2026-12-25 22:58",
-  "indexUpdatedAt": "2026-12-25 22:58",
-  "manifestSha256": "a80537126c47a839615190da1807692710716238acb42722c8d95830208cdeef",
+  "revision": "202612252317",
+  "updated": "2026-12-25 23:17",
+  "indexUpdatedAt": "2026-12-25 23:17",
+  "manifestSha256": "5a48bfa879b7f3b727b0405cf7e944c3520aaf2b10dae641098d03245b219da5",
   "channelCount": 52,
   "manifest": {
     "schema": 8,
-    "revision": "202612252258",
+    "revision": "202612252317",
     "name": "天空的海阔云仓库",
-    "updated": "2026-12-25 22:58",
+    "updated": "2026-12-25 23:17",
     "taxonomy": {
       "categories": [
         {
@@ -1450,9 +1450,9 @@
       {
         "id": "avbebe",
         "name": "Avbebe",
-        "version": "Test 1.0.0-test.1",
-        "desc": "Avbebe · 动漫与高清影院（avbebe.com）。WP-JSON 极速列表，支持高清中字、3D里番、华语AI多集短剧直连 HLS。",
-        "path": "apps/video/avbebe/avbebe_local_test_v1_0_0_test_1_b10001.txt",
+        "version": "Test 1.0.0-test.2",
+        "desc": "Avbebe · 动漫与高清影院（avbebe.com）。修复多集动漫详情页仅显示一集问题，全面支持单帖多集与跨帖同系列全集直连播放。",
+        "path": "apps/video/avbebe/avbebe_local_test_v1_0_0_test_2_b10002.txt",
         "entryType": "channel-group",
         "channelsPath": "apps/video/avbebe/channels.json",
         "category": "video",
@@ -1475,7 +1475,7 @@
         "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/f1a6a9649b07fc5ab26275e87878bb6bf2bfaf1b/apps/video/avbebe/assets/logo.png"
       }
     ],
-    "updatedAt": "2026-12-25 22:58"
+    "updatedAt": "2026-12-25 23:17"
   },
   "channels": {
     "apps/aggregate/rxing/channels.json": {
@@ -2097,28 +2097,27 @@
       "id": "avbebe",
       "name": "Avbebe",
       "versionPolicy": "tiankong-two-channel-v1",
-      "updatedAt": "2026-12-25 22:58",
+      "updatedAt": "2026-12-25 23:17",
       "channels": [
         {
           "name": "Avbebe",
-          "path": "apps/video/avbebe/avbebe_local_test_v1_0_0_test_1_b10001.txt",
+          "path": "apps/video/avbebe/avbebe_local_test_v1_0_0_test_2_b10002.txt",
           "mode": "local",
           "updatedAt": "2026-12-25",
           "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/f1a6a9649b07fc5ab26275e87878bb6bf2bfaf1b/apps/video/avbebe/assets/logo.png",
-          "desc": "Avbebe · 动漫与高清影院（avbebe.com）。樱花玫红主题 UI，WP-JSON 极速列表与 29 个安全分类，支持 play.52cute.com 高清直连、FV Player 52cute 动漫直连及华语 AI 多集短剧选集播放。",
+          "desc": "Avbebe · 动漫与高清影院（avbebe.com）。修复多集动漫详情页仅显示单集问题，全面支持全部 4 种多集结构（AI剧 data-series、FV Player 多集选项卡、JNews 同系列轮播与 Elementor 同系列轮播）。",
           "channel": "test",
           "label": "测试版",
           "id": "avbebe-test",
-          "version": "1.0.0-test.1",
+          "version": "1.0.0-test.2",
           "baseVersion": "1.0.0",
-          "build": 10001,
-          "displayVersion": "测试版 1.0.0-test.1",
+          "build": 10002,
+          "displayVersion": "测试版 1.0.0-test.2",
           "recommended": true,
           "highlights": [
-            "列表、分类与搜索接入 WP-JSON REST API（零 Elementor 冗余体积），自动 URL 编码中文/日文封面路径",
-            "支持 play.52cute.com 高清直连 HLS 与 FV Player 52cute.com 动漫/3D 直连 HLS（自动携带对应防盗链 Referer，优先于备用 iframe）",
-            "支持华语成人 AI 短剧 data-series 多集解析，详情页直接渲染全部选集并点击即播",
-            "内置 12 个精选频道、29 个安全分类、标签跳转、相关推荐、收藏/想看/历史与连通性诊断"
+            "新增识别单帖多集 FV Player 选项卡（fv_flowplayer_tabs），完整保留「第一集 · 7:41」等分集名称与时长（如 357969 / 233326 / 196815）",
+            "新增识别跨帖同系列动漫：优先解析 JNews「全部集數&漫畫」轮播（jeg_carousel_post，如 231817 完整 6 卷），并支持 Elementor 循环轮播（e-loop-item，自动过滤 >40 条的厂商大全）",
+            "支持 aria-label 兜底标题与智能精简集数标签（如「第1巻」–「● 第6巻」），点击任意集数直接播放高清直连 HLS"
           ]
         }
       ]
