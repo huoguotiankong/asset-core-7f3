@@ -1,8 +1,8 @@
 {
   "schema": 8,
-  "revision": "202612250031",
+  "revision": "202612251849",
   "name": "天空的海阔云仓库",
-  "updated": "2026-12-25 00:31",
+  "updated": "2026-12-25 18:49",
   "taxonomy": {
     "categories": [
       {
@@ -1305,7 +1305,33 @@
       ],
       "sort": 76,
       "featured": false
+    },
+    {
+      "id": "motv",
+      "name": "MOTV",
+      "version": "Test 1.0.0-test.1",
+      "desc": "MOTV · 全中文字幕影院。黑金精致 UI，原站 10 大分区、多维安全标签筛选、搜索、多集选集、HLS 高清中字直连播放与会员专享诚实标识。",
+      "path": "apps/video/motv/motv_local_test_v1_0_0_test_1_b10001.txt",
+      "entryType": "channel-group",
+      "channelsPath": "apps/video/motv/channels.json",
+      "category": "video",
+      "categoryName": "视频",
+      "subCategory": "综合内容",
+      "tags": [
+        "本地",
+        "测试",
+        "视频",
+        "搜索",
+        "收藏",
+        "标签",
+        "界面"
+      ],
+      "mode": "local",
+      "updatedAt": "2026-12-25",
+      "sort": 77,
+      "featured": true,
+      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/bd6a2632fdb332457f632efc16abc7225b4fcc83/apps/video/motv/assets/logo.png"
     }
   ],
-  "updatedAt": "2026-12-25 00:31"
+  "updatedAt": "2026-12-25 18:49"
 }
