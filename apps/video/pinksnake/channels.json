@@ -1,0 +1,31 @@
+{
+  "schema": 4,
+  "id": "pinksnake",
+  "name": "粉蛇短视频",
+  "versionPolicy": "tiankong-two-channel-v1",
+  "updatedAt": "2026-12-25 22:42",
+  "channels": [
+    {
+      "name": "粉蛇短视频",
+      "path": "apps/video/pinksnake/pinksnake_local_test_v1_0_0_test_1_b10001.txt",
+      "mode": "local",
+      "updatedAt": "2026-12-25",
+      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/bf0653115ce96624626c43d451abf48108807ea0/apps/video/pinksnake/assets/logo.png",
+      "desc": "粉蛇短视频（pinksnake.cc）。点击卡片直接播放最高画质 HLS（零中间页、零弹窗选画质），支持随机推荐无重复翻页、18 个安全分类筛选、关键词搜索、长按收藏与多集短剧选集播放。",
+      "channel": "test",
+      "label": "测试版",
+      "id": "pinksnake-test",
+      "version": "1.0.0-test.1",
+      "baseVersion": "1.0.0",
+      "build": 10001,
+      "displayVersion": "测试版 1.0.0-test.1",
+      "recommended": true,
+      "highlights": [
+        "点击任意视频卡片直接起播最高画质 HLS/MP4（带内联 Referer 与无分号 Chrome UA），无需进入详情页或手动选画质",
+        "支持随机推荐（基于 shuffle 令牌无重复翻页）与最新更新双模式，一键换一批",
+        "内置 18 个安全分类筛选与去重区分，支持关键词搜索与本地搜索历史",
+        "长按卡片可收藏视频、复制播放链接或进入多集短剧选集页直接播放任意分集"
+      ]
+    }
+  ]
+}
