@@ -1,8 +1,8 @@
 {
   "schema": 8,
-  "revision": "202612252258",
+  "revision": "202612252317",
   "name": "天空的海阔云仓库",
-  "updated": "2026-12-25 22:58",
+  "updated": "2026-12-25 23:17",
   "taxonomy": {
     "categories": [
       {
@@ -1441,9 +1441,9 @@
     {
       "id": "avbebe",
       "name": "Avbebe",
-      "version": "Test 1.0.0-test.1",
-      "desc": "Avbebe · 动漫与高清影院（avbebe.com）。WP-JSON 极速列表，支持高清中字、3D里番、华语AI多集短剧直连 HLS。",
-      "path": "apps/video/avbebe/avbebe_local_test_v1_0_0_test_1_b10001.txt",
+      "version": "Test 1.0.0-test.2",
+      "desc": "Avbebe · 动漫与高清影院（avbebe.com）。修复多集动漫详情页仅显示一集问题，全面支持单帖多集与跨帖同系列全集直连播放。",
+      "path": "apps/video/avbebe/avbebe_local_test_v1_0_0_test_2_b10002.txt",
       "entryType": "channel-group",
       "channelsPath": "apps/video/avbebe/channels.json",
       "category": "video",
@@ -1466,5 +1466,5 @@
       "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/f1a6a9649b07fc5ab26275e87878bb6bf2bfaf1b/apps/video/avbebe/assets/logo.png"
     }
   ],
-  "updatedAt": "2026-12-25 22:58"
+  "updatedAt": "2026-12-25 23:17"
 }
