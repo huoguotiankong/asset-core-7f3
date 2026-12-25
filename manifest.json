@@ -1,8 +1,8 @@
 {
   "schema": 8,
-  "revision": "202612252031",
+  "revision": "202612252112",
   "name": "天空的海阔云仓库",
-  "updated": "2026-12-25 20:31",
+  "updated": "2026-12-25 21:12",
   "taxonomy": {
     "categories": [
       {
@@ -1383,7 +1383,35 @@
       "sort": 79,
       "featured": true,
       "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/f7b8199ecad6211bcc3c0874d0cc23abd6158fa6/apps/video/cospie/assets/logo.png"
+    },
+    {
+      "id": "guru",
+      "name": "Guru",
+      "version": "Test 1.0.0-test.1",
+      "desc": "Guru · 汉化高清影院（jav.guru）。分类与标签全面汉化，8 大频道、女优/片商/厂牌/系列目录、搜索分页与多线直连 HLS 播放。",
+      "path": "apps/video/guru/guru_local_test_v1_0_0_test_1_b10001.txt",
+      "entryType": "channel-group",
+      "channelsPath": "apps/video/guru/channels.json",
+      "category": "video",
+      "categoryName": "视频",
+      "subCategory": "综合内容",
+      "tags": [
+        "本地",
+        "测试",
+        "视频",
+        "搜索",
+        "收藏",
+        "演员",
+        "标签",
+        "汉化",
+        "界面"
+      ],
+      "mode": "local",
+      "updatedAt": "2026-12-25",
+      "sort": 80,
+      "featured": true,
+      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/6b918c8d62d3eaada949b35ef61d77e04a8ae1e3/apps/video/guru/assets/logo.png"
     }
   ],
-  "updatedAt": "2026-12-25 20:31"
+  "updatedAt": "2026-12-25 21:12"
 }
