@@ -1,8 +1,8 @@
 {
   "schema": 8,
-  "revision": "202612252242",
+  "revision": "202612252258",
   "name": "天空的海阔云仓库",
-  "updated": "2026-12-25 22:42",
+  "updated": "2026-12-25 22:58",
   "taxonomy": {
     "categories": [
       {
@@ -1437,7 +1437,34 @@
       "sort": 81,
       "featured": true,
       "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/bf0653115ce96624626c43d451abf48108807ea0/apps/video/pinksnake/assets/logo.png"
+    },
+    {
+      "id": "avbebe",
+      "name": "Avbebe",
+      "version": "Test 1.0.0-test.1",
+      "desc": "Avbebe · 动漫与高清影院（avbebe.com）。WP-JSON 极速列表，支持高清中字、3D里番、华语AI多集短剧直连 HLS。",
+      "path": "apps/video/avbebe/avbebe_local_test_v1_0_0_test_1_b10001.txt",
+      "entryType": "channel-group",
+      "channelsPath": "apps/video/avbebe/channels.json",
+      "category": "video",
+      "categoryName": "视频",
+      "subCategory": "综合内容",
+      "tags": [
+        "本地",
+        "测试",
+        "视频",
+        "动漫",
+        "短剧",
+        "搜索",
+        "收藏",
+        "界面"
+      ],
+      "mode": "local",
+      "updatedAt": "2026-12-25",
+      "sort": 82,
+      "featured": true,
+      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/f1a6a9649b07fc5ab26275e87878bb6bf2bfaf1b/apps/video/avbebe/assets/logo.png"
     }
   ],
-  "updatedAt": "2026-12-25 22:42"
+  "updatedAt": "2026-12-25 22:58"
 }
