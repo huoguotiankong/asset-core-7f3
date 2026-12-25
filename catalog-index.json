@@ -1,17 +1,17 @@
 {
   "schema": 2,
-  "sourceCommit": "be3ad5c1eac64e33bdadf754dba9715715c29cd4",
+  "sourceCommit": "36e3cb3dd983ea73a18d0e097bfdfa2b7eb6987e",
   "sourceMode": "public-actions",
-  "revision": "202612250031",
-  "updated": "2026-12-25 00:31",
-  "indexUpdatedAt": "2026-12-25 00:31",
-  "manifestSha256": "313e2f9716c7d68881d94e4d07b6ffb0d80e96b77afc99bee08ff92fcd668254",
-  "channelCount": 46,
+  "revision": "202612251849",
+  "updated": "2026-12-25 18:49",
+  "indexUpdatedAt": "2026-12-25 18:49",
+  "manifestSha256": "9e7874d668f8f0f7ac5eb26ead852c71dd9eac51e3da4a2a22f1c07bc3ee1b66",
+  "channelCount": 47,
   "manifest": {
     "schema": 8,
-    "revision": "202612250031",
+    "revision": "202612251849",
     "name": "天空的海阔云仓库",
-    "updated": "2026-12-25 00:31",
+    "updated": "2026-12-25 18:49",
     "taxonomy": {
       "categories": [
         {
@@ -1314,9 +1314,35 @@
         ],
         "sort": 76,
         "featured": false
+      },
+      {
+        "id": "motv",
+        "name": "MOTV",
+        "version": "Test 1.0.0-test.1",
+        "desc": "MOTV · 全中文字幕影院。黑金精致 UI，原站 10 大分区、多维安全标签筛选、搜索、多集选集、HLS 高清中字直连播放与会员专享诚实标识。",
+        "path": "apps/video/motv/motv_local_test_v1_0_0_test_1_b10001.txt",
+        "entryType": "channel-group",
+        "channelsPath": "apps/video/motv/channels.json",
+        "category": "video",
+        "categoryName": "视频",
+        "subCategory": "综合内容",
+        "tags": [
+          "本地",
+          "测试",
+          "视频",
+          "搜索",
+          "收藏",
+          "标签",
+          "界面"
+        ],
+        "mode": "local",
+        "updatedAt": "2026-12-25",
+        "sort": 77,
+        "featured": true,
+        "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/bd6a2632fdb332457f632efc16abc7225b4fcc83/apps/video/motv/assets/logo.png"
       }
     ],
-    "updatedAt": "2026-12-25 00:31"
+    "updatedAt": "2026-12-25 18:49"
   },
   "channels": {
     "apps/aggregate/rxing/channels.json": {
@@ -2519,6 +2545,37 @@
             "默认直连主站 missav.ai（支持 missav.ai / missav.live / missav.ws / missav9.net 四线路切换）",
             "完整演员收藏功能：「收藏」页分影片/演员两栏展示，女优页与长按均支持一键收藏",
             "醒目标识中字/无码流出/无码/英字/4K/VR标签；默认最高画质优先（支持 master 清单自动解析）"
+          ]
+        }
+      ]
+    },
+    "apps/video/motv/channels.json": {
+      "schema": 4,
+      "id": "motv",
+      "name": "MOTV",
+      "versionPolicy": "tiankong-two-channel-v1",
+      "updatedAt": "2026-12-25 18:49",
+      "channels": [
+        {
+          "name": "MOTV",
+          "path": "apps/video/motv/motv_local_test_v1_0_0_test_1_b10001.txt",
+          "mode": "local",
+          "updatedAt": "2026-12-25",
+          "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/bd6a2632fdb332457f632efc16abc7225b4fcc83/apps/video/motv/assets/logo.png",
+          "desc": "MOTV · 全中文字幕影院。黑金精致 UI，支持首页原站 10 大分区、300+ 安全多维标签筛选、关键词搜索、剧集选集、AES-128 HLS 直连播放与内置中文字幕，诚实标识会员专享并支持可选 Cookie 配置。",
+          "channel": "test",
+          "label": "测试版",
+          "id": "motv-test",
+          "version": "1.0.0-test.1",
+          "baseVersion": "1.0.0",
+          "build": 10001,
+          "displayVersion": "测试版 1.0.0-test.1",
+          "recommended": true,
+          "highlights": [
+            "黑金质感 UI，完整呈现原站 10 大分区（日本HD、欧美HD、日本有码、日本无码、国产原创、欧美风情、动画、OnlyFans、同性影集、AI剧集）",
+            "支持 10 维度安全标签筛选（默认 337 个标签，内置本地搜索过滤）与按最新/最热/评分三档排序分页",
+            "免费影片直连 wbm3u8 HLS 高清流并自动挂载内置简体中文字幕，多集剧集支持选集切换",
+            "会员专享内容诚实展示提示并提供官网跳转与可选 Cookie 设置，支持收藏/想看/历史/布局切换/连通性诊断"
           ]
         }
       ]
