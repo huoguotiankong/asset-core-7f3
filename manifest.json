@@ -1,8 +1,8 @@
 {
   "schema": 8,
-  "revision": "202612252143",
+  "revision": "202612252211",
   "name": "天空的海阔云仓库",
-  "updated": "2026-12-25 21:43",
+  "updated": "2026-12-25 22:11",
   "taxonomy": {
     "categories": [
       {
@@ -1387,9 +1387,9 @@
     {
       "id": "guru",
       "name": "Guru",
-      "version": "Test 1.0.0-test.2",
-      "desc": "Guru · 汉化高清影院（jav.guru）。修复全线路播放失败（统一 Chrome PLAY_UA、直连跟随重定向解包、STREAM LU 优先双线 HLS）。",
-      "path": "apps/video/guru/guru_local_test_v1_0_0_test_2_b10002.txt",
+      "version": "Test 1.0.0-test.3",
+      "desc": "Guru · 汉化高清影院（jav.guru）。自动最高画质直连（零弹窗选画质），SB 1080p 优先，全量打通 VI/JK/LU/VO 直连 HLS。",
+      "path": "apps/video/guru/guru_local_test_v1_0_0_test_3_b10003.txt",
       "entryType": "channel-group",
       "channelsPath": "apps/video/guru/channels.json",
       "category": "video",
@@ -1413,5 +1413,5 @@
       "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/6b918c8d62d3eaada949b35ef61d77e04a8ae1e3/apps/video/guru/assets/logo.png"
     }
   ],
-  "updatedAt": "2026-12-25 21:43"
+  "updatedAt": "2026-12-25 22:11"
 }
