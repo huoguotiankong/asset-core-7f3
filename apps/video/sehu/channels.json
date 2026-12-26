@@ -3,8 +3,29 @@
   "id": "sehu",
   "name": "色虎视频",
   "versionPolicy": "tiankong-two-channel-v1",
-  "updatedAt": "2026-12-25 00:03",
+  "updatedAt": "2026-12-26",
   "channels": [
+    {
+      "channel": "stable",
+      "label": "正式版",
+      "id": "sehu",
+      "name": "色虎视频",
+      "version": "1.0.0",
+      "build": 10003,
+      "displayVersion": "正式版 1.0.0",
+      "path": "apps/video/sehu/sehu_local_v100_b10003.txt",
+      "mode": "local",
+      "updatedAt": "2026-12-26",
+      "recommended": true,
+      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/7f3c17fbbed7c4857581a5cd4cdd3293e226d207/apps/video/sehu/assets/logo.png",
+      "desc": "色虎视频 · 18+。修复首页分类与详情页工具图标不显示、改用原生 Java BitSet 极速 XOR 解密大体积封面（提速并修复大图加载失败）、补齐 search 路由修复详情页标签点击无反应。",
+      "highlights": [
+        "修复首页分类与详情页收藏/想看/复制/网页图标不显示（改为 file:// 本地 PNG 缓存）",
+        "改用原生 Java BitSet.xor 极速解密封面，消除 JS 逐字节循环瓶颈，修复大体积 PNG 视频/专题封面超时失败",
+        "补齐 rule.pages 中的 search 路由，修复二级详情页标签点击与全站搜索跳转无反应"
+      ],
+      "promotedFrom": "1.0.0-test.2"
+    },
     {
       "name": "色虎视频",
       "path": "apps/video/sehu/sehu_local_test_v1_0_0_test_2_b10002.txt",
@@ -19,7 +40,7 @@
       "baseVersion": "1.0.0-test.2",
       "build": 10002,
       "displayVersion": "测试版 1.0.0-test.2",
-      "recommended": true,
+      "recommended": false,
       "highlights": [
         "修复首页分类与详情页收藏/想看/复制/网页图标不显示（改为 file:// 本地 PNG 缓存）",
         "改用原生 Java BitSet.xor 极速解密封面，消除 JS 逐字节循环瓶颈，修复大体积 PNG 视频/专题封面超时失败",

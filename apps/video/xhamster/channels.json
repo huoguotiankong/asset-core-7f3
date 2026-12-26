@@ -3,8 +3,30 @@
   "id": "xhamster",
   "name": "xHamster",
   "versionPolicy": "tiankong-two-channel-v1",
-  "updatedAt": "2026-12-26 16:40",
+  "updatedAt": "2026-12-26",
   "channels": [
+    {
+      "channel": "stable",
+      "label": "正式版",
+      "id": "xhamster",
+      "name": "xHamster",
+      "version": "1.0.0",
+      "build": 10003,
+      "displayVersion": "正式版 1.0.0",
+      "path": "apps/video/xhamster/xhamster_local_v100_b10003.txt",
+      "mode": "local",
+      "updatedAt": "2026-12-26",
+      "recommended": true,
+      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/da4723d9b8755a64ba2fe5f78e2c70f6eea7b0c6/apps/video/xhamster/assets/logo.png",
+      "desc": "xHamster（zh.xhamster.com）。原站官方图标，补齐 withStatusCode 状态码诊断、5 官方镜像自动容灾（含直连 nginx 节点 zh.xhamster19.com）与设置页快捷切换/优选；保留影片、创作者、自定义片单分离收藏及最高画质 HLS 播放。",
+      "highlights": [
+        "修复真机 OkHttp fetch() 吞错仅提示「页面返回为空」的问题：启用 withStatusCode 状态码诊断，清晰区分 HTTP 403/503(Cloudflare/风控)、451(地区限制)、429、重定向、status=0 连接失败及空响应",
+        "新增 5 个已验证官方镜像自动容灾与持久化记忆（zh.xhamster.com / 直连 nginx 镜像 zh.xhamster19.com / zh.xhamster1.desi / zh.xhamster46.desi / xhamster.com），设置页支持一键切换与测速优选",
+        "替换为原站官方图标（apple-touch-icon-v2.png 180×180 笑脸仓鼠），告别简陋大 X 图标",
+        "保留全部分类、明星榜、精选频道、4K 超清、5 维搜索筛选、「我的片库」五栏分离管理与默认最高画质音画合流 HLS 播放"
+      ],
+      "promotedFrom": "1.0.0-test.2"
+    },
     {
       "name": "xHamster",
       "path": "apps/video/xhamster/xhamster_local_test_v1_0_0_test_2_b10002.txt",
@@ -19,7 +41,7 @@
       "baseVersion": "1.0.0",
       "build": 10002,
       "displayVersion": "测试版 1.0.0-test.2",
-      "recommended": true,
+      "recommended": false,
       "highlights": [
         "修复真机 OkHttp fetch() 吞错仅提示「页面返回为空」的问题：启用 withStatusCode 状态码诊断，清晰区分 HTTP 403/503(Cloudflare/风控)、451(地区限制)、429、重定向、status=0 连接失败及空响应",
         "新增 5 个已验证官方镜像自动容灾与持久化记忆（zh.xhamster.com / 直连 nginx 镜像 zh.xhamster19.com / zh.xhamster1.desi / zh.xhamster46.desi / xhamster.com），设置页支持一键切换与测速优选",

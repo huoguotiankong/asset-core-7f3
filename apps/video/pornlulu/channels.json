@@ -3,8 +3,30 @@
   "id": "pornlulu",
   "name": "Pornlulu",
   "versionPolicy": "tiankong-two-channel-v1",
-  "updatedAt": "2026-12-26 11:52",
+  "updatedAt": "2026-12-26",
   "channels": [
+    {
+      "channel": "stable",
+      "label": "正式版",
+      "id": "pornlulu",
+      "name": "Pornlulu",
+      "version": "1.0.0",
+      "build": 10002,
+      "displayVersion": "正式版 1.0.0",
+      "path": "apps/video/pornlulu/pornlulu_local_v100_b10002.txt",
+      "mode": "local",
+      "updatedAt": "2026-12-26",
+      "recommended": true,
+      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/34b2b65cf3b5a95fabf3ba9b22bac08636ed56a9/apps/video/pornlulu/assets/logo.png",
+      "desc": "Pornlulu（pornlulu.net）。紫罗兰影院 UI、56 个安全分类与 4 档排序、最高画质 HLS 直连播放、上一部/下一部连播，搜索自动兼容 HTTP 492 人机验证提示与本地分类/缓存匹配。",
+      "highlights": [
+        "紫罗兰品牌 UI（#8A5CFF），12 枚本地磁盘缓存 PNG 图标，零原始 HTML 泄漏",
+        "支持 56 个安全分类分组浏览（严格屏蔽不安全分类与关键词）及 4 档排序（最新 / 最多播放 / 热门推荐 / 最多点赞）",
+        "详情页自动清理标题 Vue 模板占位符，支持最高画质 HLS 直连播放、上一部/下一部跳转、收藏/稍后再看/观看历史",
+        "搜索支持实时请求与 HTTP 492 人机验证友好降级（内置浏览器链接 + 本地分类与影片缓存匹配）"
+      ],
+      "promotedFrom": "1.0.0-test.1"
+    },
     {
       "name": "Pornlulu",
       "path": "apps/video/pornlulu/pornlulu_local_test_v1_0_0_test_1_b10001.txt",
@@ -19,7 +41,7 @@
       "baseVersion": "1.0.0",
       "build": 10001,
       "displayVersion": "测试版 1.0.0-test.1",
-      "recommended": true,
+      "recommended": false,
       "highlights": [
         "紫罗兰品牌 UI（#8A5CFF），12 枚本地磁盘缓存 PNG 图标，零原始 HTML 泄漏",
         "支持 56 个安全分类分组浏览（严格屏蔽不安全分类与关键词）及 4 档排序（最新 / 最多播放 / 热门推荐 / 最多点赞）",

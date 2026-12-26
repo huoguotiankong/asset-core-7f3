@@ -3,8 +3,30 @@
   "id": "kissjav",
   "name": "KissJAV",
   "versionPolicy": "tiankong-two-channel-v1",
-  "updatedAt": "2026-12-26 22:36",
+  "updatedAt": "2026-12-26",
   "channels": [
+    {
+      "channel": "stable",
+      "label": "正式版",
+      "id": "kissjav",
+      "name": "KissJAV",
+      "version": "1.0.0",
+      "build": 10004,
+      "displayVersion": "正式版 1.0.0",
+      "path": "apps/video/kissjav/kissjav_local_v100_b10004.txt",
+      "mode": "local",
+      "updatedAt": "2026-12-26",
+      "recommended": true,
+      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/kissjav/assets/logo.png",
+      "desc": "KissJAV · 亚洲高清影院。修复二级详情页参数读取遮蔽、$.require 路径错误、韩/日文 URL 路径百分号编码直连 200 OK 与卡片 img 字段对齐。",
+      "highlights": [
+        "重绘 180×180 高辨识度品牌图标并切换图标地址为 main 分支浮动链接（后续优化图标免改地址）",
+        "修复 local getParam 遮蔽海阔宿主全局 getParam() 导致二级详情页无法读取 id/slug 的问题",
+        "修复 $.require(\"hiker://page/ruleRepoCore\") → $.require(\"ruleRepoCore\")，恢复播放/收藏/想看/设置动作",
+        "新增 encodeUrlPath() 对韩/日文路径段百分号编码并精简详情路由为 {id, slug}，Android OkHttp 直连 200 OK（零 301 跳转）"
+      ],
+      "promotedFrom": "1.0.0-test.3"
+    },
     {
       "name": "KissJAV",
       "path": "apps/video/kissjav/kissjav_local_test_v1_0_0_test_2_b10002.txt",
@@ -19,7 +41,7 @@
       "baseVersion": "1.0.0",
       "build": 10003,
       "displayVersion": "测试版 1.0.0-test.3",
-      "recommended": true,
+      "recommended": false,
       "highlights": [
         "重绘 180×180 高辨识度品牌图标并切换图标地址为 main 分支浮动链接（后续优化图标免改地址）",
         "修复 local getParam 遮蔽海阔宿主全局 getParam() 导致二级详情页无法读取 id/slug 的问题",

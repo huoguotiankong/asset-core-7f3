@@ -3,8 +3,30 @@
   "id": "huangtui",
   "name": "黄推长视频",
   "versionPolicy": "tiankong-two-channel-v1",
-  "updatedAt": "2026-12-26 22:36",
+  "updatedAt": "2026-12-26",
   "channels": [
+    {
+      "channel": "stable",
+      "label": "正式版",
+      "id": "huangtui",
+      "name": "黄推长视频",
+      "version": "1.0.0",
+      "build": 10005,
+      "displayVersion": "正式版 1.0.0",
+      "path": "apps/video/huangtui/huangtui_local_v100_b10005.txt",
+      "mode": "local",
+      "updatedAt": "2026-12-26",
+      "recommended": true,
+      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/huangtui/assets/logo.png",
+      "desc": "黄推长视频（134x.com）。单列 X/Twitter 风格长视频信息流，真实封面批量加载与缓存，默认锁定最高画质 HLS 直连播放（1–3小时长片秒开，失败自动回退 134X 官方代理）。",
+      "highlights": [
+        "重绘 180×180 高辨识度品牌图标并切换图标地址为 main 分支浮动链接（后续优化图标免改地址）",
+        "修复长视频播放失败：改用单档位本地最高画质清单（huangtui_best.m3u8），避开 8.5MB+ MP4 moov 探测超时与无后缀 /api/hls 协议误判",
+        "默认优先 Twitter 直连 HLS（实测提速约 5 倍，秒开 1–3 小时视频），保留独立音轨并跳过分辨率选择框",
+        "内置直连 ↔ 134X 官方代理自动回退机制，详情页保留「备用：HLS 代理」与最高画质「备用：MP4 直连」"
+      ],
+      "promotedFrom": "1.0.0-test.4"
+    },
     {
       "name": "黄推长视频",
       "path": "apps/video/huangtui/huangtui_local_test_v1_0_0_test_3_b10003.txt",
@@ -19,7 +41,7 @@
       "baseVersion": "1.0.0",
       "build": 10004,
       "displayVersion": "测试版 1.0.0-test.4",
-      "recommended": true,
+      "recommended": false,
       "highlights": [
         "重绘 180×180 高辨识度品牌图标并切换图标地址为 main 分支浮动链接（后续优化图标免改地址）",
         "修复长视频播放失败：改用单档位本地最高画质清单（huangtui_best.m3u8），避开 8.5MB+ MP4 moov 探测超时与无后缀 /api/hls 协议误判",

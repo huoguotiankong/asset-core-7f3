@@ -3,29 +3,28 @@
   "id": "txvlog",
   "name": "糖心Vlog",
   "versionPolicy": "tiankong-two-channel-v1",
-  "updatedAt": "2026-12-13 00:22",
+  "updatedAt": "2026-12-26",
   "channels": [
     {
       "channel": "stable",
       "label": "正式版",
       "id": "txvlog",
       "name": "糖心Vlog",
-      "version": "1.0.0",
-      "build": 10003,
-      "displayVersion": "Stable 1.0.0 · Build 10003",
-      "path": "apps/video/txvlog/txvlog_local_v100.txt",
+      "version": "1.0.1",
+      "build": 10103,
+      "displayVersion": "正式版 1.0.1",
+      "path": "apps/video/txvlog/txvlog_local_v101_b10103.txt",
       "mode": "local",
-      "updatedAt": "2026-12-07",
+      "updatedAt": "2026-12-26",
       "recommended": true,
-      "desc": "糖心Vlog V1.0.0（Build 10003）正式版：完整保留毛玻璃大轮播 Hero、抖音式竖屏 Vlog 播放器与女优/排行/暗网/社区/写真/短剧全套精美 UI，单文件本地优先零 GitHub 依赖，全站支持真实 file:// 本地 HLS 多线路播放（免费片直播 + VIP/金币片高清试看）。",
-      "highlights": [
-        "完整保留毛玻璃 x5_webview_single 大轮播搜索栏、详情 Hero 卡片与竖屏滑动 Vlog 播放器",
-        "彻底修复全站 HLS 视频播放（真实 file:// 本地 cache_play.m3u8 + 过期自动重拉 + 多线路切换）",
-        "免费片直接多线路播放，VIP/金币片自动开放 play_links 高清试看多线路播放",
-        "单文件本地优先闭包（hiker://files/tiankong/糖心Vlog/main.js），零 GitHub 运行期依赖"
-      ],
       "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/txvlog/assets/v1/logo.png",
-      "promotedFrom": "1.0.0-test.2"
+      "desc": "保留现有界面，点击刷新播放地址，免费影片支持 HEVC 地址回退和播放器内多线路切换。待真机验证。",
+      "highlights": [
+        "沿用现有首页、详情、竖屏 Vlog 与剧集布局",
+        "单线直连，多线优先所选线路，短剧免费集点击时取址",
+        "仅使用服务端返回的可用地址，实际播放待真机验证"
+      ],
+      "promotedFrom": "1.0.1-test.2"
     },
     {
       "channel": "test",

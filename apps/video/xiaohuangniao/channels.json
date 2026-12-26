@@ -3,8 +3,30 @@
   "id": "xiaohuangniao",
   "name": "小黄鸟",
   "versionPolicy": "tiankong-two-channel-v1",
-  "updatedAt": "2026-12-26 17:10",
+  "updatedAt": "2026-12-26",
   "channels": [
+    {
+      "channel": "stable",
+      "label": "正式版",
+      "id": "xiaohuangniao",
+      "name": "小黄鸟",
+      "version": "1.0.0",
+      "build": 10002,
+      "displayVersion": "正式版 1.0.0",
+      "path": "apps/video/xiaohuangniao/xiaohuangniao_local_v100_b10002.txt",
+      "mode": "local",
+      "updatedAt": "2026-12-26",
+      "recommended": true,
+      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/936ab40bb7e1023fc124e5842bb10b3bfeac73f3/apps/video/xiaohuangniao/assets/logo.png",
+      "desc": "小黄鸟（xiaohuangniao.me）。复刻原站金黄暖橙推文流排版，内置官方 128×128 小黄鸟图标，覆盖热门黄推、抖推短视频、92+ 安全封面分类、博主主页、多清晰度 MP4/HLS 直连播放、高清图集、推文/用户双维搜索与分离收藏。",
+      "highlights": [
+        "复刻原站金黄暖橙品牌 UI 与推文流卡片排版（作者栏 + 正文 + 大图封面 + 直连播放/互动栏），嵌入官方 128×128 小黄鸟图标与 11 枚定制 PNG 图标",
+        "完整 9 页功能：热门黄推/长片/抖推/最新四流首页、抖推视频筛选、92+ 可视化封面分类、标签合集、博主主页、多清晰度/图集详情页、推文/博主双维搜索、四栏分离片库与网络诊断",
+        "自动过滤置顶推广广告与不安全内容，支持最高码率 MP4 与 HLS m3u8 偏好切换，内置 withStatusCode 状态码诊断",
+        "支持原站推文流 / 双列大图 / 左图右文三种排版自由切换，保留自定义域名与一键测速诊断"
+      ],
+      "promotedFrom": "1.0.0-test.1"
+    },
     {
       "name": "小黄鸟",
       "path": "apps/video/xiaohuangniao/xiaohuangniao_local_test_v1_0_0_test_1_b10001.txt",
@@ -19,7 +41,7 @@
       "baseVersion": "1.0.0",
       "build": 10001,
       "displayVersion": "测试版 1.0.0-test.1",
-      "recommended": true,
+      "recommended": false,
       "highlights": [
         "复刻原站金黄暖橙品牌 UI 与推文流卡片排版（作者栏 + 正文 + 大图封面 + 直连播放/互动栏），嵌入官方 128×128 小黄鸟图标与 11 枚定制 PNG 图标",
         "完整 9 页功能：热门黄推/长片/抖推/最新四流首页、抖推视频筛选、92+ 可视化封面分类、标签合集、博主主页、多清晰度/图集详情页、推文/博主双维搜索、四栏分离片库与网络诊断",

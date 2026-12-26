@@ -3,8 +3,30 @@
   "id": "xfuliji",
   "name": "X福利姬",
   "versionPolicy": "tiankong-two-channel-v1",
-  "updatedAt": "2026-12-26 22:36",
+  "updatedAt": "2026-12-26",
   "channels": [
+    {
+      "channel": "stable",
+      "label": "正式版",
+      "id": "xfuliji",
+      "name": "X福利姬",
+      "version": "1.0.0",
+      "build": 10004,
+      "displayVersion": "正式版 1.0.0",
+      "path": "apps/video/xfuliji/xfuliji_local_v100_b10004.txt",
+      "mode": "local",
+      "updatedAt": "2026-12-26",
+      "recommended": true,
+      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/xfuliji/assets/logo.png",
+      "desc": "X福利姬（xfuliji.org）。还原原站清爽浅色 X/Twitter 图文视频信息流，默认自动锁定最高画质播放（免手动选分辨率且保留独立音轨），支持热门内容、最新更新、热门用户、热门收藏夹与账号主页翻页。",
+      "highlights": [
+        "重绘 180×180 高辨识度品牌图标并切换图标地址为 main 分支浮动链接（后续优化图标免改地址）",
+        "默认自动最高画质播放：自动解析 Twitter 主 m3u8 清单，按分辨率像素与码率锁定最高清晰度（横屏 1280x720 / 竖屏 720x960）",
+        "保留独立音轨不静音：生成仅含单条最高清晰度的本地播放清单（保留对应 audio-128000 音轨绝对地址），跳过海阔分辨率弹窗",
+        "兼容混流 HLS 与 MP4，解析失败时自动平滑回退主清单保证可播"
+      ],
+      "promotedFrom": "1.0.0-test.3"
+    },
     {
       "name": "X福利姬",
       "path": "apps/video/xfuliji/xfuliji_local_test_v1_0_0_test_2_b10002.txt",
@@ -19,7 +41,7 @@
       "baseVersion": "1.0.0",
       "build": 10003,
       "displayVersion": "测试版 1.0.0-test.3",
-      "recommended": true,
+      "recommended": false,
       "highlights": [
         "重绘 180×180 高辨识度品牌图标并切换图标地址为 main 分支浮动链接（后续优化图标免改地址）",
         "默认自动最高画质播放：自动解析 Twitter 主 m3u8 清单，按分辨率像素与码率锁定最高清晰度（横屏 1280x720 / 竖屏 720x960）",

@@ -3,8 +3,28 @@
   "id": "youzidj",
   "name": "柚子短剧",
   "versionPolicy": "tiankong-two-channel-v1",
-  "updatedAt": "2026-12-26 21:33",
+  "updatedAt": "2026-12-26",
   "channels": [
+    {
+      "channel": "stable",
+      "label": "正式版",
+      "id": "youzidj",
+      "name": "柚子短剧",
+      "version": "1.0.0",
+      "build": 10007,
+      "displayVersion": "正式版 1.0.0",
+      "path": "apps/video/youzidj/youzidj_local_v100_b10007.txt",
+      "mode": "local",
+      "updatedAt": "2026-12-26",
+      "recommended": true,
+      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/c61fbeef70f761db4ade2f3a2b3fcea2846c94e2/apps/video/youzidj/assets/logo.png",
+      "desc": "柚子短剧 · 18+。恢复全部频道、分类及关键词搜索，保留完整集名、工作室和短评。",
+      "highlights": [
+        "恢复校园分类和 AI 换脸频道",
+        "取消标题、集名、工作室和搜索词过滤"
+      ],
+      "promotedFrom": "1.0.0-test.6"
+    },
     {
       "name": "柚子短剧",
       "path": "apps/video/youzidj/youzidj_local_v100_test6.txt",
@@ -19,7 +39,7 @@
       "baseVersion": "1.0.0",
       "build": 10006,
       "displayVersion": "测试版 1.0.0-test.6",
-      "recommended": true,
+      "recommended": false,
       "highlights": [
         "恢复校园分类和 AI 换脸频道",
         "取消标题、集名、工作室和搜索词过滤"

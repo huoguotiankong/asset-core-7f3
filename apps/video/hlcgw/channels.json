@@ -3,8 +3,30 @@
   "id": "hlcgw",
   "name": "黑料吃瓜网",
   "versionPolicy": "tiankong-two-channel-v1",
-  "updatedAt": "2026-12-26 09:54",
+  "updatedAt": "2026-12-26",
   "channels": [
+    {
+      "channel": "stable",
+      "label": "正式版",
+      "id": "hlcgw",
+      "name": "黑料吃瓜网",
+      "version": "1.0.0",
+      "build": 10002,
+      "displayVersion": "正式版 1.0.0",
+      "path": "apps/video/hlcgw/hlcgw_local_v100_b10002.txt",
+      "mode": "local",
+      "updatedAt": "2026-12-26",
+      "recommended": true,
+      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/ab44b9d59dcaafd6553a009cf155885db84afa1f/apps/video/hlcgw/assets/logo.png",
+      "desc": "黑料吃瓜网（hlcgw.com）。绯红西瓜主题 UI，内置 AES-128-CBC 图片自动解密与二段 P.A.C.K.E.R. + Base64 data-config 高清 HLS 直连播放，支持全屏 pics:// 图集浏览、12 个安全分类与关键词搜索。",
+      "highlights": [
+        "内置原生 AES-128-CBC 图片解密回调（自动跳过明文图、兼容 pics:// 全屏图集浏览），同时兼容首页 z-image-loader-url 与搜索/分类页 loadBannerDirect 封面",
+        "支持二段 P.A.C.K.E.R. 解包 /player.php?enc=... 并解码 Base64 data-config，点击直接起播高清 HLS（零弹窗选画质）",
+        "内置 13 个精选频道、12 个安全分类、标签筛选、搜索历史、热门搜索、收藏/想看/历史与相邻文章跳转",
+        "严格屏蔽乱伦、学生黑料、偷拍、猎奇重口与广告分类，并全量执行安全词过滤"
+      ],
+      "promotedFrom": "1.0.0-test.1"
+    },
     {
       "name": "黑料吃瓜网",
       "path": "apps/video/hlcgw/hlcgw_local_test_v1_0_0_test_1_b10001.txt",
@@ -19,7 +41,7 @@
       "baseVersion": "1.0.0",
       "build": 10001,
       "displayVersion": "测试版 1.0.0-test.1",
-      "recommended": true,
+      "recommended": false,
       "highlights": [
         "内置原生 AES-128-CBC 图片解密回调（自动跳过明文图、兼容 pics:// 全屏图集浏览），同时兼容首页 z-image-loader-url 与搜索/分类页 loadBannerDirect 封面",
         "支持二段 P.A.C.K.E.R. 解包 /player.php?enc=... 并解码 Base64 data-config，点击直接起播高清 HLS（零弹窗选画质）",

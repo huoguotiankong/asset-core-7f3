@@ -3,8 +3,30 @@
   "id": "cospie",
   "name": "Cospie",
   "versionPolicy": "tiankong-two-channel-v1",
-  "updatedAt": "2026-12-26 22:36",
+  "updatedAt": "2026-12-26",
   "channels": [
+    {
+      "channel": "stable",
+      "label": "正式版",
+      "id": "cospie",
+      "name": "Cospie",
+      "version": "1.0.0",
+      "build": 10003,
+      "displayVersion": "正式版 1.0.0",
+      "path": "apps/video/cospie/cospie_local_v100_b10003.txt",
+      "mode": "local",
+      "updatedAt": "2026-12-26",
+      "recommended": true,
+      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/cospie/assets/logo.png",
+      "desc": "Cospie · 高画质 Cosplay 合集。莓粉主题 UI，自动携带 age_ok=1 年龄确认 Cookie，支持 14 个精选分类、160+ 分类与热门 Coser 目录、关键词/ID 直达搜索、相关推荐与内置 video:// 嗅探播放（附 web:// 过验证入口）。",
+      "highlights": [
+        "重绘 180×180 高辨识度品牌图标并切换图标地址为 main 分支浮动链接（后续优化图标免改地址）",
+        "延续原站莓粉主题 #B6228B / #F51772 / #FFF1F5，内置 12 枚本地 PNG 图标并磁盘缓存为 file:// URI",
+        "支持 14 个精选分类、4 档排序、162 个分类 / 30 个标签 / 30 位热门 Coser 全目录与本地筛选",
+        "支持关键词与视频 ID 直达搜索、/api/related 相关推荐、收藏/想看/历史与双列/三列布局切换"
+      ],
+      "promotedFrom": "1.0.0-test.2"
+    },
     {
       "name": "Cospie",
       "path": "apps/video/cospie/cospie_local_test_v1_0_0_test_1_b10001.txt",
@@ -19,7 +41,7 @@
       "baseVersion": "1.0.0",
       "build": 10002,
       "displayVersion": "测试版 1.0.0-test.2",
-      "recommended": true,
+      "recommended": false,
       "highlights": [
         "重绘 180×180 高辨识度品牌图标并切换图标地址为 main 分支浮动链接（后续优化图标免改地址）",
         "延续原站莓粉主题 #B6228B / #F51772 / #FFF1F5，内置 12 枚本地 PNG 图标并磁盘缓存为 file:// URI",

@@ -3,8 +3,30 @@
   "id": "avbebe",
   "name": "Avbebe",
   "versionPolicy": "tiankong-two-channel-v1",
-  "updatedAt": "2026-12-26 22:36",
+  "updatedAt": "2026-12-26",
   "channels": [
+    {
+      "channel": "stable",
+      "label": "正式版",
+      "id": "avbebe",
+      "name": "Avbebe",
+      "version": "1.0.0",
+      "build": 10004,
+      "displayVersion": "正式版 1.0.0",
+      "path": "apps/video/avbebe/avbebe_local_v100_b10004.txt",
+      "mode": "local",
+      "updatedAt": "2026-12-26",
+      "recommended": true,
+      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/avbebe/assets/logo.png",
+      "desc": "Avbebe · 动漫与高清影院（avbebe.com）。修复多集动漫详情页仅显示单集问题，全面支持全部 4 种多集结构（AI剧 data-series、FV Player 多集选项卡、JNews 同系列轮播与 Elementor 同系列轮播）。",
+      "highlights": [
+        "重绘 180×180 高辨识度品牌图标并切换图标地址为 main 分支浮动链接（后续优化图标免改地址）",
+        "新增识别单帖多集 FV Player 选项卡（fv_flowplayer_tabs），完整保留「第一集 · 7:41」等分集名称与时长（如 357969 / 233326 / 196815）",
+        "新增识别跨帖同系列动漫：优先解析 JNews「全部集數&漫畫」轮播（jeg_carousel_post，如 231817 完整 6 卷），并支持 Elementor 循环轮播（e-loop-item，自动过滤 >40 条的厂商大全）",
+        "支持 aria-label 兜底标题与智能精简集数标签（如「第1巻」–「● 第6巻」），点击任意集数直接播放高清直连 HLS"
+      ],
+      "promotedFrom": "1.0.0-test.3"
+    },
     {
       "name": "Avbebe",
       "path": "apps/video/avbebe/avbebe_local_test_v1_0_0_test_2_b10002.txt",
@@ -19,7 +41,7 @@
       "baseVersion": "1.0.0",
       "build": 10003,
       "displayVersion": "测试版 1.0.0-test.3",
-      "recommended": true,
+      "recommended": false,
       "highlights": [
         "重绘 180×180 高辨识度品牌图标并切换图标地址为 main 分支浮动链接（后续优化图标免改地址）",
         "新增识别单帖多集 FV Player 选项卡（fv_flowplayer_tabs），完整保留「第一集 · 7:41」等分集名称与时长（如 357969 / 233326 / 196815）",

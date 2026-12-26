@@ -3,32 +3,29 @@
   "id": "pornhub",
   "name": "Pornhub",
   "versionPolicy": "tiankong-two-channel-v1",
-  "updatedAt": "2026-12-22 22:52",
+  "updatedAt": "2026-12-26",
   "channels": [
     {
       "channel": "stable",
       "label": "正式版",
       "id": "pornhub",
       "name": "Pornhub",
-      "version": "0.1.0",
-      "build": 10108,
-      "displayVersion": "Stable 0.1.0 · Build 10108",
-      "path": "apps/video/pornhub/pornhub_remote_stable_v2_b10108.txt",
-      "mode": "remote",
-      "updatedAt": "2026-08-23",
+      "version": "1.0.0",
+      "build": 10404,
+      "displayVersion": "正式版 1.0.0",
+      "path": "apps/video/pornhub/pornhub_local_v100_b10404.txt",
+      "mode": "local",
+      "updatedAt": "2026-12-26",
       "recommended": true,
-      "desc": "Stable 0.1.0 / Build10108 继续冻结；作为当前日用与 V2 回归基线。",
+      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/pornhub/assets/v1/logo.png",
+      "desc": "单文件 Local-First 测试版 1.0.0-test.3 (Build 10403)：重构官方登录系统（X5 容器自动捕获 Cookie + 内置浏览器 + 手动 Cookie 三重登录，耐受 Cookie 轮换并自动识别用户名）；修复详情页「评论 (,)」、过滤 SEO 模板文案、移除技术术语；修复创作者主页头像与文字重叠并升级 icon_small_4 四图标工具栏；补齐复制专用 PNG 图标（共 10 枚），全站统一 web://。",
       "highlights": [
-        "首页账号推荐与紧凑图标工作区",
-        "搜索 / 分类 / 创作者原生页面",
-        "评论只读与创作者真实头像",
-        "影片 / 创作者 / 片单本地收藏",
-        "Pornhub 在线收藏与订阅入口",
-        "HLS 多画质播放",
-        "Shorts /shorties 适配",
-        "片单 chunk 分页适配"
+        "重构官方登录：X5 容器自动捕获 Cookie + web:// 浏览器登录 + 手动 Cookie 兜底，Cookie 轮换不掉线",
+        "修复详情页异常：杜绝「评论 (,)」、过滤 SEO 模板废话、精简播放按钮文案、选项卡改 flex_button 高亮",
+        "修复创作者主页：头部改为短文案不再与头像重叠，操作栏升级 icon_small_4，创作者类型中文化",
+        "新增复制专用 PNG 图标（共 10 枚），扩充拉丁实体解码，全站 x5:// 统一替换 web://"
       ],
-      "icon": "https://cdn.jsdelivr.net/gh/huoguotiankong/asset-core-7f3@main/apps/video/pornhub/assets/icon.svg?v=2026082355"
+      "promotedFrom": "1.0.0-test.3"
     },
     {
       "channel": "test",

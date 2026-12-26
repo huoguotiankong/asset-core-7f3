@@ -3,8 +3,29 @@
   "id": "javday",
   "name": "JAVDAY",
   "versionPolicy": "tiankong-two-channel-v1",
-  "updatedAt": "2026-12-24 18:55",
+  "updatedAt": "2026-12-26",
   "channels": [
+    {
+      "channel": "stable",
+      "label": "正式版",
+      "id": "javday",
+      "name": "JAVDAY",
+      "version": "1.0.0",
+      "build": 10005,
+      "displayVersion": "正式版 1.0.0",
+      "path": "apps/video/javday/javday_local_v100_b10005.txt",
+      "mode": "local",
+      "updatedAt": "2026-12-26",
+      "recommended": true,
+      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/d76be9312994ba2e4774090b1ca09dbb8629a7fe/apps/video/javday/assets/logo.png",
+      "desc": "JAVDAY · 去除年龄验证提示，打开直进首页与搜索；完整保留原站分集标题、小数集号、番外与原生点播。",
+      "highlights": [
+        "彻底移除每次进入重复弹出的年龄验证页与 accept 门禁",
+        "保留 1.0.0-test.1/2/3 摘要，支持无损覆盖升级",
+        "保留原站分集标题和顺序，支持小数集及番外"
+      ],
+      "promotedFrom": "1.0.0-test.4"
+    },
     {
       "name": "JAVDAY",
       "path": "apps/video/javday/javday_local_test_v1_0_0_test_4_b10004.txt",
@@ -19,7 +40,7 @@
       "baseVersion": "1.0.0-test.3",
       "build": 10004,
       "displayVersion": "测试版 1.0.0-test.4",
-      "recommended": true,
+      "recommended": false,
       "highlights": [
         "彻底移除每次进入重复弹出的年龄验证页与 accept 门禁",
         "保留 1.0.0-test.1/2/3 摘要，支持无损覆盖升级",

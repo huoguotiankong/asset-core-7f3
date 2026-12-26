@@ -3,8 +3,30 @@
   "id": "niuc",
   "name": "牛C网",
   "versionPolicy": "tiankong-two-channel-v1",
-  "updatedAt": "2026-12-26 20:50",
+  "updatedAt": "2026-12-26",
   "channels": [
+    {
+      "channel": "stable",
+      "label": "正式版",
+      "id": "niuc",
+      "name": "牛C网",
+      "version": "1.0.0",
+      "build": 10003,
+      "displayVersion": "正式版 1.0.0",
+      "path": "apps/video/niuc/niuc_local_v100_b10003.txt",
+      "mode": "local",
+      "updatedAt": "2026-12-26",
+      "recommended": true,
+      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/8a1ca6b58da1dace75045ea61f370e141c382069/apps/video/niuc/assets/logo.png",
+      "desc": "牛C网 · 18+。PikPak 直连 PikPak 小程序播放，磁力链接一键调用 PikPak / 115 / 迅雷 / 光鸭云盘 小程序，覆盖 11 大分类与分页搜索。",
+      "highlights": [
+        "修复二级详情页直接报 ArticleListModel IllegalArgumentException：移除 hiker://page/detail 的保留参数 ?url=，改为传递数字资源编号 ?id=<id>",
+        "修复分类页 / 搜索页标题显示为 thumbnail：先剥离超长 SVG base64 占位图再解析卡片，放宽截断并提取 cat-float 分类标签，禁止回退 thumbnail alt",
+        "同步移除光鸭云盘调用链接中的冗余 &url= 参数，并兼容旧版 test.1 已保存的收藏/稍看/历史记录",
+        "保留 PikPak 直连、磁力四大云盘一键调用、长按菜单、默认播放器设置与站点诊断"
+      ],
+      "promotedFrom": "1.0.0-test.2"
+    },
     {
       "name": "牛C网",
       "path": "apps/video/niuc/niuc_local_v100_test2.txt",
@@ -19,7 +41,7 @@
       "baseVersion": "1.0.0",
       "build": 10002,
       "displayVersion": "测试版 1.0.0-test.2",
-      "recommended": true,
+      "recommended": false,
       "highlights": [
         "修复二级详情页直接报 ArticleListModel IllegalArgumentException：移除 hiker://page/detail 的保留参数 ?url=，改为传递数字资源编号 ?id=<id>",
         "修复分类页 / 搜索页标题显示为 thumbnail：先剥离超长 SVG base64 占位图再解析卡片，放宽截断并提取 cat-float 分类标签，禁止回退 thumbnail alt",

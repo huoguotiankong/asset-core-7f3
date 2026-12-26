@@ -3,8 +3,30 @@
   "id": "guru",
   "name": "Guru",
   "versionPolicy": "tiankong-two-channel-v1",
-  "updatedAt": "2026-12-26 22:36",
+  "updatedAt": "2026-12-26",
   "channels": [
+    {
+      "channel": "stable",
+      "label": "正式版",
+      "id": "guru",
+      "name": "Guru",
+      "version": "1.0.0",
+      "build": 10005,
+      "displayVersion": "正式版 1.0.0",
+      "path": "apps/video/guru/guru_local_v100_b10005.txt",
+      "mode": "local",
+      "updatedAt": "2026-12-26",
+      "recommended": true,
+      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/guru/assets/logo.png",
+      "desc": "Guru · 汉化高清影院（jav.guru）。优化全线路播放：自动直连最高画质（零弹窗选画质/选线路），STREAM SB 1080p 优先，新增 VI（vidara 1080p）、JK（maxstream 720p）、VO（VOE 2026 解码保留音轨）直连 HLS，并修复 LU 内联 Chrome UA。",
+      "highlights": [
+        "重绘 180×180 高辨识度品牌图标并切换图标地址为 main 分支浮动链接（后续优化图标免改地址）",
+        "自动播放改为直接返回单条带内联请求头的直连播放地址（url;{Referer@&&Origin@&&User-Agent@}#isVideo=true#），不再弹出手动选线路/选画质对话框",
+        "自动解析 master.m3u8 并选择最高 RESOLUTION/BANDWIDTH 分辨率（SB/VI 直连 1080p），检测到独立 TYPE=AUDIO 音轨时保留 master 避免无声",
+        "调整为 STREAM SB 优先，并补齐 STREAM VI（vidara.to POST /api/stream 1080p）、STREAM JK（maxstream.org 720p）、STREAM VO（VOE 2026 JSON 解码）与 STREAM LU（720p 内联 UA）全部 5 条直连线路"
+      ],
+      "promotedFrom": "1.0.0-test.4"
+    },
     {
       "name": "Guru",
       "path": "apps/video/guru/guru_local_test_v1_0_0_test_3_b10003.txt",
@@ -19,7 +41,7 @@
       "baseVersion": "1.0.0",
       "build": 10004,
       "displayVersion": "测试版 1.0.0-test.4",
-      "recommended": true,
+      "recommended": false,
       "highlights": [
         "重绘 180×180 高辨识度品牌图标并切换图标地址为 main 分支浮动链接（后续优化图标免改地址）",
         "自动播放改为直接返回单条带内联请求头的直连播放地址（url;{Referer@&&Origin@&&User-Agent@}#isVideo=true#），不再弹出手动选线路/选画质对话框",

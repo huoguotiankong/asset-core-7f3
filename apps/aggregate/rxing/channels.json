@@ -3,8 +3,30 @@
   "id": "rxing",
   "name": "R星精选",
   "versionPolicy": "tiankong-two-channel-v1",
-  "updatedAt": "2026-12-26 22:36",
+  "updatedAt": "2026-12-26",
   "channels": [
+    {
+      "channel": "stable",
+      "label": "正式版",
+      "id": "rxing",
+      "name": "R星精选",
+      "version": "1.0.0",
+      "build": 10006,
+      "displayVersion": "正式版 1.0.0",
+      "path": "apps/aggregate/rxing/rxing_local_v100_b10006.txt",
+      "mode": "local",
+      "updatedAt": "2026-12-26",
+      "recommended": true,
+      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/aggregate/rxing/assets/logo.png",
+      "desc": "R星精选 · 18+。修复视频/漫画/小说「查看更多」、演员主页与搜索二级页无法下拉翻页的问题（自动注入 page=fypage），并为视频专题新增排序切换。",
+      "highlights": [
+        "重绘 180×180 高辨识度品牌图标并切换图标地址为 main 分支浮动链接（后续优化图标免改地址）",
+        "修复视频/漫画/小说专题查看更多、每天更新、演员主页与聚合搜索无法翻页的问题（补齐 page=fypage）",
+        "视频专题查看更多新增「最新 / 最多浏览 / 最多收藏」排序切换，翻页只追加卡片不重复顶栏",
+        "保留原版玫瑰粉 UI、23 枚本地高清图标、简介修复、视频详情与收藏、抖阴短视频默认直播"
+      ],
+      "promotedFrom": "1.0.0-test.5"
+    },
     {
       "name": "R星精选",
       "path": "apps/aggregate/rxing/rxing_local_test_v1_0_0_test_4_b10004.txt",
@@ -19,7 +41,7 @@
       "baseVersion": "1.0.0-test.3",
       "build": 10005,
       "displayVersion": "测试版 1.0.0-test.5",
-      "recommended": true,
+      "recommended": false,
       "highlights": [
         "重绘 180×180 高辨识度品牌图标并切换图标地址为 main 分支浮动链接（后续优化图标免改地址）",
         "修复视频/漫画/小说专题查看更多、每天更新、演员主页与聚合搜索无法翻页的问题（补齐 page=fypage）",

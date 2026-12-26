@@ -3,8 +3,29 @@
   "id": "aisxp",
   "name": "AI小视频",
   "versionPolicy": "tiankong-two-channel-v1",
-  "updatedAt": "2026-12-26 22:02",
+  "updatedAt": "2026-12-26",
   "channels": [
+    {
+      "channel": "stable",
+      "label": "正式版",
+      "id": "aisxp",
+      "name": "AI小视频",
+      "version": "1.0.0",
+      "build": 10003,
+      "displayVersion": "正式版 1.0.0",
+      "path": "apps/video/aisxp/aisxp_local_v100_b10003.txt",
+      "mode": "local",
+      "updatedAt": "2026-12-26",
+      "recommended": true,
+      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/a1c435cd7abeb343f1c51a62a93343da16b01cb1/apps/video/aisxp/assets/logo.png",
+      "desc": "AI小视频 · 18+。专注 AI 成人短剧与漫剧，原生 HLS 双线直连极速播放、完整多集选集续播与官方镜像容灾。",
+      "highlights": [
+        "修复 180×180 品牌 logo.png 的 PNG Chunk CRC32 编码错误，规则仓库与本地缓存图标正常显示",
+        "升级 BUILD 10002 自动刷新本地图标缓存，并补齐完整 PNG Chunk/CRC32/IDAT 解压单测",
+        "保留精选首页、AI成人短剧、AI成人漫剧、热播总榜、动态 Worker 池签名解析与原生 HLS 双线直连播放"
+      ],
+      "promotedFrom": "1.0.0-test.2"
+    },
     {
       "name": "AI小视频",
       "path": "apps/video/aisxp/aisxp_local_v100_test2.txt",
@@ -19,7 +40,7 @@
       "baseVersion": "1.0.0",
       "build": 10002,
       "displayVersion": "测试版 1.0.0-test.2",
-      "recommended": true,
+      "recommended": false,
       "highlights": [
         "修复 180×180 品牌 logo.png 的 PNG Chunk CRC32 编码错误，规则仓库与本地缓存图标正常显示",
         "升级 BUILD 10002 自动刷新本地图标缓存，并补齐完整 PNG Chunk/CRC32/IDAT 解压单测",

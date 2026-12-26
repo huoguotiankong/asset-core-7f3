@@ -3,29 +3,29 @@
   "id": "javbus",
   "name": "JavBus",
   "versionPolicy": "tiankong-two-channel-v1",
-  "updatedAt": "2026-12-15 00:08",
+  "updatedAt": "2026-12-26",
   "channels": [
     {
       "channel": "stable",
       "label": "正式版",
       "id": "javbus",
       "name": "JavBus",
-      "version": "2.0.0",
-      "build": 20005,
-      "displayVersion": "Stable 2.0.0 · Remote",
-      "path": "apps/video/javbus/javbus_remote_v2_b20005.txt",
-      "mode": "remote",
-      "updatedAt": "2026-08-23",
+      "version": "3.0.0",
+      "build": 30002,
+      "displayVersion": "正式版 3.0.0",
+      "path": "apps/video/javbus/javbus_local_v300_b30002.txt",
+      "mode": "local",
+      "updatedAt": "2026-12-26",
       "recommended": true,
-      "desc": "首个本项目自有远程正式版：重写版完整功能 + 域名失效自动切换",
+      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/javbus/assets/v3/logo.png",
+      "desc": "V3.0.0-test.1 架构重构版（Crimson-Obsidian UI + 10枚本地PNG图标 + 自动年龄门禁Cookie/域名容灾 + 8组多标签组合筛选 + 共享JAV聚合播放引擎 + 长按磁链6路云盘直连 + 自定义搜索），保留历史收藏与2.1.0-test.1升级摘要。",
       "highlights": [
-        "域名失败自动切换并记住最后成功域名",
-        "alpha3 磁力主链已有实机成功记录",
-        "预览使用原图，第三方播放紧凑三列",
-        "磁力长按：迅雷 / PikPak / 123云盘 / 光鸭云盘",
-        "本轮 Local-First 只在 Test 验证，Stable 不变"
+        "自动年龄 Cookie + 多域名容灾切换，有码/无码与8组多选筛选全量正常加载",
+        "集成共享「JAV 聚合播放引擎」（10源），含内置兜底方案",
+        "磁力列表支持字幕/高清/4K筛选，长按直连 115 / 迅雷 / PikPak / 光鸭 / 123云盘 / 复制",
+        "完整「自定义搜索」管理器，详/搜/播三页同步渲染"
       ],
-      "icon": "https://www.javbus.com/favicon.ico"
+      "promotedFrom": "3.0.0-test.1"
     },
     {
       "channel": "test",

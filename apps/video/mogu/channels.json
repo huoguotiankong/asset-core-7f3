@@ -3,8 +3,30 @@
   "id": "mogu",
   "name": "蘑菇视频",
   "versionPolicy": "tiankong-two-channel-v1",
-  "updatedAt": "2026-12-26 11:33",
+  "updatedAt": "2026-12-26",
   "channels": [
+    {
+      "channel": "stable",
+      "label": "正式版",
+      "id": "mogu",
+      "name": "蘑菇视频",
+      "version": "1.0.0",
+      "build": 10003,
+      "displayVersion": "正式版 1.0.0",
+      "path": "apps/video/mogu/mogu_local_v100_b10003.txt",
+      "mode": "local",
+      "updatedAt": "2026-12-26",
+      "recommended": true,
+      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/50ffeb2af9343dd8a42b3de90334fa978f79d5b6/apps/video/mogu/assets/logo.png",
+      "desc": "蘑菇视频。内置 AliDNS 自动追踪最新接口域名、原生 AES-128-CBC（MD5 文件名密钥）封面与头像自动解密、首页精选大横幅、全站热播榜/热议榜与 3 档排序，短视频点击直接播放，长视频直连高清 HLS。",
+      "highlights": [
+        "修复所有封面/头像不显示的 URL 双拼 Bug（改为 $().image(...) 空接收器，杜绝双倍 URL），解密模式升级为 AES/CBC/NoPadding + 手动 PKCS7 校验",
+        "升级首页视觉：官方精选首条展示全宽 Hero 大横幅，5 宫格快捷入口新增「热播榜 / 热议榜」，短视频副标题补充博主名且保持点击直接播放",
+        "分类与首页均升级 3 档排序（最新更新 / 最多观看 / 热议最多），详情页新增 pics:// 封面大图预览并过滤空标签",
+        "保留 AliDNS 自动追踪域名、严格安全过滤与零原始 HTML 泄漏规范"
+      ],
+      "promotedFrom": "1.0.0-test.2"
+    },
     {
       "name": "蘑菇视频",
       "path": "apps/video/mogu/mogu_local_test_v1_0_0_test_2_b10002.txt",
@@ -19,7 +41,7 @@
       "baseVersion": "1.0.0",
       "build": 10002,
       "displayVersion": "测试版 1.0.0-test.2",
-      "recommended": true,
+      "recommended": false,
       "highlights": [
         "修复所有封面/头像不显示的 URL 双拼 Bug（改为 $().image(...) 空接收器，杜绝双倍 URL），解密模式升级为 AES/CBC/NoPadding + 手动 PKCS7 校验",
         "升级首页视觉：官方精选首条展示全宽 Hero 大横幅，5 宫格快捷入口新增「热播榜 / 热议榜」，短视频副标题补充博主名且保持点击直接播放",

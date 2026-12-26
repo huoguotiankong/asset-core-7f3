@@ -3,8 +3,30 @@
   "id": "cableav",
   "name": "CableAV",
   "versionPolicy": "tiankong-two-channel-v1",
-  "updatedAt": "2026-12-26 22:36",
+  "updatedAt": "2026-12-26",
   "channels": [
+    {
+      "channel": "stable",
+      "label": "正式版",
+      "id": "cableav",
+      "name": "CableAV",
+      "version": "1.0.0",
+      "build": 10004,
+      "displayVersion": "正式版 1.0.0",
+      "path": "apps/video/cableav/cableav_local_v100_b10004.txt",
+      "mode": "local",
+      "updatedAt": "2026-12-26",
+      "recommended": true,
+      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/cableav/assets/logo.png",
+      "desc": "CableAV（cableav.video）。黑金琥珀精美 UI，新增独立作者收藏功能（与影片收藏分开管理），覆盖八大频道、动态片商子分类、3500+ 女优名录与高清 HLS 直连。",
+      "highlights": [
+        "重绘 180×180 高辨识度品牌图标并切换图标地址为 main 分支浮动链接（后续优化图标免改地址）",
+        "新增独立「收藏作者」功能：支持在女优主页、片商/作者子分类页及影片详情页一键收藏，使用独立存储 cav_favActor",
+        "「我的片库」拆分为四个清晰标签：收藏影片 / 收藏作者 / 稍后再看 / 浏览历史，独立浏览与清空互不影响",
+        "收藏作者自动保留封面/头像、类型标签（女优主页 / 作者频道）与作品数量，点击直达对应主页"
+      ],
+      "promotedFrom": "1.0.0-test.3"
+    },
     {
       "name": "CableAV",
       "path": "apps/video/cableav/cableav_local_test_v1_0_0_test_2_b10002.txt",
@@ -19,7 +41,7 @@
       "baseVersion": "1.0.0",
       "build": 10003,
       "displayVersion": "测试版 1.0.0-test.3",
-      "recommended": true,
+      "recommended": false,
       "highlights": [
         "重绘 180×180 高辨识度品牌图标并切换图标地址为 main 分支浮动链接（后续优化图标免改地址）",
         "新增独立「收藏作者」功能：支持在女优主页、片商/作者子分类页及影片详情页一键收藏，使用独立存储 cav_favActor",

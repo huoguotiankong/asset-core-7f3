@@ -3,30 +3,28 @@
   "id": "myav",
   "name": "MyAv",
   "versionPolicy": "tiankong-two-channel-v1",
-  "updatedAt": "2026-12-15 23:47",
+  "updatedAt": "2026-12-26",
   "channels": [
     {
       "channel": "stable",
       "label": "正式版",
       "id": "myav",
       "name": "MyAv",
-      "version": "0.1.0",
-      "build": 10112,
-      "displayVersion": "Stable 0.1.0 · Build 10112",
-      "path": "apps/video/myav/myav_remote_stable_v1_b10112.txt",
-      "mode": "remote",
-      "updatedAt": "2026-08-23",
+      "version": "1.0.0",
+      "build": 20004,
+      "displayVersion": "正式版 1.0.0",
+      "path": "apps/video/myav/myav_local_v100_b20004.txt",
+      "mode": "local",
+      "updatedAt": "2026-12-26",
       "recommended": true,
-      "desc": "首个 MyAv 正式版，由 Test11 晋级；后续增强继续先走 Test，Stable 不变。",
+      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/myav/assets/v1/logo.png",
+      "desc": "修复中文关键词重复编码，首页、全局搜索、历史和站内重搜使用相同关键词。支持直接改词、清空、翻页和加载失败重试。",
       "highlights": [
-        "有码 / 欧美 / 国产 / 无码多频道资料",
-        "高级筛选结果链与完整 Ttype=2 控制链分离",
-        "九类片商 / 演员 / TAG 索引与实体页",
-        "影片收藏与演员收藏独立本地保存及独立排版",
-        "磁力点击复制，长按调用云盘小程序",
-        "MissAV / 123AV / Jable 共享播放 SDK"
+        "修复标题、输入框和搜索历史显示百分号编码",
+        "改词与清空即时生效，重复历史自动合并",
+        "修复中文翻页，欧美和国产区补齐内容、女优、片商搜索"
       ],
-      "icon": "https://thumbsnap.com/i/uc3CZiMx.jpg"
+      "promotedFrom": "1.0.0-test.3"
     },
     {
       "channel": "test",

@@ -3,8 +3,30 @@
   "id": "hiporn",
   "name": "嗨碰",
   "versionPolicy": "tiankong-two-channel-v1",
-  "updatedAt": "2026-12-26 22:36",
+  "updatedAt": "2026-12-26",
   "channels": [
+    {
+      "channel": "stable",
+      "label": "正式版",
+      "id": "hiporn",
+      "name": "嗨碰",
+      "version": "1.0.0",
+      "build": 10003,
+      "displayVersion": "正式版 1.0.0",
+      "path": "apps/video/hiporn/hiporn_local_v100_b10003.txt",
+      "mode": "local",
+      "updatedAt": "2026-12-26",
+      "recommended": true,
+      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/hiporn/assets/logo.png",
+      "desc": "嗨碰（hiporn.net）。烈焰橙红 UI、国产原创/每日热榜/标签多维筛选、搜索筛选（排序/时长/画幅）与实时签名 HLS 直连播放。",
+      "highlights": [
+        "重绘 180×180 高辨识度品牌图标并切换图标地址为 main 分支浮动链接（后续优化图标免改地址）",
+        "烈焰橙红品牌 UI（#DF4723），定制火焰 Logo 与 12 枚本地磁盘缓存 PNG 图标，零原始 HTML 泄漏",
+        "支持首页精选、每日热榜按日期切换（/hot/YYYYMMDD）、标签多维筛选（排序 / 时间 / 画幅）及搜索筛选（排序 / 时长 / 画幅）",
+        "播放时实时重新抓取 window.HIPORN_WATCH.player.url 最新签名 HLS 地址，并自动跳过分页溢出跳转首页"
+      ],
+      "promotedFrom": "1.0.0-test.2"
+    },
     {
       "name": "嗨碰",
       "path": "apps/video/hiporn/hiporn_local_test_v1_0_0_test_1_b10001.txt",
@@ -19,7 +41,7 @@
       "baseVersion": "1.0.0",
       "build": 10002,
       "displayVersion": "测试版 1.0.0-test.2",
-      "recommended": true,
+      "recommended": false,
       "highlights": [
         "重绘 180×180 高辨识度品牌图标并切换图标地址为 main 分支浮动链接（后续优化图标免改地址）",
         "烈焰橙红品牌 UI（#DF4723），定制火焰 Logo 与 12 枚本地磁盘缓存 PNG 图标，零原始 HTML 泄漏",

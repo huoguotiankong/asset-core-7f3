@@ -3,8 +3,29 @@
   "id": "huadu",
   "name": "花都影视",
   "versionPolicy": "tiankong-two-channel-v1",
-  "updatedAt": "2026-12-26 22:11",
+  "updatedAt": "2026-12-26",
   "channels": [
+    {
+      "channel": "stable",
+      "label": "正式版",
+      "id": "huadu",
+      "name": "花都影视",
+      "version": "1.0.0",
+      "build": 10004,
+      "displayVersion": "正式版 1.0.0",
+      "path": "apps/video/huadu/huadu_local_v100_b10004.txt",
+      "mode": "local",
+      "updatedAt": "2026-12-26",
+      "recommended": true,
+      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/a1c435cd7abeb343f1c51a62a93343da16b01cb1/apps/video/huadu/assets/logo.png",
+      "desc": "花都影视 · 18+。动态分类导航、标签库与多线路 HLS 播放。",
+      "highlights": [
+        "同步 12 个分组、165 个子分类及备用导航",
+        "放宽题材关键词限制，保留必要保护",
+        "自动更新分类缓存，详情标签完整显示"
+      ],
+      "promotedFrom": "1.0.0-test.3"
+    },
     {
       "name": "花都影视",
       "path": "apps/video/huadu/huadu_local_v100_test3.txt",
@@ -19,7 +40,7 @@
       "baseVersion": "1.0.0",
       "build": 10003,
       "displayVersion": "测试版 1.0.0-test.3",
-      "recommended": true,
+      "recommended": false,
       "highlights": [
         "同步 12 个分组、165 个子分类及备用导航",
         "放宽题材关键词限制，保留必要保护",

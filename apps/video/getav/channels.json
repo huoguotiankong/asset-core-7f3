@@ -3,8 +3,30 @@
   "id": "getav",
   "name": "GetAV",
   "versionPolicy": "tiankong-two-channel-v1",
-  "updatedAt": "2026-12-26 22:36",
+  "updatedAt": "2026-12-26",
   "channels": [
+    {
+      "channel": "stable",
+      "label": "正式版",
+      "id": "getav",
+      "name": "GetAV",
+      "version": "1.0.0",
+      "build": 10007,
+      "displayVersion": "正式版 1.0.0",
+      "path": "apps/video/getav/getav_local_v100_b10007.txt",
+      "mode": "local",
+      "updatedAt": "2026-12-26",
+      "recommended": true,
+      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/getav/assets/logo.png",
+      "desc": "GetAV · 21+。中文片库、标签封面和本地收藏，优先最高可识别画质。",
+      "highlights": [
+        "重绘 180×180 高辨识度品牌图标并切换图标地址为 main 分支浮动链接（后续优化图标免改地址）",
+        "读取主清单各档画质并保留音轨，新增画质与字幕检测",
+        "加载动态字幕轨，支持本地字幕缓存",
+        "读取异步评论列表，原站兼容性待真机验证"
+      ],
+      "promotedFrom": "1.0.0-test.6"
+    },
     {
       "name": "GetAV",
       "path": "apps/video/getav/getav_local_v100_test5.txt",
@@ -19,7 +41,7 @@
       "baseVersion": "1.0.0",
       "build": 10006,
       "displayVersion": "测试版 1.0.0-test.6",
-      "recommended": true,
+      "recommended": false,
       "highlights": [
         "重绘 180×180 高辨识度品牌图标并切换图标地址为 main 分支浮动链接（后续优化图标免改地址）",
         "读取主清单各档画质并保留音轨，新增画质与字幕检测",

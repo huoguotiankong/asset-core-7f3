@@ -3,8 +3,29 @@
   "id": "rouvod",
   "name": "肉视频",
   "versionPolicy": "tiankong-two-channel-v1",
-  "updatedAt": "2026-12-15 23:47",
+  "updatedAt": "2026-12-26",
   "channels": [
+    {
+      "channel": "stable",
+      "label": "正式版",
+      "id": "rouvod",
+      "name": "肉视频",
+      "version": "1.0.0",
+      "build": 10003,
+      "displayVersion": "正式版 1.0.0",
+      "path": "apps/video/rouvod/rouvod_local_v100_b10003.txt",
+      "mode": "local",
+      "updatedAt": "2026-12-26",
+      "recommended": true,
+      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/d1489833780e6d70803863c0f3009714e2deda2a/apps/video/rouvod/assets/logo.png",
+      "desc": "首次主动确认年满 18 周岁后在本机记住，重新打开无需重复确认。可到设置重置。保留原有收藏、历史与稍后看。",
+      "highlights": [
+        "升级后首次确认一次，首页、详情与搜索共用本机状态",
+        "设置中可单独重置年龄确认",
+        "首次确认前不加载内容"
+      ],
+      "promotedFrom": "1.0.0-test.2"
+    },
     {
       "name": "肉视频",
       "path": "apps/video/rouvod/rouvod_local_test_v1_0_0_test_2_b10002.txt",
@@ -19,7 +40,7 @@
       "baseVersion": "1.0.0",
       "build": 10002,
       "displayVersion": "测试版 1.0.0-test.2 · 记住本机确认",
-      "recommended": true,
+      "recommended": false,
       "highlights": [
         "升级后首次确认一次，首页、详情与搜索共用本机状态",
         "设置中可单独重置年龄确认",

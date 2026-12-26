@@ -3,30 +3,29 @@
   "id": "madou",
   "name": "麻豆传媒",
   "versionPolicy": "tiankong-two-channel-v1",
-  "updatedAt": "2026-12-05 23:42",
+  "updatedAt": "2026-12-26",
   "channels": [
     {
       "channel": "stable",
       "label": "正式版",
       "id": "madou",
       "name": "麻豆传媒",
-      "version": "0.1.0",
-      "build": 10114,
-      "displayVersion": "Stable 0.1.0 · Build 10114",
-      "path": "apps/video/madou/madou_remote_stable_v1_b10114.txt",
-      "mode": "remote",
-      "updatedAt": "2026-08-23",
+      "version": "0.2.0",
+      "build": 10202,
+      "displayVersion": "正式版 0.2.0",
+      "path": "apps/video/madou/madou_local_v020_b10202.txt",
+      "mode": "local",
+      "updatedAt": "2026-12-26",
       "recommended": true,
-      "desc": "首个麻豆传媒正式版，由 Test13 按用户明确要求晋级。标签与相关推荐默认加载，详情使用30分钟结构化缓存；播放保持已验证的直链优先、否则 video:// 网页媒体自动提取；收藏/历史继续使用规则私有文件，Stable Bootstrap 采用 direct immutable loader 避开旧 setItem 饱和状态。",
+      "icon": "https://cdn.jsdelivr.net/gh/huoguotiankong/asset-core-7f3@main/apps/video/madou/assets/icon.svg",
+      "desc": "Tiankong 本地优先迁移测试版：程序代码打包至 hiker://files/tiankong/麻豆传媒/main.js，日常启动不依赖 GitHub，与正式版同名可直接覆盖升级或回退。",
       "highlights": [
-        "标签与相关推荐默认开启",
-        "30分钟结构化详情缓存",
-        "直链优先 + video:// 已验证播放策略",
-        "收藏/历史私有文件存储",
-        "direct immutable Stable loader",
-        "同级分类原页切换"
+        "本地优先零 GitHub 启动",
+        "独立目录 hiker://files/tiankong/麻豆传媒/",
+        "与正式版同名可互相覆盖升级/回退",
+        "保留既有用户数据与设置"
       ],
-      "icon": "https://cdn.jsdelivr.net/gh/huoguotiankong/asset-core-7f3@main/apps/video/madou/assets/icon.svg"
+      "promotedFrom": "0.2.0-test.1"
     },
     {
       "channel": "test",

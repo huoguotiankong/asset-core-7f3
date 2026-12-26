@@ -3,8 +3,30 @@
   "id": "maxduanju",
   "name": "MAX成人短剧",
   "versionPolicy": "tiankong-two-channel-v1",
-  "updatedAt": "2026-12-26 22:36",
+  "updatedAt": "2026-12-26",
   "channels": [
+    {
+      "channel": "stable",
+      "label": "正式版",
+      "id": "maxduanju",
+      "name": "MAX成人短剧",
+      "version": "1.0.0",
+      "build": 10003,
+      "displayVersion": "正式版 1.0.0",
+      "path": "apps/video/maxduanju/maxduanju_local_v100_b10003.txt",
+      "mode": "local",
+      "updatedAt": "2026-12-26",
+      "recommended": true,
+      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/maxduanju/assets/logo.png",
+      "desc": "MAX成人短剧 · 18+。精选、热播、连载、标签检索、原生选集和本地片单。",
+      "highlights": [
+        "重绘 180×180 高辨识度品牌图标并切换图标地址为 main 分支浮动链接（后续优化图标免改地址）",
+        "精选、最新、热播榜及五个频道",
+        "单集与分集播放，优先高清",
+        "可更换域名和图床，真机播放待验"
+      ],
+      "promotedFrom": "1.0.0-test.2"
+    },
     {
       "name": "MAX成人短剧",
       "path": "apps/video/maxduanju/maxduanju_local_v100_test1.txt",
@@ -19,7 +41,7 @@
       "baseVersion": "1.0.0",
       "build": 10002,
       "displayVersion": "测试版 1.0.0-test.2",
-      "recommended": true,
+      "recommended": false,
       "highlights": [
         "重绘 180×180 高辨识度品牌图标并切换图标地址为 main 分支浮动链接（后续优化图标免改地址）",
         "精选、最新、热播榜及五个频道",

@@ -3,8 +3,30 @@
   "id": "xiguaai",
   "name": "西瓜短剧",
   "versionPolicy": "tiankong-two-channel-v1",
-  "updatedAt": "2026-12-26 22:36",
+  "updatedAt": "2026-12-26",
   "channels": [
+    {
+      "channel": "stable",
+      "label": "正式版",
+      "id": "xiguaai",
+      "name": "西瓜短剧",
+      "version": "1.0.0",
+      "build": 10003,
+      "displayVersion": "正式版 1.0.0",
+      "path": "apps/video/xiguaai/xiguaai_local_v100_b10003.txt",
+      "mode": "local",
+      "updatedAt": "2026-12-26",
+      "recommended": true,
+      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/xiguaai/assets/logo.png",
+      "desc": "西瓜短剧 · 18+。原生选集、分集评论、题材榜单、收藏与想看。",
+      "highlights": [
+        "重绘 180×180 高辨识度品牌图标并切换图标地址为 main 分支浮动链接（后续优化图标免改地址）",
+        "精选、最新、追更与三类榜单",
+        "按集播放、评论和选集记录",
+        "可更换域名，真机播放待验"
+      ],
+      "promotedFrom": "1.0.0-test.2"
+    },
     {
       "name": "西瓜短剧",
       "path": "apps/video/xiguaai/xiguaai_local_v100_test1.txt",
@@ -19,7 +41,7 @@
       "baseVersion": "1.0.0",
       "build": 10002,
       "displayVersion": "测试版 1.0.0-test.2",
-      "recommended": true,
+      "recommended": false,
       "highlights": [
         "重绘 180×180 高辨识度品牌图标并切换图标地址为 main 分支浮动链接（后续优化图标免改地址）",
         "精选、最新、追更与三类榜单",

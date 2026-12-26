@@ -3,26 +3,30 @@
   "id": "huangdou",
   "name": "黄豆短剧",
   "versionPolicy": "tiankong-two-channel-v1",
-  "updatedAt": "2026-12-06 01:20",
+  "updatedAt": "2026-12-26",
   "channels": [
     {
+      "targetVersion": "2.0.0",
       "channel": "stable",
       "label": "正式版",
       "id": "huangdou",
       "name": "黄豆短剧",
-      "version": "1.9.0",
-      "build": 19006,
-      "displayVersion": "正式版 1.9.0 · Build 19006",
-      "path": "apps/video/huangdou/huangdou_remote_v2.txt",
-      "mode": "remote",
-      "updatedAt": "2026-08-23",
+      "version": "2.1.0",
+      "build": 21002,
+      "displayVersion": "正式版 2.1.0",
+      "path": "apps/video/huangdou/huangdou_local_v210_b21002.txt",
+      "mode": "local",
+      "updatedAt": "2026-12-26",
       "recommended": true,
-      "desc": "当前已真机验证的稳定正式版。",
+      "icon": "https://d3rorc0p4i1kyz.cloudfront.net/assets/sites/4/logo/195feebd61ee417086f0287acde8671a.png",
+      "desc": "对照原站 hddj.tv 全面升级：修复二级详情页封面（优先走站点 /cdn-img/ 代理防裂图）与播放列表（兼容 /watch/details/ ID、多规则选集解析与直连 m3u8 回退）；新增博主专区、会员专区、厂牌专区共 10 大分类、详情页标签点击联动及最新 7 条备用域名池。",
       "highlights": [
-        "原 1.9.0 稳定正式版",
-        "可与测试版 2.0.0 同名互覆盖回退"
+        "修复二级页封面与播放列表失效（/cdn-img/ 图片代理 + 4 层选集解析 + 直连 m3u8 回退）",
+        "同步原站新增「博主专区」「会员专区」「厂牌专区」共 10 大完整分类",
+        "新增详情页可点击标签（/video-tag/）联动浏览同类短剧",
+        "新增设置内「封面图片线路切换」与 7 条最新备用域名自动探测"
       ],
-      "icon": "https://d3rorc0p4i1kyz.cloudfront.net/assets/sites/4/logo/195feebd61ee417086f0287acde8671a.png"
+      "promotedFrom": "2.1.0-test.1"
     },
     {
       "channel": "test",

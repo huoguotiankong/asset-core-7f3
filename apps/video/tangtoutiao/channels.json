@@ -3,8 +3,30 @@
   "id": "tangtoutiao",
   "name": "汤头条",
   "versionPolicy": "tiankong-two-channel-v1",
-  "updatedAt": "2026-12-05 23:42",
+  "updatedAt": "2026-12-26",
   "channels": [
+    {
+      "channel": "stable",
+      "label": "正式版",
+      "id": "tangtoutiao",
+      "name": "汤头条",
+      "version": "0.2.0",
+      "build": 10202,
+      "displayVersion": "正式版 0.2.0",
+      "path": "apps/video/tangtoutiao/tangtoutiao_local_v020_b10202.txt",
+      "mode": "local",
+      "updatedAt": "2026-12-26",
+      "recommended": true,
+      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/tangtoutiao/assets/icon.svg",
+      "desc": "Tiankong 本地优先迁移测试版：程序代码打包至 hiker://files/tiankong/汤头条/main.js，日常启动不依赖 GitHub，与正式版同名可直接覆盖升级或回退。",
+      "highlights": [
+        "本地优先零 GitHub 启动",
+        "独立目录 hiker://files/tiankong/汤头条/",
+        "与正式版同名可互相覆盖升级/回退",
+        "保留既有用户数据与设置"
+      ],
+      "promotedFrom": "0.2.0-test.1"
+    },
     {
       "channel": "test",
       "label": "测试版",
@@ -17,7 +39,7 @@
       "path": "apps/video/tangtoutiao/tangtoutiao_local_test_0_2_0_test_1.txt",
       "mode": "local",
       "updatedAt": "2026-12-05",
-      "recommended": true,
+      "recommended": false,
       "desc": "Tiankong 本地优先迁移测试版：程序代码打包至 hiker://files/tiankong/汤头条/main.js，日常启动不依赖 GitHub，与正式版同名可直接覆盖升级或回退。",
       "highlights": [
         "本地优先零 GitHub 启动",

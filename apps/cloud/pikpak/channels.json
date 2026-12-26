@@ -3,8 +3,32 @@
   "id": "pikpak",
   "name": "PikPak",
   "versionPolicy": "test-first-v1",
-  "updatedAt": "2026-12-23",
+  "updatedAt": "2026-12-26",
   "channels": [
+    {
+      "targetVersion": "1.0.0",
+      "channel": "stable",
+      "label": "正式版",
+      "id": "pikpak",
+      "name": "PikPak",
+      "version": "1.0.0",
+      "build": 2026122303,
+      "displayVersion": "正式版 1.0.0",
+      "path": "apps/cloud/pikpak/pikpak_local_v100_b2026122303.txt",
+      "mode": "local",
+      "updatedAt": "2026-12-26",
+      "recommended": true,
+      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/cloud/pikpak/assets/v1/logo.png",
+      "desc": "修复官方网页已登录但校验不通过的问题：补齐明文 deviceid 提取、PikPak 域名与 api-drive 验证码隔离、captcha_required/过期令牌自动自愈与脱敏诊断，支持从 1.0.0-test.1 平滑升级。",
+      "highlights": [
+        "修复明文 localStorage deviceid/ _deviceid 提取，防止校验时 DeviceID 不一致",
+        "严格过滤 mypikpak.com/.net 请求，仅从 api-drive 捕获 X-Captcha-Token（避免 signin 验证码与第三方 Token 污染）",
+        "verifyWebAccess 支持 captcha_required/captcha_invalid 自动重签与过期 access_token 自动 refresh 自愈",
+        "WebView 桥接优先 fy_bridge_app 并显式绑定 rule=PikPak，新增「已登录完成 · 立即校验并接入」与失败「重试校验」按钮",
+        "新增无 Token 泄露的脱敏校验诊断信息，保留 100% 播放与 fxlj 磁力联动契约"
+      ],
+      "promotedFrom": "1.0.0-test.2"
+    },
     {
       "channel": "test",
       "label": "测试版",
@@ -18,7 +42,7 @@
       "path": "apps/cloud/pikpak/pikpak_local_test_v100_t2.txt",
       "mode": "local",
       "updatedAt": "2026-12-23",
-      "recommended": true,
+      "recommended": false,
       "desc": "修复官方网页已登录但校验不通过的问题：补齐明文 deviceid 提取、PikPak 域名与 api-drive 验证码隔离、captcha_required/过期令牌自动自愈与脱敏诊断，支持从 1.0.0-test.1 平滑升级。",
       "highlights": [
         "修复明文 localStorage deviceid/ _deviceid 提取，防止校验时 DeviceID 不一致",

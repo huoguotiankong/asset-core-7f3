@@ -3,8 +3,30 @@
   "id": "huanggua",
   "name": "黄瓜网",
   "versionPolicy": "tiankong-two-channel-v1",
-  "updatedAt": "2026-12-26 22:36",
+  "updatedAt": "2026-12-26",
   "channels": [
+    {
+      "channel": "stable",
+      "label": "正式版",
+      "id": "huanggua",
+      "name": "黄瓜网",
+      "version": "1.0.0",
+      "build": 10004,
+      "displayVersion": "正式版 1.0.0",
+      "path": "apps/video/huanggua/huanggua_local_v100_b10004.txt",
+      "mode": "local",
+      "updatedAt": "2026-12-26",
+      "recommended": true,
+      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/huanggua/assets/logo.png",
+      "desc": "黄瓜网（w4e.jcvaldfa.cc）。琥珀金主题 UI，内置 4 个可用镜像切换、17 个安全频道与 80+ 热门标签、AI 成人短剧多集列表、实时 HLS 最高画质直连播放与 pics:// 全屏图集浏览。",
+      "highlights": [
+        "重绘 180×180 高辨识度品牌图标并切换图标地址为 main 分支浮动链接（后续优化图标免改地址）",
+        "修复点击卡片/按钮报「找不到 %E9%BB%84%E7%93%9C%E7%BD%91 这个小程序」的路由跳转问题（统一改为 rule=）",
+        "修复首页/设置页顶部标题栏截断（改为全宽 icon_1_left_pic），并清除非 rich_text 控件中的原始 HTML 标签（频道胶囊/播放按钮/分栏/镜像选中态改为纯文本 + extra 配色）",
+        "修复首页搜索框、搜索页输入框与自定义域名输入框的占位符/按钮文案颠倒问题"
+      ],
+      "promotedFrom": "1.0.0-test.3"
+    },
     {
       "name": "黄瓜网",
       "path": "apps/video/huanggua/huanggua_local_test_v1_0_0_test_2_b10002.txt",
@@ -19,7 +41,7 @@
       "baseVersion": "1.0.0",
       "build": 10003,
       "displayVersion": "测试版 1.0.0-test.3",
-      "recommended": true,
+      "recommended": false,
       "highlights": [
         "重绘 180×180 高辨识度品牌图标并切换图标地址为 main 分支浮动链接（后续优化图标免改地址）",
         "修复点击卡片/按钮报「找不到 %E9%BB%84%E7%93%9C%E7%BD%91 这个小程序」的路由跳转问题（统一改为 rule=）",

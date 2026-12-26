@@ -3,8 +3,29 @@
   "id": "7mmtv",
   "name": "7MMTV",
   "versionPolicy": "tiankong-two-channel-v1",
-  "updatedAt": "2026-12-26 22:02",
+  "updatedAt": "2026-12-26",
   "channels": [
+    {
+      "channel": "stable",
+      "label": "正式版",
+      "id": "7mmtv",
+      "name": "7MMTV",
+      "version": "1.0.0",
+      "build": 10003,
+      "displayVersion": "正式版 1.0.0",
+      "path": "apps/video/7mmtv/7mmtv_local_v100_b10003.txt",
+      "mode": "local",
+      "updatedAt": "2026-12-26",
+      "recommended": true,
+      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/a1c435cd7abeb343f1c51a62a93343da16b01cb1/apps/video/7mmtv/assets/logo.png",
+      "desc": "7MMTV · 18+。无码破解、中字AV、有码、素人、无码厂牌与 H漫画，内置纯 ES5 AES-128-CBC 线路解密与多画质原生 HLS 直连。",
+      "highlights": [
+        "修复 180×180 品牌 logo.png 的 PNG Chunk CRC32 编码错误，规则仓库与本地缓存图标正常显示",
+        "升级 BUILD 10002 自动刷新本地图标缓存，并补齐完整 PNG Chunk/CRC32/IDAT 解压单测",
+        "保留 9 大频道、零 eval 内置 AES-128-CBC 解密、多画质 SP/VH 原生 HLS 直连与 H漫画 pics:// 阅读"
+      ],
+      "promotedFrom": "1.0.0-test.2"
+    },
     {
       "name": "7MMTV",
       "path": "apps/video/7mmtv/7mmtv_local_v100_test2.txt",
@@ -19,7 +40,7 @@
       "baseVersion": "1.0.0",
       "build": 10002,
       "displayVersion": "测试版 1.0.0-test.2",
-      "recommended": true,
+      "recommended": false,
       "highlights": [
         "修复 180×180 品牌 logo.png 的 PNG Chunk CRC32 编码错误，规则仓库与本地缓存图标正常显示",
         "升级 BUILD 10002 自动刷新本地图标缓存，并补齐完整 PNG Chunk/CRC32/IDAT 解压单测",

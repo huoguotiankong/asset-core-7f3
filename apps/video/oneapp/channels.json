@@ -3,8 +3,31 @@
   "id": "oneapp",
   "name": "ONE一个",
   "versionPolicy": "tiankong-two-channel-v1",
-  "updatedAt": "2026-12-13 19:18",
+  "updatedAt": "2026-12-26",
   "channels": [
+    {
+      "channel": "stable",
+      "label": "正式版",
+      "id": "oneapp",
+      "name": "ONE一个",
+      "version": "1.0.0",
+      "build": 10007,
+      "displayVersion": "正式版 1.0.0",
+      "path": "apps/video/oneapp/oneapp_local_v100_b10007.txt",
+      "mode": "local",
+      "updatedAt": "2026-12-26",
+      "recommended": true,
+      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/oneapp/assets/v1/logo.png",
+      "desc": "参考「ONE一个·全能版」书源重构播放内核：移除点击播放前串行测活，主按钮与快捷选线 0ms 直连播放；补全电台 audio_download 与 #isMusic=true#；内置 Hiker 多线 {urls, names}、按需 batchFetch 测速优选、按需懒加载 hls.js 网页播放器及 300s 详情/合集缓存。",
+      "highlights": [
+        "0ms 极速直连起播：移除点击时的串行网络测活，直链优先支持原生预加载与秒开",
+        "全协议多线路切线：内置 Hiker 多线连播 {urls, names} 与详情页快捷线路条，自动过滤 /encry/ 与失效域名",
+        "补全电台音频与 HLS 隔离：支持 audio_download 与 #isMusic=true#，视频/电台/HLS 域名池互不串线",
+        "升级网页播放器与按需测速：MP4/MP3 原生直放无阻塞，按需懒加载 hls.js + 12 秒超时自动切线，支持 batchFetch 并发测速优选",
+        "300s 详情与专辑缓存：切换简介/评论或收藏刷新不再重复请求接口，保留全部 1.0.0-test.1~test.5 安全升级摘要"
+      ],
+      "promotedFrom": "1.0.0-test.6"
+    },
     {
       "channel": "test",
       "label": "测试版",
@@ -16,7 +39,7 @@
       "path": "apps/video/oneapp/oneapp_local_test_v100_t6.txt",
       "mode": "local",
       "updatedAt": "2026-12-13",
-      "recommended": true,
+      "recommended": false,
       "desc": "参考「ONE一个·全能版」书源重构播放内核：移除点击播放前串行测活，主按钮与快捷选线 0ms 直连播放；补全电台 audio_download 与 #isMusic=true#；内置 Hiker 多线 {urls, names}、按需 batchFetch 测速优选、按需懒加载 hls.js 网页播放器及 300s 详情/合集缓存。",
       "highlights": [
         "0ms 极速直连起播：移除点击时的串行网络测活，直链优先支持原生预加载与秒开",

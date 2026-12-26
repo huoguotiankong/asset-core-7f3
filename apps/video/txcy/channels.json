@@ -3,8 +3,30 @@
   "id": "txcy",
   "name": "溏心次元",
   "versionPolicy": "tiankong-two-channel-v1",
-  "updatedAt": "2026-12-26 22:36",
+  "updatedAt": "2026-12-26",
   "channels": [
+    {
+      "channel": "stable",
+      "label": "正式版",
+      "id": "txcy",
+      "name": "溏心次元",
+      "version": "1.0.0",
+      "build": 20005,
+      "displayVersion": "正式版 1.0.0",
+      "path": "apps/video/txcy/txcy_local_v100_b20005.txt",
+      "mode": "local",
+      "updatedAt": "2026-12-26",
+      "recommended": true,
+      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/txcy/assets/logo.png",
+      "desc": "溏心次元 · 18+。升级为原站 89 项封面分类墙、大分类下二级子分类栏（子分类间保持可见）、详情页可点击标签/频道/演员与简介、想看列表与纯净 UI。",
+      "highlights": [
+        "重绘 180×180 高辨识度品牌图标并切换图标地址为 main 分支浮动链接（后续优化图标免改地址）",
+        "分类页改为 3 列封面分类墙（89 个原站系列/片商封面 + 本地筛选 + 主频道快捷栏）",
+        "所有大分类下解析并缓存二级小分类栏，切换子分类后保持同级栏可见",
+        "详情页新增可点击 #标签（进入标签页 + 一键全站搜索）、所属频道、参演演员、简介与 4 键图标工具栏（收藏/想看/复制/原网页）"
+      ],
+      "promotedFrom": "1.0.0-test.4"
+    },
     {
       "name": "溏心次元",
       "path": "apps/video/txcy/txcy_local_v100_test3.txt",
@@ -19,7 +41,7 @@
       "baseVersion": "1.0.0",
       "build": 20004,
       "displayVersion": "测试版 1.0.0-test.4",
-      "recommended": true,
+      "recommended": false,
       "highlights": [
         "重绘 180×180 高辨识度品牌图标并切换图标地址为 main 分支浮动链接（后续优化图标免改地址）",
         "分类页改为 3 列封面分类墙（89 个原站系列/片商封面 + 本地筛选 + 主频道快捷栏）",

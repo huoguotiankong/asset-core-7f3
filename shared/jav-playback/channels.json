@@ -3,8 +3,29 @@
   "id": "jav-playback",
   "name": "JAV 聚合播放引擎",
   "versionPolicy": "tiankong-two-channel-v1",
-  "updatedAt": "2026-12-23 21:43",
+  "updatedAt": "2026-12-26",
   "channels": [
+    {
+      "channel": "stable",
+      "label": "正式版",
+      "id": "jav-playback",
+      "name": "JAV 聚合播放引擎",
+      "version": "2.0.0",
+      "build": 20007,
+      "displayVersion": "正式版 2.0.0",
+      "path": "shared/jav-playback/jav_playback_local_v200_b20007.txt",
+      "mode": "local",
+      "updatedAt": "2026-12-26",
+      "recommended": true,
+      "icon": "https://www.google.com/s2/favicons?domain=missav.ai&sz=128",
+      "desc": "新增 GetAV，按影片选择无码或原版，优先所选版本的最高可识别画质。保留原六个来源。",
+      "highlights": [
+        "GetAV 位于 MissAV 后，共七个来源",
+        "按可用版本选片，匹配画质和字幕",
+        "实站取源与手机播放待验"
+      ],
+      "promotedFrom": "2.0.0-test.6"
+    },
     {
       "channel": "test",
       "label": "测试版",
@@ -16,7 +37,7 @@
       "path": "shared/jav-playback/jav_playback_local_test_v200_t6.txt",
       "mode": "local",
       "updatedAt": "2026-12-23",
-      "recommended": true,
+      "recommended": false,
       "desc": "新增 GetAV，按影片选择无码或原版，优先所选版本的最高可识别画质。保留原六个来源。",
       "highlights": [
         "GetAV 位于 MissAV 后，共七个来源",

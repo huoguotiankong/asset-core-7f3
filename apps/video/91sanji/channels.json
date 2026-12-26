@@ -3,8 +3,29 @@
   "id": "91sanji",
   "name": "91三级片",
   "versionPolicy": "tiankong-two-channel-v1",
-  "updatedAt": "2026-12-24 19:22",
+  "updatedAt": "2026-12-26",
   "channels": [
+    {
+      "channel": "stable",
+      "label": "正式版",
+      "id": "91sanji",
+      "name": "91三级片",
+      "version": "1.0.0",
+      "build": 10007,
+      "displayVersion": "正式版 1.0.0",
+      "path": "apps/video/91sanji/91sanji_local_v100_b10007.txt",
+      "mode": "local",
+      "updatedAt": "2026-12-26",
+      "recommended": true,
+      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/f7e99c7c942ee1aeb854ea7e2bb60be52295c400/apps/video/91sanji/assets/logo.png",
+      "desc": "91三级片 · 修复全部封面、演员头像与播放地址因 CDN 域名轮换（xafakw.cn / bustvg.cn）导致的失效问题，并支持动态 x-cdn-auth 请求头。",
+      "highlights": [
+        "修复封面与演员头像域名轮换（pic.xafakw.cn 等），继续沿用 crypto-image-protocol.js AES 解密",
+        "修复单片/剧集 HLS 播放域名轮换（yd-vwbr-long.bustvg.cn 等）并动态注入 x-cdn-auth 请求头",
+        "保留 1.0.0-test.1~5 摘要，支持无损覆盖升级与全部本地收藏/关注/历史"
+      ],
+      "promotedFrom": "1.0.0-test.6"
+    },
     {
       "name": "91三级片",
       "path": "apps/video/91sanji/91sanji_local_test_v1_0_0_test_6_b10006.txt",
@@ -19,7 +40,7 @@
       "baseVersion": "1.0.0",
       "build": 10006,
       "displayVersion": "测试版 1.0.0-test.6",
-      "recommended": true,
+      "recommended": false,
       "highlights": [
         "修复封面与演员头像域名轮换（pic.xafakw.cn 等），继续沿用 crypto-image-protocol.js AES 解密",
         "修复单片/剧集 HLS 播放域名轮换（yd-vwbr-long.bustvg.cn 等）并动态注入 x-cdn-auth 请求头",

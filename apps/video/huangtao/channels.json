@@ -3,8 +3,30 @@
   "id": "huangtao",
   "name": "黄桃短剧",
   "versionPolicy": "tiankong-two-channel-v1",
-  "updatedAt": "2026-12-26 19:05",
+  "updatedAt": "2026-12-26",
   "channels": [
+    {
+      "channel": "stable",
+      "label": "正式版",
+      "id": "huangtao",
+      "name": "黄桃短剧",
+      "version": "1.0.0",
+      "build": 10002,
+      "displayVersion": "正式版 1.0.0",
+      "path": "apps/video/huangtao/huangtao_local_v100_b10002.txt",
+      "mode": "local",
+      "updatedAt": "2026-12-26",
+      "recommended": true,
+      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/6a707e014aadf31649d757e4cc9bda7fc0b3235f/apps/video/huangtao/assets/logo.png",
+      "desc": "黄桃短剧 · 18+。AI短剧、AI漫剧、AI魔改、AI美女、排行榜、专题、社区图文与小说阅读，内置 AES-128-CBC 加密图解密与动态 CDN 原生播放。",
+      "highlights": [
+        "全新开发 Local-First 小程序：黄桃琥珀 #D97706 主题与原站官方 180×180 图标，覆盖 9 大一级板块",
+        "完整支持 AI短剧/漫剧/魔改/美女、TOP51 排行榜、专题专辑、热门标签、短剧社区图文及小说目录+章节阅读器",
+        "内置 AES-128-CBC 图片解密（Packages.java.* 零 &&）与 POST 动态 x-cdn-auth / x-cdn-app 原生分集播放",
+        "短剧详情支持追更/收藏/稍看/续播记录/正倒序与网格·列表双模式选集，兼容海阔 8.83 $.toString 输入框"
+      ],
+      "promotedFrom": "1.0.0-test.1"
+    },
     {
       "name": "黄桃短剧",
       "path": "apps/video/huangtao/huangtao_local_v100_test1.txt",
@@ -19,7 +41,7 @@
       "baseVersion": "1.0.0",
       "build": 10001,
       "displayVersion": "测试版 1.0.0-test.1",
-      "recommended": true,
+      "recommended": false,
       "highlights": [
         "全新开发 Local-First 小程序：黄桃琥珀 #D97706 主题与原站官方 180×180 图标，覆盖 9 大一级板块",
         "完整支持 AI短剧/漫剧/魔改/美女、TOP51 排行榜、专题专辑、热门标签、短剧社区图文及小说目录+章节阅读器",
