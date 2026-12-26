@@ -1859,6 +1859,33 @@
       ],
       "sort": 97,
       "featured": false
+    },
+    {
+      "id": "xhamster",
+      "name": "xHamster",
+      "version": "Test 1.0.0-test.1",
+      "desc": "xHamster（zh.xhamster.com）。绯红珊瑚 UI，影片/创作者/片单分离收藏，封面分类、明星榜、频道、4K 超清与最高画质 HLS 直连播放。",
+      "path": "apps/video/xhamster/xhamster_local_test_v1_0_0_test_1_b10001.txt",
+      "entryType": "channel-group",
+      "channelsPath": "apps/video/xhamster/channels.json",
+      "category": "video",
+      "categoryName": "视频",
+      "subCategory": "综合影院",
+      "tags": [
+        "本地",
+        "测试",
+        "视频",
+        "分类",
+        "明星",
+        "频道",
+        "片单",
+        "界面"
+      ],
+      "mode": "local",
+      "updatedAt": "2026-12-26",
+      "sort": 97,
+      "featured": true,
+      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/5fb09304ee59a14f885957416e9478f477026a9d/apps/video/xhamster/assets/logo.png"
     }
   ],
   "updatedAt": "2026-12-26 16:13"
