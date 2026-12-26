@@ -1725,7 +1725,33 @@
       "sort": 92,
       "featured": true,
       "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/3b56e219fda0838db1374037762cecc8ff666028/apps/video/hiporn/assets/logo.png"
+    },
+    {
+      "id": "jjri",
+      "name": "久久热",
+      "version": "Test 1.0.0-test.1",
+      "desc": "久久热（jjri.cc）。日落玫瑰红 UI、13 大安全频道与 200+ 子分类、双 CDN 切换、去广告 HLS 直连播放。",
+      "path": "apps/video/jjri/jjri_local_test_v1_0_0_test_1_b10001.txt",
+      "entryType": "channel-group",
+      "channelsPath": "apps/video/jjri/channels.json",
+      "category": "video",
+      "categoryName": "视频",
+      "subCategory": "综合影院",
+      "tags": [
+        "本地",
+        "测试",
+        "视频",
+        "分类",
+        "搜索",
+        "收藏",
+        "界面"
+      ],
+      "mode": "local",
+      "updatedAt": "2026-12-26",
+      "sort": 93,
+      "featured": true,
+      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/858fcfe342e9b3cd90637b7810f249b386665b21/apps/video/jjri/assets/logo.png"
     }
   ],
-  "updatedAt": "2026-12-26 12:22"
+  "updatedAt": "2026-12-26 12:41"
 }

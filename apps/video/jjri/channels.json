@@ -1,0 +1,31 @@
+{
+  "schema": 4,
+  "id": "jjri",
+  "name": "久久热",
+  "versionPolicy": "tiankong-two-channel-v1",
+  "updatedAt": "2026-12-26 12:41",
+  "channels": [
+    {
+      "name": "久久热",
+      "path": "apps/video/jjri/jjri_local_test_v1_0_0_test_1_b10001.txt",
+      "mode": "local",
+      "updatedAt": "2026-12-26",
+      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/858fcfe342e9b3cd90637b7810f249b386665b21/apps/video/jjri/assets/logo.png",
+      "desc": "久久热（jjri.cc）。日落玫瑰红 UI、13 大安全频道与 200+ 子分类、双 CDN 播放与封面线路切换、无广告卡片清洗与 HLS 直连播放。",
+      "channel": "test",
+      "label": "测试版",
+      "id": "jjri-test",
+      "version": "1.0.0-test.1",
+      "baseVersion": "1.0.0",
+      "build": 10001,
+      "displayVersion": "测试版 1.0.0-test.1",
+      "recommended": true,
+      "highlights": [
+        "日落玫瑰红品牌 UI（#E15B64），定制双环 Logo 与 12 枚本地磁盘缓存 PNG 图标，零原始 HTML 泄漏",
+        "动态解析首页 13 大安全频道与 207 个子分类（彻底屏蔽不安全分组与分类），首页精选限流防卡顿",
+        "支持双 CDN 播放与封面线路自动同步（5fgvd.oshaeo.com / hn45r4e.oshaeo.com），实测 2/2 HLS 就绪",
+        "严格过滤列表页 .tp5-module-ad 广告卡片，影片标签走站内 /search/<kw>/ 避免 /tag/ 超时"
+      ]
+    }
+  ]
+}
