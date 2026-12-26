@@ -1,6 +1,6 @@
 {
   "schema": 8,
-  "revision": "202612261710",
+  "revision": "202612262133",
   "name": "天空的海阔云仓库",
   "updated": "2026-12-26",
   "taxonomy": {
@@ -2081,13 +2081,13 @@
     },
     {
       "name": "柚子短剧",
-      "path": "apps/video/youzidj/youzidj_local_v100_test5.txt",
+      "path": "apps/video/youzidj/youzidj_local_v100_test6.txt",
       "mode": "local",
       "updatedAt": "2026-12-26",
       "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/c61fbeef70f761db4ade2f3a2b3fcea2846c94e2/apps/video/youzidj/assets/logo.png",
-      "desc": "柚子短剧 · 18+。修复搜索输入框 JSEngine#15，工作室作品自动并发补全封面与缓存，保留 50 个安全分类与原生播放回退。",
+      "desc": "柚子短剧 · 18+。恢复全部频道、分类及关键词搜索，保留完整集名、工作室和短评。",
       "id": "youzidj",
-      "version": "Test 1.0.0-test.5",
+      "version": "Test 1.0.0-test.6",
       "entryType": "channel-group",
       "channelsPath": "apps/video/youzidj/channels.json",
       "category": "video",
@@ -2107,5 +2107,5 @@
       "featured": false
     }
   ],
-  "updatedAt": "2026-12-26 17:42"
+  "updatedAt": "2026-12-26 21:33"
 }
