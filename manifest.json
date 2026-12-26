@@ -1,8 +1,8 @@
 {
   "schema": 8,
-  "revision": "202612260954",
+  "revision": "202612261105",
   "name": "天空的海阔云仓库",
-  "updated": "2026-12-26",
+  "updated": "2026-12-26 11:05",
   "taxonomy": {
     "categories": [
       {
@@ -1542,7 +1542,32 @@
       "sort": 85,
       "featured": true,
       "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/c0027976c0d4d2c240c53334fdb4310a02a2b294/apps/video/avporn/assets/logo.png"
+    },
+    {
+      "name": "黄色仓库",
+      "path": "apps/video/hsck/hsck_local_v100_test1.txt",
+      "mode": "local",
+      "updatedAt": "2026-12-26",
+      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/67edb4c54e5d794776cd442e1addb60084fdff12/apps/video/hsck/assets/logo.png",
+      "desc": "黄色仓库 · 18+。原生分类、搜索、想看、收藏与自定义域名。",
+      "id": "hsck",
+      "version": "Test 1.0.0-test.1",
+      "entryType": "channel-group",
+      "channelsPath": "apps/video/hsck/channels.json",
+      "category": "video",
+      "categoryName": "视频",
+      "subCategory": "综合内容",
+      "tags": [
+        "本地",
+        "测试",
+        "视频",
+        "搜索",
+        "收藏",
+        "分类"
+      ],
+      "sort": 86,
+      "featured": false
     }
   ],
-  "updatedAt": "2026-12-26 10:53"
+  "updatedAt": "2026-12-26 11:05"
 }
