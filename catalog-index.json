@@ -1,15 +1,15 @@
 {
   "schema": 2,
-  "sourceCommit": "f0d4f0b7a9c7df405774b74cdeb265a8d1ecef21",
+  "sourceCommit": "bbf55d3af42fce942257de111070102ddc0de93e",
   "sourceMode": "public-actions",
-  "revision": "202612262301",
+  "revision": "202612262311",
   "updated": "2026-12-26",
-  "indexUpdatedAt": "2026-12-26 23:01",
-  "manifestSha256": "06235e4ad6ba06f396bfe3f5a7e2396375e53a6aeadaa87428e50c53c6c2c12b",
+  "indexUpdatedAt": "2026-12-26 23:11",
+  "manifestSha256": "45edef1d51263a38760ae6cee6cb0a39c3f18f16e45c5425a9fc022c7581fdf8",
   "channelCount": 78,
   "manifest": {
     "schema": 8,
-    "revision": "202612262301",
+    "revision": "202612262311",
     "name": "天空的海阔云仓库",
     "updated": "2026-12-26",
     "taxonomy": {
@@ -455,7 +455,7 @@
       {
         "id": "hanime1",
         "name": "Hanime1",
-        "version": "Stable 2.0.1 / Test 2.2.0-test.6",
+        "version": "Stable 2.0.1 / Test 2.2.0-test.7",
         "desc": "Stable 2.0.1 / Build20040 已阶段性晋级；搜索链恢复，账号、片单、头像、更多回复和整体 UI 继续在 Test 迭代。",
         "path": "apps/video/hanime1/hanime1_remote_stable_v6_b20040.txt",
         "entryType": "channel-group",
@@ -2170,7 +2170,7 @@
         "featured": false
       }
     ],
-    "updatedAt": "2026-12-26 23:01"
+    "updatedAt": "2026-12-26 23:11"
   },
   "channels": {
     "apps/aggregate/rxing/channels.json": {
@@ -3459,7 +3459,7 @@
       "id": "hanime1",
       "name": "Hanime1",
       "versionPolicy": "tiankong-two-channel-v1",
-      "updatedAt": "2026-12-26 23:01",
+      "updatedAt": "2026-12-26 23:11",
       "legacy": {
         "version": "1.2.1",
         "build": 12100,
@@ -3492,19 +3492,19 @@
           "label": "测试版",
           "id": "hanime1-test",
           "name": "Hanime1",
-          "version": "2.2.0-test.6",
+          "version": "2.2.0-test.7",
           "baseVersion": "2.0.1",
-          "build": 22006,
-          "displayVersion": "测试版 2.2.0-test.6 · Build 22006",
-          "path": "apps/video/hanime1/hanime1_local_test_2_2_0_test_6.txt",
+          "build": 22007,
+          "displayVersion": "测试版 2.2.0-test.7 · Build 22007",
+          "path": "apps/video/hanime1/hanime1_local_test_2_2_0_test_7.txt",
           "mode": "local",
           "updatedAt": "2026-12-26",
           "recommended": false,
-          "desc": "优化详情和标签加载，修复标签筛选和翻页。",
+          "desc": "修复长集名点击无响应，按影片 ID 播放所选集。",
           "highlights": [
-            "减少详情首开请求",
-            "详情和标签短时缓存",
-            "去掉标签前缀并修复多选翻页"
+            "长集名改用播放按钮",
+            "识别卷号和末尾集数",
+            "保留详情与标签缓存"
           ],
           "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/hanime1/assets/v2/logo.png"
         }
