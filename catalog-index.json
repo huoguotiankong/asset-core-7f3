@@ -1,15 +1,15 @@
 {
   "schema": 2,
-  "sourceCommit": "07f0069e0adf7f1c0af4e75556557833ffdbca3d",
-  "sourceMode": "public-actions",
-  "revision": "202612262319",
+  "sourceCommit": "",
+  "sourceMode": "worktree",
+  "revision": "202612262335",
   "updated": "2026-12-26",
   "indexUpdatedAt": "2026-12-26 23:19",
-  "manifestSha256": "b0dea1e646793b62c7cde4b7f2a88f6203b2a4402210852ac624685d8e355948",
+  "manifestSha256": "a0035e10e1d402722b40c73c2cb65f89e73f92c5b62eb65b25be021303b12e70",
   "channelCount": 78,
   "manifest": {
     "schema": 8,
-    "revision": "202612262319",
+    "revision": "202612262335",
     "name": "天空的海阔云仓库",
     "updated": "2026-12-26",
     "taxonomy": {
@@ -248,9 +248,9 @@
       {
         "id": "rule-repo",
         "name": "我的规则仓库",
-        "version": "Stable 4.0.3",
+        "version": "Stable 4.0.4",
         "desc": "Tiankong 规则仓库 V4.0.0 正式版（Build 500）：本地优先运行、集中版本索引同步、现代应用商店 UI 与安全覆盖升级，保留 V3.5.5 救援恢复入口。",
-        "path": "apps/tools/rule-repo/rule_repo_local_v403_b505.txt",
+        "path": "apps/tools/rule-repo/rule_repo_local_v404_b506.txt",
         "entryType": "channel-group",
         "channelsPath": "apps/tools/rule-repo/channels.json",
         "category": "tools",
@@ -314,28 +314,6 @@
           "JAV播放",
           "本地优先"
         ]
-      },
-      {
-        "id": "rule-repo-test-upgrade",
-        "name": "规则仓库 RC25 升级",
-        "version": "Test 3.5.6-rc25 · Build415",
-        "desc": "从 RC24 覆盖升级到 RC25。RC25 专门修复导入普通小程序时前台长时间阻塞；升级后导入动作交给海阔原生远程导入器。",
-        "path": "apps/tools/rule-repo/rule_repo_test_v162.txt",
-        "entryType": "single",
-        "category": "tools",
-        "categoryName": "工具",
-        "subCategory": "仓库管理",
-        "tags": [
-          "远程",
-          "测试",
-          "管理",
-          "版本"
-        ],
-        "mode": "remote",
-        "updatedAt": "2026-08-25",
-        "sort": 0.1,
-        "featured": false,
-        "icon": "https://cdn.jsdelivr.net/gh/huoguotiankong/asset-core-7f3@main/apps/tools/rule-repo/assets/icon.svg"
       },
       {
         "id": "huangdou",
@@ -2471,25 +2449,25 @@
       "updatedAt": "2026-12-26",
       "channels": [
         {
-          "targetVersion": "4.0.3",
+          "targetVersion": "4.0.4",
           "channel": "stable",
           "label": "正式版",
           "id": "rule-repo",
           "name": "我的规则仓库",
-          "version": "4.0.3",
-          "build": 505,
-          "displayVersion": "正式版 4.0.3",
-          "path": "apps/tools/rule-repo/rule_repo_local_v403_b505.txt",
+          "version": "4.0.4",
+          "build": 506,
+          "displayVersion": "正式版 4.0.4",
+          "path": "apps/tools/rule-repo/rule_repo_local_v404_b506.txt",
           "mode": "local",
           "updatedAt": "2026-12-26",
           "recommended": true,
           "icon": "https://cdn.jsdelivr.net/gh/huoguotiankong/asset-core-7f3@main/apps/tools/rule-repo/assets/icon.svg",
-          "desc": "彻底修复「全部已安装却只显示 3 个」、「JavDB v3 误报有新版」与「其它小程序新版不提示」：新增跨上下文 presence-cache.json / installed-cache.json，读取本机真实 rule.version 与 /releases/<ver>/main.js，严格 Semver 预发布比较与分通道更新检测，提供一键离线「扫描本机」按钮。",
+          "desc": "修复晋级正式版后误报 67 个可更新：inspectHostRule 优先按 channels.json Build 匹配本机真实版本与频道，不再被复用测试 main.js URL 误判；并移除历史 RC25 升级入口。",
           "highlights": [
-            "跨上下文持久化已安装扫描与导入记录（presence-cache.json / installed-cache.json）",
-            "读取本机真实规则版本与通道，消除 JavDB v3 旧记录导致的永久误报",
-            "修复 Semver 预发布比较（4.0.0 > 4.0.0-test.3）与分通道更新检测",
-            "详情页频道卡片标明「当前已安装 / 有新版」，管理与更新页新增一键「扫描本机」"
+            "优先按 rule.version Build 匹配本机真实版本与频道，消除晋级正式版后的误报更新",
+            "共享引擎 jav-playback 支持识别 promotedFrom 正式版状态",
+            "移除已过时的 规则仓库 RC25 升级 入口（79 -> 78 项）",
+            "兼容从 4.0.0 / 4.0.1 / 4.0.2 / 4.0.2-test.1 / 4.0.3-test.1 平滑升级"
           ],
           "promotedFrom": "4.0.3-test.1"
         },
