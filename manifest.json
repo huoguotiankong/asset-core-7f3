@@ -45,6 +45,33 @@
   },
   "items": [
     {
+      "name": "AI小视频",
+      "path": "apps/video/aisxp/aisxp_local_v100_test1.txt",
+      "mode": "local",
+      "updatedAt": "2026-12-26",
+      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/0183250682224b137905762b56623f4d30c0d3fb/apps/video/aisxp/assets/logo.png",
+      "desc": "AI小视频 · 18+。AI成人短剧与漫剧、多集续播、动态 Worker 池签名解析与原生 HLS 双线直连播放。",
+      "id": "aisxp",
+      "version": "Test 1.0.0-test.1",
+      "entryType": "channel-group",
+      "channelsPath": "apps/video/aisxp/channels.json",
+      "category": "video",
+      "categoryName": "视频",
+      "subCategory": "综合内容",
+      "tags": [
+        "本地",
+        "测试",
+        "视频",
+        "短剧",
+        "漫剧",
+        "AI",
+        "搜索",
+        "收藏"
+      ],
+      "sort": 105,
+      "featured": true
+    },
+    {
       "name": "牛C网",
       "path": "apps/video/niuc/niuc_local_v100_test2.txt",
       "mode": "local",
