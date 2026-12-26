@@ -1,11 +1,11 @@
 {
   "schema": 2,
-  "sourceCommit": "08c82c602a7741cdfd30bb41e0f95f58e8dfb360",
+  "sourceCommit": "67f7055d46f5ef8c41dc2b3b1a466c2c8d33bc22",
   "sourceMode": "public-actions",
   "revision": "202612261710",
   "updated": "2026-12-26",
-  "indexUpdatedAt": "2026-12-26 17:30",
-  "manifestSha256": "32794d7adf366a66e9a66be3d94cd9bd746d382e048c35b6b5094d078518f55e",
+  "indexUpdatedAt": "2026-12-26 17:42",
+  "manifestSha256": "02a9407292ec2ac9521040a563350ce089077f88bfd1cd457e4a7d5c2c6dfe4c",
   "channelCount": 71,
   "manifest": {
     "schema": 8,
@@ -1952,13 +1952,13 @@
       },
       {
         "name": "柚子短剧",
-        "path": "apps/video/youzidj/youzidj_local_v100_test2.txt",
+        "path": "apps/video/youzidj/youzidj_local_v100_test3.txt",
         "mode": "local",
         "updatedAt": "2026-12-26",
-        "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/1be33975a51714b4d934df7069e7749d6ce0c0bb/apps/video/youzidj/assets/logo.png",
-        "desc": "柚子短剧 · 18+。修复集名点击无反应，重构详情页（首屏简介/图标栏/高亮Tab/双模式选集），5 官方镜像容灾与官方图标。",
+        "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/f702f2602a2dc1ffe989a15f1b83b09c162afbaf/apps/video/youzidj/assets/logo.png",
+        "desc": "柚子短剧 · 18+。修复原生播放跳网页（rejectCoding + Java HttpURLConnection 回退），可点击双模式选集与 5 镜像容灾。",
         "id": "youzidj",
-        "version": "Test 1.0.0-test.2",
+        "version": "Test 1.0.0-test.3",
         "entryType": "channel-group",
         "channelsPath": "apps/video/youzidj/channels.json",
         "category": "video",
@@ -1978,7 +1978,7 @@
         "featured": false
       }
     ],
-    "updatedAt": "2026-12-26 17:30"
+    "updatedAt": "2026-12-26 17:42"
   },
   "channels": {
     "apps/aggregate/rxing/channels.json": {
@@ -4510,28 +4510,28 @@
       "id": "youzidj",
       "name": "柚子短剧",
       "versionPolicy": "tiankong-two-channel-v1",
-      "updatedAt": "2026-12-26 17:30",
+      "updatedAt": "2026-12-26 17:42",
       "channels": [
         {
           "name": "柚子短剧",
-          "path": "apps/video/youzidj/youzidj_local_v100_test2.txt",
+          "path": "apps/video/youzidj/youzidj_local_v100_test3.txt",
           "mode": "local",
           "updatedAt": "2026-12-26",
-          "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/1be33975a51714b4d934df7069e7749d6ce0c0bb/apps/video/youzidj/assets/logo.png",
-          "desc": "柚子短剧 · 18+。修复集名点击无反应，重构详情页（首屏简介、4列图标栏、高亮Tab、双模式选集），补齐 5 官方镜像自动容灾与原站官方柚子图标。",
+          "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/f702f2602a2dc1ffe989a15f1b83b09c162afbaf/apps/video/youzidj/assets/logo.png",
+          "desc": "柚子短剧 · 18+。修复原生播放跳网页问题（POST rejectCoding + Set-Cookie 多格式 + Java HttpURLConnection 回退），保留双模式可点击选集、5 官方镜像容灾与官方图标。",
           "channel": "test",
           "label": "测试版",
           "id": "youzidj-test",
-          "version": "1.0.0-test.2",
+          "version": "1.0.0-test.3",
           "baseVersion": "1.0.0",
-          "build": 10002,
-          "displayVersion": "测试版 1.0.0-test.2",
+          "build": 10003,
+          "displayVersion": "测试版 1.0.0-test.3",
           "recommended": true,
           "highlights": [
-            "修复集名点击无反应：选集列表、单集短评入口、工作室标题改为可点击 text_1，并保留原生播放加载提示",
-            "详情页全面优化：封面直达播放、首屏精炼简介预览、4 列图标操作栏（icon_4）、高亮 Tab/分季与完整集名/精简网格双模式选集",
-            "补齐 withStatusCode 状态码诊断与 5 官方镜像自动容灾（youzidj.com / yzdju.cc / youzicnb.com / yzdju5.lol / yzdju6.lol）",
-            "默认开启历史记录，移除空过滤菜单，修复工作室导览页空白，升级原站官方 180×180 柚子图标"
+            "修复点击播放跳网页：postJSON 补齐 rejectCoding: true / withHeaders / withStatusCode，兼容多格式 Set-Cookie 提取",
+            "新增 Packages.java.net.HttpURLConnection 回退传输层，绕开海阔 fetch POST 丢 Cookie 导致 401/403",
+            "免费集握手失败改为分阶段 toast 诊断（不再静默跳网页），设置页新增「测试原生播放链路」一键诊断",
+            "保留 1.0.0-test.2 详情页优化（text_1 可点击选集/精简网格、首屏简介、icon_4、高亮 Tab、5 镜像容灾与官方柚子图标）"
           ]
         }
       ]
