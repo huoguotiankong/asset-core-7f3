@@ -1,12 +1,12 @@
 {
   "schema": 2,
-  "sourceCommit": "7ced0f5b4644a8a441c6cbe7f95e6478c5da4d99",
+  "sourceCommit": "10f2ab437805fa9ff244ce374f52ac1f0cd324cd",
   "sourceMode": "public-actions",
   "revision": "202612260954",
   "updated": "2026-12-26",
-  "indexUpdatedAt": "2026-12-26 10:09",
-  "manifestSha256": "558a2c068d3371dd36b9ca377c75da274f717b8a3aa2218495e1324b5c2510a8",
-  "channelCount": 54,
+  "indexUpdatedAt": "2026-12-26 10:36",
+  "manifestSha256": "01f52a399607d4e45b27f4d099c932fbc3f3cdf9e984bb8346d32c0d56600b3f",
+  "channelCount": 55,
   "manifest": {
     "schema": 8,
     "revision": "202612260954",
@@ -1525,9 +1525,35 @@
         "sort": 84,
         "featured": true,
         "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/e04b672c6d812aa11db9dff2ee7d1173b53515d3/apps/video/huanggua/assets/logo.png"
+      },
+      {
+        "id": "avporn",
+        "name": "AVPorn",
+        "version": "Test 1.0.0-test.1",
+        "desc": "AVPorn（aplovesoon.com）。官方 API 直连、绯红影院 UI、AES 封面与头像解密，完整还原日本/国产/短视频/短剧/女优/标签/合集与智能搜索。",
+        "path": "apps/video/avporn/avporn_local_test_v1_0_0_test_1_b10001.txt",
+        "entryType": "channel-group",
+        "channelsPath": "apps/video/avporn/channels.json",
+        "category": "video",
+        "categoryName": "视频",
+        "subCategory": "综合影院",
+        "tags": [
+          "本地",
+          "测试",
+          "视频",
+          "短剧",
+          "搜索",
+          "收藏",
+          "界面"
+        ],
+        "mode": "local",
+        "updatedAt": "2026-12-26",
+        "sort": 85,
+        "featured": true,
+        "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/c0027976c0d4d2c240c53334fdb4310a02a2b294/apps/video/avporn/assets/logo.png"
       }
     ],
-    "updatedAt": "2026-12-26 10:09"
+    "updatedAt": "2026-12-26 10:36"
   },
   "channels": {
     "apps/aggregate/rxing/channels.json": {
@@ -2170,6 +2196,37 @@
             "新增识别单帖多集 FV Player 选项卡（fv_flowplayer_tabs），完整保留「第一集 · 7:41」等分集名称与时长（如 357969 / 233326 / 196815）",
             "新增识别跨帖同系列动漫：优先解析 JNews「全部集數&漫畫」轮播（jeg_carousel_post，如 231817 完整 6 卷），并支持 Elementor 循环轮播（e-loop-item，自动过滤 >40 条的厂商大全）",
             "支持 aria-label 兜底标题与智能精简集数标签（如「第1巻」–「● 第6巻」），点击任意集数直接播放高清直连 HLS"
+          ]
+        }
+      ]
+    },
+    "apps/video/avporn/channels.json": {
+      "schema": 4,
+      "id": "avporn",
+      "name": "AVPorn",
+      "versionPolicy": "tiankong-two-channel-v1",
+      "updatedAt": "2026-12-26 10:36",
+      "channels": [
+        {
+          "name": "AVPorn",
+          "path": "apps/video/avporn/avporn_local_test_v1_0_0_test_1_b10001.txt",
+          "mode": "local",
+          "updatedAt": "2026-12-26",
+          "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/c0027976c0d4d2c240c53334fdb4310a02a2b294/apps/video/avporn/assets/logo.png",
+          "desc": "AVPorn（aplovesoon.com）。官方 REST API 直连，绯红影院主题 UI，内置 AES-128-CBC/ECB 封面与女优头像自动解密、多图床 CDN 与 4 镜像切换，完整还原日本AV、国产精选、短视频、短剧、女优库、标签排行、精品合集与智能搜索。",
+          "channel": "test",
+          "label": "测试版",
+          "id": "avporn-test",
+          "version": "1.0.0-test.1",
+          "baseVersion": "1.0.0",
+          "build": 10001,
+          "displayVersion": "测试版 1.0.0-test.1",
+          "recommended": true,
+          "highlights": [
+            "完整还原原站 12 大页面与功能：首页精选轮播/热门/最新/女优/新人/月榜/合集楼层、日本AV/国产精选分类与排序、短视频点击直播、短剧分集、女优档案与榜单、标签排行云、精品合集、智能搜索（番号精准匹配+女优卡片）",
+            "内置原生 AES-128-CBC/ECB 图片解密（零 && 安全回调），自动将 UUID 封面与女优头像切换至高速图床 CDN，实测解密为有效 JPEG",
+            "所有影片、短视频与短剧剧集均在点击时懒解析最新签名 HLS 地址，支持 4 个站点镜像与 4 个图床线路切换及一键连通诊断",
+            "严格屏蔽家庭乱伦、偷拍、AI 换脸及外链广告分类，并全链路执行安全词过滤"
           ]
         }
       ]
