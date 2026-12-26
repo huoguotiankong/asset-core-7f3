@@ -1755,9 +1755,9 @@
     {
       "id": "huangtui",
       "name": "黄推长视频",
-      "version": "Test 1.0.0-test.2",
-      "desc": "黄推长视频（134x.com）。单列 X/Twitter 风格长视频信息流，真实封面批量加载与缓存，默认最高画质原画 MP4 播放。",
-      "path": "apps/video/huangtui/huangtui_local_test_v1_0_0_test_2_b10002.txt",
+      "version": "Test 1.0.0-test.3",
+      "desc": "黄推长视频（134x.com）。单列 X/Twitter 风格长视频信息流，真实封面批量缓存，默认最高画质 HLS 直连秒开（失败自动回退官方代理）。",
+      "path": "apps/video/huangtui/huangtui_local_test_v1_0_0_test_3_b10003.txt",
       "entryType": "channel-group",
       "channelsPath": "apps/video/huangtui/channels.json",
       "category": "video",
@@ -1777,7 +1777,7 @@
       "updatedAt": "2026-12-26",
       "sort": 94,
       "featured": true,
-      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/cd073db0940bf2f475d8ebe820f1ad850d54bc8e/apps/video/huangtui/assets/logo.png"
+      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/c06f54ecf7187851e16e4b91bffb5091fabffcdd/apps/video/huangtui/assets/logo.png"
     },
     {
       "id": "xfuliji",
