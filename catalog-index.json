@@ -1,15 +1,15 @@
 {
   "schema": 2,
-  "sourceCommit": "",
-  "sourceMode": "worktree",
-  "revision": "202612262335",
+  "sourceCommit": "fed2370ba260ffb3ec420a24c27e772d83f14dea",
+  "sourceMode": "public-actions",
+  "revision": "20261226233554",
   "updated": "2026-12-26",
-  "indexUpdatedAt": "2026-12-26 23:19",
-  "manifestSha256": "a0035e10e1d402722b40c73c2cb65f89e73f92c5b62eb65b25be021303b12e70",
+  "indexUpdatedAt": "2026-12-26 23:35",
+  "manifestSha256": "76974690dd6d94d92322358ea0691526fd827883120bee984ef46a244c4a87ea",
   "channelCount": 78,
   "manifest": {
     "schema": 8,
-    "revision": "202612262335",
+    "revision": "20261226233554",
     "name": "天空的海阔云仓库",
     "updated": "2026-12-26",
     "taxonomy": {
@@ -433,16 +433,16 @@
       {
         "id": "hanime1",
         "name": "Hanime1",
-        "version": "Stable 2.0.1 / Test 2.2.0-test.8",
-        "desc": "Stable 2.0.1 / Build20040 已阶段性晋级；搜索链恢复，账号、片单、头像、更多回复和整体 UI 继续在 Test 迭代。",
-        "path": "apps/video/hanime1/hanime1_remote_stable_v6_b20040.txt",
+        "version": "Stable 2.2.0 / Test 2.2.0-test.8",
+        "desc": "本地运行，优化详情、选集、标签和漫画加载。",
+        "path": "apps/video/hanime1/hanime1_local_stable_2_2_0.txt",
         "entryType": "channel-group",
         "channelsPath": "apps/video/hanime1/channels.json",
         "category": "video",
         "categoryName": "视频",
         "subCategory": "动漫漫画",
         "tags": [
-          "远程",
+          "本地",
           "测试",
           "视频",
           "漫画",
@@ -455,7 +455,7 @@
           "版本",
           "界面"
         ],
-        "mode": "remote",
+        "mode": "local",
         "updatedAt": "2026-12-26",
         "sort": 30,
         "featured": true,
@@ -2148,7 +2148,7 @@
         "featured": false
       }
     ],
-    "updatedAt": "2026-12-26 23:19"
+    "updatedAt": "2026-12-26 23:35"
   },
   "channels": {
     "apps/aggregate/rxing/channels.json": {
@@ -3437,7 +3437,7 @@
       "id": "hanime1",
       "name": "Hanime1",
       "versionPolicy": "tiankong-two-channel-v1",
-      "updatedAt": "2026-12-26 23:19",
+      "updatedAt": "2026-12-26 23:35",
       "legacy": {
         "version": "1.2.1",
         "build": 12100,
@@ -3450,20 +3450,20 @@
           "label": "正式版",
           "id": "hanime1",
           "name": "Hanime1",
-          "version": "2.0.1",
-          "build": 20040,
-          "displayVersion": "Stable 2.0.1 · Build20040 · User-approved Test40 baseline",
-          "path": "apps/video/hanime1/hanime1_remote_stable_v6_b20040.txt",
-          "mode": "remote",
-          "updatedAt": "2026-08-22",
+          "version": "2.2.0",
+          "build": 22009,
+          "displayVersion": "正式版 2.2.0 · Build 22009",
+          "path": "apps/video/hanime1/hanime1_local_stable_2_2_0.txt",
+          "mode": "local",
+          "updatedAt": "2026-12-26",
           "recommended": true,
-          "desc": "阶段性正式基线；业务继续保持 Test40 已验证状态。Stable 仍走历史 Remote recovery chain，本轮不改正式版。",
+          "desc": "本地运行，优化详情、选集、标签和漫画加载。",
           "highlights": [
-            "搜索链与 Test40 性能隔离继续保持",
-            "上一 Stable 2.0.0 / Build20029 保留回退",
-            "本轮 Local-First 仅在 Test 验证"
+            "本地运行并保留用户数据",
+            "优化详情与选集播放",
+            "漫画支持网页加载与翻页"
           ],
-          "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/hanime1/assets/hanime1_official.svg"
+          "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/hanime1/assets/v2/logo.png"
         },
         {
           "channel": "test",
