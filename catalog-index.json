@@ -2,16 +2,16 @@
   "schema": 2,
   "sourceCommit": "",
   "sourceMode": "worktree",
-  "revision": "20261226235900",
-  "updated": "2026-12-26",
-  "indexUpdatedAt": "2026-12-26 23:35",
-  "manifestSha256": "aaad311ee72f3e333bb612a3446a20b9da92fe26a65eb2a686d7c9761da89dd2",
+  "revision": "20261227001000",
+  "updated": "2026-12-27",
+  "indexUpdatedAt": "2026-12-27",
+  "manifestSha256": "3c68eb7cf61f0095a4dbb16952f715443e25d86efbc3b3fc770b3ad4f40e4069",
   "channelCount": 78,
   "manifest": {
     "schema": 8,
-    "revision": "20261226235900",
+    "revision": "20261227001000",
     "name": "天空的海阔云仓库",
-    "updated": "2026-12-26",
+    "updated": "2026-12-27",
     "taxonomy": {
       "categories": [
         {
@@ -613,9 +613,9 @@
       {
         "id": "javdb-v3",
         "name": "JavDB v3",
-        "version": "Stable 4.1.2",
+        "version": "Stable 4.1.3",
         "desc": "正式版 4.0.0 保持不变。测试版 4.1.0-test.7 使用网页数据和海阔原生短评列表，支持原页重试，保留登录状态和本地数据。",
-        "path": "apps/video/javdb/javdb_v3_local_v412_b2026122602.txt",
+        "path": "apps/video/javdb/javdb_v3_local_v413_b2026122603.txt",
         "entryType": "channel-group",
         "channelsPath": "apps/video/javdb/channels.json",
         "category": "video",
@@ -635,7 +635,7 @@
           "界面"
         ],
         "mode": "local",
-        "updatedAt": "2026-12-26",
+        "updatedAt": "2026-12-27",
         "sort": 60,
         "featured": true,
         "icon": "https://javdb.com/favicon.ico",
@@ -4076,27 +4076,27 @@
       "id": "javdb-v3",
       "name": "JavDB v3",
       "versionPolicy": "tiankong-two-channel-v1",
-      "updatedAt": "2026-12-26",
+      "updatedAt": "2026-12-27",
       "channels": [
         {
           "channel": "stable",
           "label": "正式版",
           "id": "javdb-v3",
           "name": "JavDB v3",
-          "version": "4.1.2",
-          "build": 2026122602,
-          "displayVersion": "正式版 4.1.2",
-          "path": "apps/video/javdb/javdb_v3_local_v412_b2026122602.txt",
+          "version": "4.1.3",
+          "build": 2026122603,
+          "displayVersion": "正式版 4.1.3",
+          "path": "apps/video/javdb/javdb_v3_local_v413_b2026122603.txt",
           "mode": "local",
-          "updatedAt": "2026-12-26",
+          "updatedAt": "2026-12-27",
           "recommended": true,
           "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/javdb/assets/v4/logo.png",
-          "desc": "修复 4.1.1 登录态预览图被误判「暂无预览图」：移除会因嵌套 <div> 提前截断的 preview-images 正则，改用全页 tile-item 严格域名路径+图片后缀双重过滤，同时保留过滤相关推荐 /v/ 链接的能力。",
+          "desc": "修复带空格关键词（如 Coco Lovelock）被双重编码成 %2520 导致 0 结果，并全面优化搜索体验：新增结果页顶部内联搜索框、自动规范并去重搜索历史、扩展片商/系列/导演搜索页签及空结果一键切换。",
           "highlights": [
-            "修复登录态下预告片容器嵌套 <div> 导致预览图被截断的问题",
-            "保留相关推荐 /v/ 等非图片 tile-item 链接过滤，消除灰白空白块",
-            "pics:// 大图地址继续规范静态域名并去除 @Referer= 后缀",
-            "保留 4.1.1 及全部 13 版历史摘要，支持平滑升级"
+            "修复搜索关键词未解码导致带空格/特殊字符双重编码（%2520）无结果问题",
+            "搜索结果页顶部新增内联搜索框（回填当前词），无需返回即可改词重搜",
+            "自动解码并去重保存搜索历史（清理旧的 %20 记录，兼容全局搜索）",
+            "扩展片商 / 系列 / 导演搜索页签与空结果一键切换演员或全部影片"
           ],
           "promotedFrom": "4.1.0-test.7"
         },
