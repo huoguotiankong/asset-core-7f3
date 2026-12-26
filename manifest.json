@@ -1,6 +1,6 @@
 {
   "schema": 8,
-  "revision": "202612261108",
+  "revision": "202612261127",
   "name": "天空的海阔云仓库",
   "updated": "2026-12-26",
   "taxonomy": {
@@ -1593,7 +1593,33 @@
       "sort": 87,
       "featured": true,
       "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/0f74bd559ab04cace003335819f3be64d0f2fe6a/apps/video/mogu/assets/logo.png"
+    },
+    {
+      "name": "西瓜短剧",
+      "path": "apps/video/xiguaai/xiguaai_local_v100_test1.txt",
+      "mode": "local",
+      "updatedAt": "2026-12-26",
+      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/7a4ec3571f0bb5eb40d8a521340ae609ec059a85/apps/video/xiguaai/assets/logo.png",
+      "desc": "西瓜短剧 · 18+。原生选集、分集评论、题材榜单、收藏与想看。",
+      "id": "xiguaai",
+      "version": "Test 1.0.0-test.1",
+      "entryType": "channel-group",
+      "channelsPath": "apps/video/xiguaai/channels.json",
+      "category": "video",
+      "categoryName": "视频",
+      "subCategory": "综合内容",
+      "tags": [
+        "本地",
+        "测试",
+        "视频",
+        "搜索",
+        "收藏",
+        "短剧",
+        "选集"
+      ],
+      "sort": 88,
+      "featured": false
     }
   ],
-  "updatedAt": "2026-12-26 11:22"
+  "updatedAt": "2026-12-26 11:27"
 }
