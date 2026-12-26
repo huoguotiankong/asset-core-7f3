@@ -1,12 +1,12 @@
 {
   "schema": 2,
-  "sourceCommit": "1512c2e9b9f761363517a8f2fb853b95d3385c54",
+  "sourceCommit": "0de79bf6fa75ea98a0dc5e8464675e0283ea1596",
   "sourceMode": "public-actions",
   "revision": "202612261141",
   "updated": "2026-12-26",
-  "indexUpdatedAt": "2026-12-26 11:52",
-  "manifestSha256": "e691d028afd6241fe4961a5f399d3a3b51e72c50999e6aee704b4f32a9c6f96c",
-  "channelCount": 60,
+  "indexUpdatedAt": "2026-12-26 12:05",
+  "manifestSha256": "44e4c49d7f7c03e1d4bb2fc284c798e2c1ce0adff4f96c7008a708fe55efbbbd",
+  "channelCount": 61,
   "manifest": {
     "schema": 8,
     "revision": "202612261141",
@@ -1680,9 +1680,36 @@
         "sort": 90,
         "featured": true,
         "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/34b2b65cf3b5a95fabf3ba9b22bac08636ed56a9/apps/video/pornlulu/assets/logo.png"
+      },
+      {
+        "id": "xiongmao",
+        "name": "熊猫视频",
+        "version": "Test 1.0.0-test.1",
+        "desc": "熊猫视频（gg11gg.com）。直连 JSON 接口，集传媒/视频/电影多线 HLS、图集 pics:// 与小说阅读于一体。",
+        "path": "apps/video/xiongmao/xiongmao_local_test_v1_0_0_test_1_b10001.txt",
+        "entryType": "channel-group",
+        "channelsPath": "apps/video/xiongmao/channels.json",
+        "category": "video",
+        "categoryName": "视频",
+        "subCategory": "综合影院",
+        "tags": [
+          "本地",
+          "测试",
+          "视频",
+          "图集",
+          "小说",
+          "搜索",
+          "收藏",
+          "界面"
+        ],
+        "mode": "local",
+        "updatedAt": "2026-12-26",
+        "sort": 91,
+        "featured": true,
+        "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/d19a3cd7e63560a730158ed7a6075c0960ff7214/apps/video/xiongmao/assets/logo.png"
       }
     ],
-    "updatedAt": "2026-12-26 11:52"
+    "updatedAt": "2026-12-26 12:05"
   },
   "channels": {
     "apps/aggregate/rxing/channels.json": {
@@ -3865,6 +3892,37 @@
             "精选、最新、追更与三类榜单",
             "按集播放、评论和选集记录",
             "可更换域名，真机播放待验"
+          ]
+        }
+      ]
+    },
+    "apps/video/xiongmao/channels.json": {
+      "schema": 4,
+      "id": "xiongmao",
+      "name": "熊猫视频",
+      "versionPolicy": "tiankong-two-channel-v1",
+      "updatedAt": "2026-12-26 12:05",
+      "channels": [
+        {
+          "name": "熊猫视频",
+          "path": "apps/video/xiongmao/xiongmao_local_test_v1_0_0_test_1_b10001.txt",
+          "mode": "local",
+          "updatedAt": "2026-12-26",
+          "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/d19a3cd7e63560a730158ed7a6075c0960ff7214/apps/video/xiongmao/assets/logo.png",
+          "desc": "熊猫视频（gg11gg.com）。直连官方 JSON 接口，支持传媒/视频/电影（多线 HLS 播放）、精选图集（pics:// 全屏看图 + 中文路径自动编码）与小说阅读（上下篇连读），自动过滤外部广告与不安全分类。",
+          "channel": "test",
+          "label": "测试版",
+          "id": "xiongmao-test",
+          "version": "1.0.0-test.1",
+          "baseVersion": "1.0.0",
+          "build": 10001,
+          "displayVersion": "测试版 1.0.0-test.1",
+          "recommended": true,
+          "highlights": [
+            "熊猫深海蓝金 UI（#19233F / #D97706），定制熊猫 Logo 与 12 枚本地磁盘缓存 PNG 图标",
+            "支持传媒、视频、电影多线 HLS 播放，可切换线路 1/2/3 与默认播放线路",
+            "内置精选图集（pics:// 全屏看图 + 中文图片路径 percent-encoding）与小说阅读（段落清洗 + 上下篇）",
+            "严格过滤站内 20 个外部广告菜单与不安全分类/关键词，支持视频/图集/小说三模搜索"
           ]
         }
       ]
