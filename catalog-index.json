@@ -1,12 +1,12 @@
 {
   "schema": 2,
-  "sourceCommit": "3d73ca57a5df1987d2e40ab8844db19b88b8112d",
+  "sourceCommit": "cec436b2454db0da355623d84cc9b9d3a6ae7fc5",
   "sourceMode": "public-actions",
   "revision": "202612261710",
   "updated": "2026-12-26",
-  "indexUpdatedAt": "2026-12-26 18:20",
-  "manifestSha256": "e57afce97f4e5876505d381afa51a9cd64b36a1cc8734294d8af59109cd6fd45",
-  "channelCount": 72,
+  "indexUpdatedAt": "2026-12-26 18:49",
+  "manifestSha256": "26af9c6629303cf1197444c6aec36b28973e33bba1ea1a01fe29cc5779a616b6",
+  "channelCount": 73,
   "manifest": {
     "schema": 8,
     "revision": "202612261710",
@@ -53,6 +53,33 @@
       ]
     },
     "items": [
+      {
+        "name": "2048成人短剧",
+        "path": "apps/video/ai2048/ai2048_local_v100_test1.txt",
+        "mode": "local",
+        "updatedAt": "2026-12-26",
+        "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/373db13f9d17cdfffe64aed61707668503b5e108/apps/video/ai2048/assets/logo.png",
+        "desc": "2048成人短剧 · 18+。短剧剧场、导演合集、双模式多集续播、XOR-100 解密与双线 HLS 原生播放。",
+        "id": "ai2048",
+        "version": "Test 1.0.0-test.1",
+        "entryType": "channel-group",
+        "channelsPath": "apps/video/ai2048/channels.json",
+        "category": "video",
+        "categoryName": "视频",
+        "subCategory": "综合内容",
+        "tags": [
+          "本地",
+          "测试",
+          "视频",
+          "短剧",
+          "导演",
+          "搜索",
+          "收藏",
+          "2048"
+        ],
+        "sort": 102,
+        "featured": true
+      },
       {
         "name": "porn吃瓜网",
         "path": "apps/video/porncgw/porncgw_local_v100_test1.txt",
@@ -2619,6 +2646,37 @@
             "8 枚本地高清 PNG 图标 · 樱花红全新 UI"
           ],
           "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/acfun/assets/v2/logo.png"
+        }
+      ]
+    },
+    "apps/video/ai2048/channels.json": {
+      "schema": 4,
+      "id": "ai2048",
+      "name": "2048成人短剧",
+      "versionPolicy": "tiankong-two-channel-v1",
+      "updatedAt": "2026-12-26 18:49",
+      "channels": [
+        {
+          "name": "2048成人短剧",
+          "path": "apps/video/ai2048/ai2048_local_v100_test1.txt",
+          "mode": "local",
+          "updatedAt": "2026-12-26",
+          "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/373db13f9d17cdfffe64aed61707668503b5e108/apps/video/ai2048/assets/logo.png",
+          "desc": "2048成人短剧 · 18+。短剧剧场、热播榜、导演合集、多集选集续播、视频库与吃瓜帖，内置 XOR-100 图片解密与双线 HLS 播放。",
+          "channel": "test",
+          "label": "测试版",
+          "id": "ai2048-test",
+          "version": "1.0.0-test.1",
+          "baseVersion": "1.0.0",
+          "build": 10001,
+          "displayVersion": "测试版 1.0.0-test.1",
+          "recommended": true,
+          "highlights": [
+            "全新开发 Local-First 小程序：电光紫 #7C3AED 主题与 180×180 品牌图标，聚焦短剧剧场体验",
+            "完整覆盖短剧剧场 / 最新更新 / 全部短剧（最热·最新·高分）/ 热播榜 / 导演与代表作品 / 视频库 / 吃瓜帖 7 大板块",
+            "内置 XOR-100（2020-zq3-888）图片解密（Packages.java.* 零 && 写法）与 gwbe + 官方代理双线 M3U8 播放",
+            "短剧详情支持追更/收藏/稍看/续播记录/正倒序及完整集名·精简网格双模式选集，支持 API 自动发现与播放诊断"
+          ]
         }
       ]
     },
