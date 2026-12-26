@@ -1,15 +1,15 @@
 {
   "schema": 2,
-  "sourceCommit": "cb8941b47893187e9fa0a89f985a3c301df7b95a",
+  "sourceCommit": "41cd33d63a272303fee715e615f2f9edb36101a7",
   "sourceMode": "public-actions",
-  "revision": "202612261141",
+  "revision": "202612261613",
   "updated": "2026-12-26",
-  "indexUpdatedAt": "2026-12-26 15:44",
-  "manifestSha256": "9ae5a17805744a33e6729a5be685640197a8e8d5532a583a21f08493c8081b95",
-  "channelCount": 66,
+  "indexUpdatedAt": "2026-12-26 16:13",
+  "manifestSha256": "ca0777078537074a3fd748e5605fa47868305a7876c4a20a9aeb774ca7daa2d1",
+  "channelCount": 67,
   "manifest": {
     "schema": 8,
-    "revision": "202612261141",
+    "revision": "202612261613",
     "name": "天空的海阔云仓库",
     "updated": "2026-12-26",
     "taxonomy": {
@@ -1841,9 +1841,36 @@
         "sort": 96,
         "featured": true,
         "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/78497d0cd96561e270118d902dfa6f1db6005784/apps/video/cableav/assets/logo.png"
+      },
+      {
+        "name": "MAX成人短剧",
+        "path": "apps/video/maxduanju/maxduanju_local_v100_test1.txt",
+        "mode": "local",
+        "updatedAt": "2026-12-26",
+        "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/792139931107f0826a0eb0a8ca6d487e1c6462ff/apps/video/maxduanju/assets/logo.png",
+        "desc": "MAX成人短剧 · 18+。精选、热播、连载、标签检索、原生选集和本地片单。",
+        "id": "maxduanju",
+        "version": "Test 1.0.0-test.1",
+        "entryType": "channel-group",
+        "channelsPath": "apps/video/maxduanju/channels.json",
+        "category": "video",
+        "categoryName": "视频",
+        "subCategory": "综合内容",
+        "tags": [
+          "本地",
+          "测试",
+          "视频",
+          "搜索",
+          "收藏",
+          "短剧",
+          "选集",
+          "MAX"
+        ],
+        "sort": 97,
+        "featured": false
       }
     ],
-    "updatedAt": "2026-12-26 13:58"
+    "updatedAt": "2026-12-26 16:13"
   },
   "channels": {
     "apps/aggregate/rxing/channels.json": {
@@ -3363,6 +3390,36 @@
             "按当前作品加载播放清单，失败时保留网页入口",
             "播放独立成行，标题显示作品名",
             "补齐应用图标，收藏与稍后看改用星标和书签"
+          ]
+        }
+      ]
+    },
+    "apps/video/maxduanju/channels.json": {
+      "schema": 4,
+      "id": "maxduanju",
+      "name": "MAX成人短剧",
+      "versionPolicy": "tiankong-two-channel-v1",
+      "updatedAt": "2026-12-26 16:13",
+      "channels": [
+        {
+          "name": "MAX成人短剧",
+          "path": "apps/video/maxduanju/maxduanju_local_v100_test1.txt",
+          "mode": "local",
+          "updatedAt": "2026-12-26",
+          "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/792139931107f0826a0eb0a8ca6d487e1c6462ff/apps/video/maxduanju/assets/logo.png",
+          "desc": "MAX成人短剧 · 18+。精选、热播、连载、标签检索、原生选集和本地片单。",
+          "channel": "test",
+          "label": "测试版",
+          "id": "maxduanju-test",
+          "version": "1.0.0-test.1",
+          "baseVersion": "1.0.0",
+          "build": 10001,
+          "displayVersion": "测试版 1.0.0-test.1",
+          "recommended": true,
+          "highlights": [
+            "精选、最新、热播榜及五个频道",
+            "单集与分集播放，优先高清",
+            "可更换域名和图床，真机播放待验"
           ]
         }
       ]
