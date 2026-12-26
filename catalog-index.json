@@ -1,15 +1,15 @@
 {
   "schema": 2,
-  "sourceCommit": "6a305d18428789c175ec328cd7cb979aefccd6e8",
+  "sourceCommit": "3ea9d3636367703f7c6760b0943b0ff699cf79b5",
   "sourceMode": "public-actions",
-  "revision": "202612261108",
+  "revision": "202612261127",
   "updated": "2026-12-26",
-  "indexUpdatedAt": "2026-12-26 11:22",
-  "manifestSha256": "525159881a0d573f0d0cf077d6f13ca3731cab2ae92b4efd76b13fd6ddcc545d",
-  "channelCount": 57,
+  "indexUpdatedAt": "2026-12-26 11:27",
+  "manifestSha256": "d48781d84a716dae3c3dbd35289216532734298b5b67fcc3eea6be13fe464941",
+  "channelCount": 58,
   "manifest": {
     "schema": 8,
-    "revision": "202612261108",
+    "revision": "202612261127",
     "name": "天空的海阔云仓库",
     "updated": "2026-12-26",
     "taxonomy": {
@@ -1602,9 +1602,35 @@
         "sort": 87,
         "featured": true,
         "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/0f74bd559ab04cace003335819f3be64d0f2fe6a/apps/video/mogu/assets/logo.png"
+      },
+      {
+        "name": "西瓜短剧",
+        "path": "apps/video/xiguaai/xiguaai_local_v100_test1.txt",
+        "mode": "local",
+        "updatedAt": "2026-12-26",
+        "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/7a4ec3571f0bb5eb40d8a521340ae609ec059a85/apps/video/xiguaai/assets/logo.png",
+        "desc": "西瓜短剧 · 18+。原生选集、分集评论、题材榜单、收藏与想看。",
+        "id": "xiguaai",
+        "version": "Test 1.0.0-test.1",
+        "entryType": "channel-group",
+        "channelsPath": "apps/video/xiguaai/channels.json",
+        "category": "video",
+        "categoryName": "视频",
+        "subCategory": "综合内容",
+        "tags": [
+          "本地",
+          "测试",
+          "视频",
+          "搜索",
+          "收藏",
+          "短剧",
+          "选集"
+        ],
+        "sort": 88,
+        "featured": false
       }
     ],
-    "updatedAt": "2026-12-26 11:22"
+    "updatedAt": "2026-12-26 11:27"
   },
   "channels": {
     "apps/aggregate/rxing/channels.json": {
@@ -3697,6 +3723,36 @@
             "支持首页双分区、最新、精选、四大分类与最新/最热/高分三排序",
             "实时解析 player_data 时效签名 MP4 直链（自动兼容加密解码与 CDN 302 跳转）",
             "内置 470+ 标签广场本地筛选、按需加载站内评论、预览图集与收藏/稍后看/历史"
+          ]
+        }
+      ]
+    },
+    "apps/video/xiguaai/channels.json": {
+      "schema": 4,
+      "id": "xiguaai",
+      "name": "西瓜短剧",
+      "versionPolicy": "tiankong-two-channel-v1",
+      "updatedAt": "2026-12-26 11:27",
+      "channels": [
+        {
+          "name": "西瓜短剧",
+          "path": "apps/video/xiguaai/xiguaai_local_v100_test1.txt",
+          "mode": "local",
+          "updatedAt": "2026-12-26",
+          "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/7a4ec3571f0bb5eb40d8a521340ae609ec059a85/apps/video/xiguaai/assets/logo.png",
+          "desc": "西瓜短剧 · 18+。原生选集、分集评论、题材榜单、收藏与想看。",
+          "channel": "test",
+          "label": "测试版",
+          "id": "xiguaai-test",
+          "version": "1.0.0-test.1",
+          "baseVersion": "1.0.0",
+          "build": 10001,
+          "displayVersion": "测试版 1.0.0-test.1",
+          "recommended": true,
+          "highlights": [
+            "精选、最新、追更与三类榜单",
+            "按集播放、评论和选集记录",
+            "可更换域名，真机播放待验"
           ]
         }
       ]
