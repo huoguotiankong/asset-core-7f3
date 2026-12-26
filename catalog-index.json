@@ -1,12 +1,12 @@
 {
   "schema": 2,
-  "sourceCommit": "d20f31afa5b1e6b3193d475bb1f4419a12c39b87",
+  "sourceCommit": "40e2e4fafe3a558d798457c497f7ef79aef9a6b7",
   "sourceMode": "public-actions",
   "revision": "202612261141",
   "updated": "2026-12-26",
-  "indexUpdatedAt": "2026-12-26 14:12",
-  "manifestSha256": "99d8b3e5df1274d815373587b86308baf5cefe693532924efa58002bb5accc56",
-  "channelCount": 64,
+  "indexUpdatedAt": "2026-12-26 14:54",
+  "manifestSha256": "3e0ce6acda2f37565da5274cef35e91cdac88ca22c67c98466fbbcb2d590964b",
+  "channelCount": 65,
   "manifest": {
     "schema": 8,
     "revision": "202612261141",
@@ -1787,6 +1787,33 @@
         "sort": 94,
         "featured": true,
         "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/cd073db0940bf2f475d8ebe820f1ad850d54bc8e/apps/video/huangtui/assets/logo.png"
+      },
+      {
+        "id": "xfuliji",
+        "name": "X福利姬",
+        "version": "Test 1.0.0-test.1",
+        "desc": "X福利姬（xfuliji.org）。清爽浅色 X/Twitter 图文视频信息流，热门用户、收藏夹、账号主页翻页、高清原图画廊与视频播放。",
+        "path": "apps/video/xfuliji/xfuliji_local_test_v1_0_0_test_1_b10001.txt",
+        "entryType": "channel-group",
+        "channelsPath": "apps/video/xfuliji/channels.json",
+        "category": "video",
+        "categoryName": "视频",
+        "subCategory": "综合影院",
+        "tags": [
+          "本地",
+          "测试",
+          "视频",
+          "图文",
+          "用户",
+          "收藏夹",
+          "搜索",
+          "界面"
+        ],
+        "mode": "local",
+        "updatedAt": "2026-12-26",
+        "sort": 95,
+        "featured": true,
+        "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/2ac3742d87ef8cbe8ea5db7285d1b18527edc834/apps/video/xfuliji/assets/logo.png"
       }
     ],
     "updatedAt": "2026-12-26 13:58"
@@ -4005,6 +4032,37 @@
           ],
           "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/xchina/assets/v1/logo.png",
           "baseVersion": "1.0.0-test.4"
+        }
+      ]
+    },
+    "apps/video/xfuliji/channels.json": {
+      "schema": 4,
+      "id": "xfuliji",
+      "name": "X福利姬",
+      "versionPolicy": "tiankong-two-channel-v1",
+      "updatedAt": "2026-12-26 14:54",
+      "channels": [
+        {
+          "name": "X福利姬",
+          "path": "apps/video/xfuliji/xfuliji_local_test_v1_0_0_test_1_b10001.txt",
+          "mode": "local",
+          "updatedAt": "2026-12-26",
+          "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/2ac3742d87ef8cbe8ea5db7285d1b18527edc834/apps/video/xfuliji/assets/logo.png",
+          "desc": "X福利姬（xfuliji.org）。还原原站清爽浅色 X/Twitter 图文视频信息流（#F41032 / #EFF6FF），支持热门内容、最新更新、热门用户、热门收藏夹、账号主页游标翻页、高清原图画廊与 HLS 视频直链播放。",
+          "channel": "test",
+          "label": "测试版",
+          "id": "xfuliji-test",
+          "version": "1.0.0-test.1",
+          "baseVersion": "1.0.0",
+          "build": 10001,
+          "displayVersion": "测试版 1.0.0-test.1",
+          "recommended": true,
+          "highlights": [
+            "还原 XFuLiJi 浅色 X/Twitter 图文视频流 UI（绯红 #F41032 X 标识 + 12 枚磁盘缓存 PNG 图标 + 皇家蓝话题胶囊），支持信息流/双列切换",
+            "覆盖热门内容（/ 与 /list）、最新更新（/latest）、热门用户、热门收藏夹（/favorites 与合集详情）、推文详情与相关推荐、账号主页游标翻页",
+            "自动将缩略图升级为高清 name=large 原图，支持多图 pics:// 滑动大图预览与 video.twimg.com HLS 高清视频直链播放",
+            "内置严格安全过滤（自动拦截不安全关键词、推文、用户与收藏夹），支持本地收藏推文、关注账号、浏览历史与搜索历史"
+          ]
         }
       ]
     },
