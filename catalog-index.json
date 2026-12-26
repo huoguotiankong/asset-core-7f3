@@ -1,12 +1,12 @@
 {
   "schema": 2,
-  "sourceCommit": "2f3ea281f99cb4900264dd80594bfb181e668009",
+  "sourceCommit": "1512c2e9b9f761363517a8f2fb853b95d3385c54",
   "sourceMode": "public-actions",
   "revision": "202612261141",
   "updated": "2026-12-26",
-  "indexUpdatedAt": "2026-12-26 11:41",
-  "manifestSha256": "1cc974e56664b224139abe5c7ce16a9da45b17858f3edc56b58e04f7547200d5",
-  "channelCount": 59,
+  "indexUpdatedAt": "2026-12-26 11:52",
+  "manifestSha256": "e691d028afd6241fe4961a5f399d3a3b51e72c50999e6aee704b4f32a9c6f96c",
+  "channelCount": 60,
   "manifest": {
     "schema": 8,
     "revision": "202612261141",
@@ -1654,9 +1654,35 @@
         ],
         "sort": 89,
         "featured": false
+      },
+      {
+        "id": "pornlulu",
+        "name": "Pornlulu",
+        "version": "Test 1.0.0-test.1",
+        "desc": "Pornlulu（pornlulu.net）。紫罗兰 UI、56 个安全分类筛选、4 档排序、最高画质 HLS 直连播放与连播跳转。",
+        "path": "apps/video/pornlulu/pornlulu_local_test_v1_0_0_test_1_b10001.txt",
+        "entryType": "channel-group",
+        "channelsPath": "apps/video/pornlulu/channels.json",
+        "category": "video",
+        "categoryName": "视频",
+        "subCategory": "综合影院",
+        "tags": [
+          "本地",
+          "测试",
+          "视频",
+          "分类",
+          "搜索",
+          "收藏",
+          "界面"
+        ],
+        "mode": "local",
+        "updatedAt": "2026-12-26",
+        "sort": 90,
+        "featured": true,
+        "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/34b2b65cf3b5a95fabf3ba9b22bac08636ed56a9/apps/video/pornlulu/assets/logo.png"
       }
     ],
-    "updatedAt": "2026-12-26 11:41"
+    "updatedAt": "2026-12-26 11:52"
   },
   "channels": {
     "apps/aggregate/rxing/channels.json": {
@@ -3399,6 +3425,37 @@
             "新增复制专用 PNG 图标（共 10 枚），扩充拉丁实体解码，全站 x5:// 统一替换 web://"
           ],
           "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/pornhub/assets/v1/logo.png"
+        }
+      ]
+    },
+    "apps/video/pornlulu/channels.json": {
+      "schema": 4,
+      "id": "pornlulu",
+      "name": "Pornlulu",
+      "versionPolicy": "tiankong-two-channel-v1",
+      "updatedAt": "2026-12-26 11:52",
+      "channels": [
+        {
+          "name": "Pornlulu",
+          "path": "apps/video/pornlulu/pornlulu_local_test_v1_0_0_test_1_b10001.txt",
+          "mode": "local",
+          "updatedAt": "2026-12-26",
+          "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/34b2b65cf3b5a95fabf3ba9b22bac08636ed56a9/apps/video/pornlulu/assets/logo.png",
+          "desc": "Pornlulu（pornlulu.net）。紫罗兰影院 UI、56 个安全分类与 4 档排序、最高画质 HLS 直连播放、上一部/下一部连播，搜索自动兼容 HTTP 492 人机验证提示与本地分类/缓存匹配。",
+          "channel": "test",
+          "label": "测试版",
+          "id": "pornlulu-test",
+          "version": "1.0.0-test.1",
+          "baseVersion": "1.0.0",
+          "build": 10001,
+          "displayVersion": "测试版 1.0.0-test.1",
+          "recommended": true,
+          "highlights": [
+            "紫罗兰品牌 UI（#8A5CFF），12 枚本地磁盘缓存 PNG 图标，零原始 HTML 泄漏",
+            "支持 56 个安全分类分组浏览（严格屏蔽不安全分类与关键词）及 4 档排序（最新 / 最多播放 / 热门推荐 / 最多点赞）",
+            "详情页自动清理标题 Vue 模板占位符，支持最高画质 HLS 直连播放、上一部/下一部跳转、收藏/稍后再看/观看历史",
+            "搜索支持实时请求与 HTTP 492 人机验证友好降级（内置浏览器链接 + 本地分类与影片缓存匹配）"
+          ]
         }
       ]
     },
