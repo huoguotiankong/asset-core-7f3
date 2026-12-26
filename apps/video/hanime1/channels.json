@@ -3,7 +3,7 @@
   "id": "hanime1",
   "name": "Hanime1",
   "versionPolicy": "tiankong-two-channel-v1",
-  "updatedAt": "2026-12-26 23:11",
+  "updatedAt": "2026-12-26 23:19",
   "legacy": {
     "version": "1.2.1",
     "build": 12100,
@@ -36,19 +36,19 @@
       "label": "测试版",
       "id": "hanime1-test",
       "name": "Hanime1",
-      "version": "2.2.0-test.7",
+      "version": "2.2.0-test.8",
       "baseVersion": "2.0.1",
-      "build": 22007,
-      "displayVersion": "测试版 2.2.0-test.7 · Build 22007",
-      "path": "apps/video/hanime1/hanime1_local_test_2_2_0_test_7.txt",
+      "build": 22008,
+      "displayVersion": "测试版 2.2.0-test.8 · Build 22008",
+      "path": "apps/video/hanime1/hanime1_local_test_2_2_0_test_8.txt",
       "mode": "local",
       "updatedAt": "2026-12-26",
       "recommended": false,
-      "desc": "修复长集名点击无响应，按影片 ID 播放所选集。",
+      "desc": "修复漫画空列表和验证入口，增加网页加载、文字模式和分页。",
       "highlights": [
-        "长集名改用播放按钮",
-        "识别卷号和末尾集数",
-        "保留详情与标签缓存"
+        "漫画首页空列表自动重试",
+        "网页加载与文字列表",
+        "修正验证入口并支持翻页"
       ],
       "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/hanime1/assets/v2/logo.png"
     }
