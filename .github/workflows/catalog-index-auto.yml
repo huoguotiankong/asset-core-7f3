@@ -9,6 +9,8 @@ on:
       - 'apps/**/channels*.json'
       - 'shared/**/channels*.json'
       - 'scripts/build-catalog-index.js'
+      - 'scripts/refresh-catalog-cdn.js'
+      - 'catalog-index.json'
       - '.github/workflows/catalog-index-auto.yml'
   workflow_dispatch:
     inputs:
@@ -27,13 +29,13 @@ concurrency:
 jobs:
   sync-catalog-index:
     runs-on: ubuntu-24.04
-    timeout-minutes: 5
+    timeout-minutes: 12
     steps:
       - name: Checkout public distribution main
         uses: actions/checkout@v4
         with:
           ref: main
-          fetch-depth: 1
+          fetch-depth: 2
 
       - name: Setup Node.js
         uses: actions/setup-node@v4
@@ -45,6 +47,7 @@ jobs:
           FORCE_REFRESH: ${{ inputs.force_refresh_meta }}
         run: |
           set -euo pipefail
+          cp catalog-index.json "$RUNNER_TEMP/previous-index.json"
           if [ "$FORCE_REFRESH" = 'true' ]; then
             node scripts/build-catalog-index.js --root . --output catalog-index.json --commit "$GITHUB_SHA"
           else
@@ -64,3 +67,13 @@ jobs:
           git commit -m "chore(catalog): auto update catalog-index.json (${GITHUB_SHA:0:7})"
           git push origin HEAD:main
           echo "已自动推送 catalog-index.json（源提交 ${GITHUB_SHA}）。"
+
+      - name: Purge jsDelivr and verify published catalog and changed channels
+        env:
+          BEFORE_SHA: ${{ github.event.before }}
+        run: |
+          set -euo pipefail
+          if [[ "$BEFORE_SHA" =~ ^[a-f0-9]{40}$ && ! "$BEFORE_SHA" =~ ^0+$ ]] && ! git cat-file -e "$BEFORE_SHA^{commit}" 2>/dev/null; then
+            git fetch --depth=1 origin "$BEFORE_SHA"
+          fi
+          node scripts/refresh-catalog-cdn.js "$RUNNER_TEMP/previous-index.json"

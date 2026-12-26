@@ -1,6 +1,6 @@
 {
   "schema": 8,
-  "revision": "202612262319",
+  "revision": "202612262335",
   "name": "天空的海阔云仓库",
   "updated": "2026-12-26",
   "taxonomy": {
@@ -446,16 +446,16 @@
     {
       "id": "hanime1",
       "name": "Hanime1",
-      "version": "Stable 2.0.1 / Test 2.2.0-test.8",
-      "desc": "Stable 2.0.1 / Build20040 已阶段性晋级；搜索链恢复，账号、片单、头像、更多回复和整体 UI 继续在 Test 迭代。",
-      "path": "apps/video/hanime1/hanime1_remote_stable_v6_b20040.txt",
+      "version": "Stable 2.2.0 / Test 2.2.0-test.8",
+      "desc": "本地运行，优化详情、选集、标签和漫画加载。",
+      "path": "apps/video/hanime1/hanime1_local_stable_2_2_0.txt",
       "entryType": "channel-group",
       "channelsPath": "apps/video/hanime1/channels.json",
       "category": "video",
       "categoryName": "视频",
       "subCategory": "动漫漫画",
       "tags": [
-        "远程",
+        "本地",
         "测试",
         "视频",
         "漫画",
@@ -468,7 +468,7 @@
         "版本",
         "界面"
       ],
-      "mode": "remote",
+      "mode": "local",
       "updatedAt": "2026-12-26",
       "sort": 30,
       "featured": true,
@@ -2161,5 +2161,5 @@
       "featured": false
     }
   ],
-  "updatedAt": "2026-12-26 23:19"
+  "updatedAt": "2026-12-26 23:35"
 }
