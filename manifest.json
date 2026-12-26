@@ -1782,9 +1782,9 @@
     {
       "id": "xfuliji",
       "name": "X福利姬",
-      "version": "Test 1.0.0-test.1",
-      "desc": "X福利姬（xfuliji.org）。清爽浅色 X/Twitter 图文视频信息流，热门用户、收藏夹、账号主页翻页、高清原图画廊与视频播放。",
-      "path": "apps/video/xfuliji/xfuliji_local_test_v1_0_0_test_1_b10001.txt",
+      "version": "Test 1.0.0-test.2",
+      "desc": "X福利姬（xfuliji.org）。清爽浅色 X/Twitter 图文视频信息流，默认最高画质免选分辨率播放，支持热门用户、收藏夹与高清原图画廊。",
+      "path": "apps/video/xfuliji/xfuliji_local_test_v1_0_0_test_2_b10002.txt",
       "entryType": "channel-group",
       "channelsPath": "apps/video/xfuliji/channels.json",
       "category": "video",
@@ -1804,7 +1804,7 @@
       "updatedAt": "2026-12-26",
       "sort": 95,
       "featured": true,
-      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/2ac3742d87ef8cbe8ea5db7285d1b18527edc834/apps/video/xfuliji/assets/logo.png"
+      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/2b3024ec01da8a50b0d978ee5e51cc323cd5cf78/apps/video/xfuliji/assets/logo.png"
     }
   ],
   "updatedAt": "2026-12-26 13:58"
