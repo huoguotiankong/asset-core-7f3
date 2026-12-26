@@ -3,7 +3,7 @@
   "id": "hanime1",
   "name": "Hanime1",
   "versionPolicy": "tiankong-two-channel-v1",
-  "updatedAt": "2026-12-06 23:18",
+  "updatedAt": "2026-12-26 22:47",
   "legacy": {
     "version": "1.2.1",
     "build": 12100,
@@ -36,21 +36,19 @@
       "label": "测试版",
       "id": "hanime1-test",
       "name": "Hanime1",
-      "version": "2.2.0-test.4",
+      "version": "2.2.0-test.5",
       "baseVersion": "2.0.1",
-      "build": 22004,
-      "displayVersion": "测试版 2.2.0-test.4 · Build 22004 · Han1mePlus 增强版",
-      "path": "apps/video/hanime1/hanime1_local_test_2_2_0_test_4.txt",
+      "build": 22005,
+      "displayVersion": "测试版 2.2.0-test.5 · Build 22005",
+      "path": "apps/video/hanime1/hanime1_local_test_2_2_0_test_5.txt",
       "mode": "local",
-      "updatedAt": "2026-12-06",
+      "updatedAt": "2026-12-26",
       "recommended": false,
-      "desc": "根据真机截图深度优化 4 项 UI 与解析问题：修复片库「里番」标题显示为「影片 409202」；清除标题尾巴「- hanime2.one」；替换详情页异常黄色 B 播放图标为玫红「▶ 立即播放」并补齐本地收藏/稍后再看/观影统计；优化片库玫红高亮筛选与搜索框提示文案。",
+      "desc": "默认使用 hanime169.net 的 /enter 入口。优化镜像、选集、评论和详情布局。",
       "highlights": [
-        "官方 Han1mePlus PNG 图标 + 10 枚本地 96x96 玫红 PNG 导航图标，彻底消除远程 GitHub SVG 加载依赖",
-        "同步 Han1mePlus 完整筛选词库：10 类型 / 10 排序 / 9 时长 / 7 时间段 / 7 大类 235+ 官方标签（支持多选与宽泛/精确匹配切换）",
-        "新增 6 个月新番预告月历切换、首页快捷导航栏、本地搜索历史与热门标签直达",
-        "新增「观影统计与本地片库」子页面（无需登录即可本地收藏、稍后再看、统计最常看 TOP10 标签）与默认画质偏好（1080P/720P/480P）",
-        "支持 4 站镜像一键切换（hanime1.me / hanime1.com / hanimeone.me / hanime169.net），完整保留账号、漫画、评论与 Cloudflare 验证能力"
+        "默认 169，手选镜像对首页与详情生效",
+        "按影片 ID 对应集名，详情按钮改为两列",
+        "复用评论请求，区分主评论数和总数，修复表情解码"
       ],
       "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/hanime1/assets/v2/logo.png"
     }

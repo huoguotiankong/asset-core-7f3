@@ -1,6 +1,6 @@
 {
   "schema": 8,
-  "revision": "202612262211",
+  "revision": "202612262247",
   "name": "天空的海阔云仓库",
   "updated": "2026-12-26",
   "taxonomy": {
@@ -446,7 +446,7 @@
     {
       "id": "hanime1",
       "name": "Hanime1",
-      "version": "Stable 2.0.1 / Test 2.0.0-test.40",
+      "version": "Stable 2.0.1 / Test 2.2.0-test.5",
       "desc": "Stable 2.0.1 / Build20040 已阶段性晋级；搜索链恢复，账号、片单、头像、更多回复和整体 UI 继续在 Test 迭代。",
       "path": "apps/video/hanime1/hanime1_remote_stable_v6_b20040.txt",
       "entryType": "channel-group",
@@ -469,7 +469,7 @@
         "界面"
       ],
       "mode": "remote",
-      "updatedAt": "2026-12-05",
+      "updatedAt": "2026-12-26",
       "sort": 30,
       "featured": true,
       "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/hanime1/assets/hanime1_official.svg"
@@ -2161,5 +2161,5 @@
       "featured": false
     }
   ],
-  "updatedAt": "2026-12-26 22:11"
+  "updatedAt": "2026-12-26 22:47"
 }
