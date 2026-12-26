@@ -1,12 +1,12 @@
 {
   "schema": 2,
-  "sourceCommit": "66b7d30926b5f67edd748d3d859ce4ab9dd6523f",
+  "sourceCommit": "95255617f3aa718fa633bb206a164fb232e30ba9",
   "sourceMode": "public-actions",
   "revision": "202612261710",
   "updated": "2026-12-26",
-  "indexUpdatedAt": "2026-12-26 19:05",
-  "manifestSha256": "931d88998efb5e3c5f2c0eb3210bd88e1dcd77718d4bc9c3d57cfdc3bbe09406",
-  "channelCount": 74,
+  "indexUpdatedAt": "2026-12-26 20:10",
+  "manifestSha256": "f3d78c5ea8cc86bec9e27a684478aa1b7a222043b316838fc90ffe7fb236ed4d",
+  "channelCount": 75,
   "manifest": {
     "schema": 8,
     "revision": "202612261710",
@@ -53,6 +53,35 @@
       ]
     },
     "items": [
+      {
+        "name": "牛C网",
+        "path": "apps/video/niuc/niuc_local_v100_test1.txt",
+        "mode": "local",
+        "updatedAt": "2026-12-26",
+        "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/8a1ca6b58da1dace75045ea61f370e141c382069/apps/video/niuc/assets/logo.png",
+        "desc": "牛C网 · 18+。PikPak 直连 PikPak 小程序，磁力链接一键调用 PikPak / 115 / 迅雷 / 光鸭云盘。",
+        "id": "niuc",
+        "version": "Test 1.0.0-test.1",
+        "entryType": "channel-group",
+        "channelsPath": "apps/video/niuc/channels.json",
+        "category": "video",
+        "categoryName": "视频",
+        "subCategory": "综合内容",
+        "tags": [
+          "本地",
+          "测试",
+          "视频",
+          "PikPak",
+          "磁力",
+          "115",
+          "迅雷",
+          "光鸭",
+          "搜索",
+          "收藏"
+        ],
+        "sort": 104,
+        "featured": true
+      },
       {
         "name": "黄桃短剧",
         "path": "apps/video/huangtao/huangtao_local_v100_test1.txt",
@@ -3901,6 +3930,37 @@
             "修复中文翻页，欧美和国产区补齐内容、女优、片商搜索"
           ],
           "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/myav/assets/v1/logo.png"
+        }
+      ]
+    },
+    "apps/video/niuc/channels.json": {
+      "schema": 4,
+      "id": "niuc",
+      "name": "牛C网",
+      "versionPolicy": "tiankong-two-channel-v1",
+      "updatedAt": "2026-12-26 20:10",
+      "channels": [
+        {
+          "name": "牛C网",
+          "path": "apps/video/niuc/niuc_local_v100_test1.txt",
+          "mode": "local",
+          "updatedAt": "2026-12-26",
+          "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/8a1ca6b58da1dace75045ea61f370e141c382069/apps/video/niuc/assets/logo.png",
+          "desc": "牛C网 · 18+。PikPak 直连 PikPak 小程序播放，磁力链接一键调用 PikPak / 115 / 迅雷 / 光鸭云盘 小程序，覆盖 11 大分类与分页搜索。",
+          "channel": "test",
+          "label": "测试版",
+          "id": "niuc-test",
+          "version": "1.0.0-test.1",
+          "baseVersion": "1.0.0",
+          "build": 10001,
+          "displayVersion": "测试版 1.0.0-test.1",
+          "recommended": true,
+          "highlights": [
+            "全新开发 Local-First 小程序：海洋青蓝 #0284C7 主题与 180×180 云朵播放品牌图标，覆盖 11 大分类与分页搜索",
+            "PikPak 分享链接直连 PikPak 小程序（hiker://page/fxlj?rule=PikPak&realurl=...），自动排除推广链并提取密码",
+            "磁力链接一键调用 PikPak / 115（115.简）/ 迅雷 / 光鸭云盘（动态路由发现 + 剪贴板兜底），同时支持长按菜单与默认播放器设置",
+            "详情页过滤广告图标展示高清预览截图，支持收藏/稍看/历史、已装云盘检测与站点诊断"
+          ]
         }
       ]
     },
