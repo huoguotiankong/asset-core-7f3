@@ -1,12 +1,12 @@
 {
   "schema": 2,
-  "sourceCommit": "41cd33d63a272303fee715e615f2f9edb36101a7",
+  "sourceCommit": "ae4a2d729dbfd0466d8d48dd2b5080f3993502ee",
   "sourceMode": "public-actions",
   "revision": "202612261613",
   "updated": "2026-12-26",
-  "indexUpdatedAt": "2026-12-26 16:13",
-  "manifestSha256": "ca0777078537074a3fd748e5605fa47868305a7876c4a20a9aeb774ca7daa2d1",
-  "channelCount": 67,
+  "indexUpdatedAt": "2026-12-26 16:18",
+  "manifestSha256": "cb73c25077df60c6be0e439308b89ff134b1a04a63787b71fca8d2242fea8f96",
+  "channelCount": 68,
   "manifest": {
     "schema": 8,
     "revision": "202612261613",
@@ -1868,6 +1868,33 @@
         ],
         "sort": 97,
         "featured": false
+      },
+      {
+        "id": "xhamster",
+        "name": "xHamster",
+        "version": "Test 1.0.0-test.1",
+        "desc": "xHamster（zh.xhamster.com）。绯红珊瑚 UI，影片/创作者/片单分离收藏，封面分类、明星榜、频道、4K 超清与最高画质 HLS 直连播放。",
+        "path": "apps/video/xhamster/xhamster_local_test_v1_0_0_test_1_b10001.txt",
+        "entryType": "channel-group",
+        "channelsPath": "apps/video/xhamster/channels.json",
+        "category": "video",
+        "categoryName": "视频",
+        "subCategory": "综合影院",
+        "tags": [
+          "本地",
+          "测试",
+          "视频",
+          "分类",
+          "明星",
+          "频道",
+          "片单",
+          "界面"
+        ],
+        "mode": "local",
+        "updatedAt": "2026-12-26",
+        "sort": 97,
+        "featured": true,
+        "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/5fb09304ee59a14f885957416e9478f477026a9d/apps/video/xhamster/assets/logo.png"
       }
     ],
     "updatedAt": "2026-12-26 16:13"
@@ -4177,6 +4204,37 @@
             "保留独立音轨不静音：生成仅含单条最高清晰度的本地播放清单（保留对应 audio-128000 音轨绝对地址），跳过海阔分辨率弹窗",
             "兼容混流 HLS 与 MP4，解析失败时自动平滑回退主清单保证可播",
             "延续原站清爽浅色 X/Twitter 图文视频流 UI、高清原图画廊、热门用户/收藏夹、游标翻页与严格安全过滤"
+          ]
+        }
+      ]
+    },
+    "apps/video/xhamster/channels.json": {
+      "schema": 4,
+      "id": "xhamster",
+      "name": "xHamster",
+      "versionPolicy": "tiankong-two-channel-v1",
+      "updatedAt": "2026-12-26 16:18",
+      "channels": [
+        {
+          "name": "xHamster",
+          "path": "apps/video/xhamster/xhamster_local_test_v1_0_0_test_1_b10001.txt",
+          "mode": "local",
+          "updatedAt": "2026-12-26",
+          "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/5fb09304ee59a14f885957416e9478f477026a9d/apps/video/xhamster/assets/logo.png",
+          "desc": "xHamster（zh.xhamster.com）。绯红珊瑚主题 UI，参考 Pornhub / XVideos 实现影片、创作者、自定义片单分离收藏，覆盖全部分类、明星榜、精选频道、4K 超清、多维筛选搜索与默认最高画质音画合流 HLS 播放。",
+          "channel": "test",
+          "label": "测试版",
+          "id": "xhamster-test",
+          "version": "1.0.0-test.1",
+          "baseVersion": "1.0.0",
+          "build": 10001,
+          "displayVersion": "测试版 1.0.0-test.1",
+          "recommended": true,
+          "highlights": [
+            "绯红珊瑚品牌 UI（#E34449），定制 X-Play Logo 与 12 枚磁盘缓存 PNG 图标，浅色高对比胶囊，零原始 HTML 泄漏",
+            "直连 window.initials JSON 数据：首页 6 大推荐/排行/4K 频道、封面分类、60 人/页明星榜、58+ 精选频道及 5 维搜索筛选",
+            "默认最高画质免选分辨率播放：自动通过 iOS UA 提取明文 H.265 音画合流最高分辨率 m3u8（如 1080p），支持 AV1 备用切换",
+            "「我的片库」实现 收藏影片 / 收藏创作者 / 我的片单 / 稍后再看 / 观看历史 五栏分离管理，支持创建与维护自定义片单"
           ]
         }
       ]
