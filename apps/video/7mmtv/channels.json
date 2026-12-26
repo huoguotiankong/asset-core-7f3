@@ -3,28 +3,27 @@
   "id": "7mmtv",
   "name": "7MMTV",
   "versionPolicy": "tiankong-two-channel-v1",
-  "updatedAt": "2026-12-26 21:42",
+  "updatedAt": "2026-12-26 22:02",
   "channels": [
     {
       "name": "7MMTV",
-      "path": "apps/video/7mmtv/7mmtv_local_v100_test1.txt",
+      "path": "apps/video/7mmtv/7mmtv_local_v100_test2.txt",
       "mode": "local",
       "updatedAt": "2026-12-26",
-      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/69b48e6f2b2d18d8b04dfc30fbe0fc99520ec5d7/apps/video/7mmtv/assets/logo.png",
+      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/a1c435cd7abeb343f1c51a62a93343da16b01cb1/apps/video/7mmtv/assets/logo.png",
       "desc": "7MMTV · 18+。无码破解、中字AV、有码、素人、无码厂牌与 H漫画，内置纯 ES5 AES-128-CBC 线路解密与多画质原生 HLS 直连。",
       "channel": "test",
       "label": "测试版",
       "id": "7mmtv-test",
-      "version": "1.0.0-test.1",
+      "version": "1.0.0-test.2",
       "baseVersion": "1.0.0",
-      "build": 10001,
-      "displayVersion": "测试版 1.0.0-test.1",
+      "build": 10002,
+      "displayVersion": "测试版 1.0.0-test.2",
       "recommended": true,
       "highlights": [
-        "参考原附件全新 Local-First 重构：玫瑰绯红 #E11D48 高对比浅底 UI 与 180×180 胶片 7MM 图标，彻底移除远程脚本与裸 HTML",
-        "零 eval / 零 getCryptoJS：内置纯 ES5 AES-128-CBC 解密引擎与 Packer 解包器，实测 SP / VH 线路均直连多画质原生 HLS",
-        "完整 9 大频道（首页精选 / 中字 / 破解 / 有码分类 / 素人6厂牌 / 无码12厂牌 / 国产 / 韩国直播 / H漫画），支持长按 10 秒预览与 H漫画 pics:// 阅读",
-        "完整详情页：预览剧照、简介、出演女优、制作商/发行商/导演、分类标签、相关推荐及本地可选「磁力君.简」快捷搜番号"
+        "修复 180×180 品牌 logo.png 的 PNG Chunk CRC32 编码错误，规则仓库与本地缓存图标正常显示",
+        "升级 BUILD 10002 自动刷新本地图标缓存，并补齐完整 PNG Chunk/CRC32/IDAT 解压单测",
+        "保留 9 大频道、零 eval 内置 AES-128-CBC 解密、多画质 SP/VH 原生 HLS 直连与 H漫画 pics:// 阅读"
       ]
     }
   ]

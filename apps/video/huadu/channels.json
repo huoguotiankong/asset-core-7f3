@@ -3,28 +3,27 @@
   "id": "huadu",
   "name": "花都影视",
   "versionPolicy": "tiankong-two-channel-v1",
-  "updatedAt": "2026-12-26 21:55",
+  "updatedAt": "2026-12-26 22:02",
   "channels": [
     {
       "name": "花都影视",
-      "path": "apps/video/huadu/huadu_local_v100_test1.txt",
+      "path": "apps/video/huadu/huadu_local_v100_test2.txt",
       "mode": "local",
       "updatedAt": "2026-12-26",
-      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/69e9bc3d453d6fc7db8fe1b49bfe8b6e1aba7912/apps/video/huadu/assets/logo.png",
+      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/a1c435cd7abeb343f1c51a62a93343da16b01cb1/apps/video/huadu/assets/logo.png",
       "desc": "花都影视 · 18+。聚合首页、动态安全分类导航、标签库与多线路 HLS 直连高清播放。",
       "channel": "test",
       "label": "测试版",
       "id": "huadu-test",
-      "version": "1.0.0-test.1",
+      "version": "1.0.0-test.2",
       "baseVersion": "1.0.0",
-      "build": 10001,
-      "displayVersion": "测试版 1.0.0-test.1",
+      "build": 10002,
+      "displayVersion": "测试版 1.0.0-test.2",
       "recommended": true,
       "highlights": [
-        "参考原附件全新 Local-First 重构：桃花洋红 #DB2777 高对比浅底 UI 与 180×180 五瓣桃花播放品牌图标",
-        "动态拉取并缓存站点分类导航（24h TTL + 安全兜底树），剥离零宽字符全链路自动过滤违规红线分类与内容",
-        "聚合首页（最新更新 / 热门 TOP / 精选分类）、分组子分类与最新/最热排序、分页标签库与独立 browse 列表页",
-        "详情页提取全部 CDN 线路，一键多线 #isVideo=true# 原生 HLS 播放，并附简介、相关标签与同类推荐"
+        "修复 180×180 品牌 logo.png 的 PNG Chunk CRC32 编码错误，规则仓库与本地缓存图标正常显示",
+        "升级 BUILD 10002 自动刷新本地图标缓存，并补齐完整 PNG Chunk/CRC32/IDAT 解压单测",
+        "保留聚合首页、动态安全分类导航、分页标签库与多线 HLS 原生高清播放"
       ]
     }
   ]
