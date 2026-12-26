@@ -1,12 +1,12 @@
 {
   "schema": 2,
-  "sourceCommit": "d492a1cebe300cd49fcbb06370c5e780148f042a",
+  "sourceCommit": "6a305d18428789c175ec328cd7cb979aefccd6e8",
   "sourceMode": "public-actions",
   "revision": "202612261108",
   "updated": "2026-12-26",
-  "indexUpdatedAt": "2026-12-26 11:08",
-  "manifestSha256": "89d88d1c5926d1ec8713fd3bda759d28fe4f9c56989fe59adf665d15708dc03a",
-  "channelCount": 56,
+  "indexUpdatedAt": "2026-12-26 11:22",
+  "manifestSha256": "525159881a0d573f0d0cf077d6f13ca3731cab2ae92b4efd76b13fd6ddcc545d",
+  "channelCount": 57,
   "manifest": {
     "schema": 8,
     "revision": "202612261108",
@@ -1576,9 +1576,35 @@
         ],
         "sort": 86,
         "featured": false
+      },
+      {
+        "id": "mogu",
+        "name": "蘑菇视频",
+        "version": "Test 1.0.0-test.1",
+        "desc": "蘑菇视频。AliDNS 自动追踪线路、MD5+AES-128 封面解密、短视频点击直接播放、8 大安全分类筛选与高清 HLS 直连。",
+        "path": "apps/video/mogu/mogu_local_test_v1_0_0_test_1_b10001.txt",
+        "entryType": "channel-group",
+        "channelsPath": "apps/video/mogu/channels.json",
+        "category": "video",
+        "categoryName": "视频",
+        "subCategory": "综合影院",
+        "tags": [
+          "本地",
+          "测试",
+          "视频",
+          "短视频",
+          "搜索",
+          "收藏",
+          "界面"
+        ],
+        "mode": "local",
+        "updatedAt": "2026-12-26",
+        "sort": 87,
+        "featured": true,
+        "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/0f74bd559ab04cace003335819f3be64d0f2fe6a/apps/video/mogu/assets/logo.png"
       }
     ],
-    "updatedAt": "2026-12-26 11:08"
+    "updatedAt": "2026-12-26 11:22"
   },
   "channels": {
     "apps/aggregate/rxing/channels.json": {
@@ -3027,6 +3053,38 @@
             "默认直连主站 missav.ai（支持 missav.ai / missav.live / missav.ws / missav9.net 四线路切换）",
             "完整演员收藏功能：「收藏」页分影片/演员两栏展示，女优页与长按均支持一键收藏",
             "醒目标识中字/无码流出/无码/英字/4K/VR标签；默认最高画质优先（支持 master 清单自动解析）"
+          ]
+        }
+      ]
+    },
+    "apps/video/mogu/channels.json": {
+      "schema": 4,
+      "id": "mogu",
+      "name": "蘑菇视频",
+      "versionPolicy": "tiankong-two-channel-v1",
+      "updatedAt": "2026-12-26 11:22",
+      "channels": [
+        {
+          "name": "蘑菇视频",
+          "path": "apps/video/mogu/mogu_local_test_v1_0_0_test_1_b10001.txt",
+          "mode": "local",
+          "updatedAt": "2026-12-26",
+          "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/0f74bd559ab04cace003335819f3be64d0f2fe6a/apps/video/mogu/assets/logo.png",
+          "desc": "蘑菇视频。内置 AliDNS 自动追踪最新接口域名、原生 AES-128-CBC（MD5 文件名密钥）封面与头像自动解密、8 大安全分类与 70+ 子分类筛选，短视频点击直接播放，长视频直连高清 HLS。",
+          "channel": "test",
+          "label": "测试版",
+          "id": "mogu-test",
+          "version": "1.0.0-test.1",
+          "baseVersion": "1.0.0",
+          "build": 10001,
+          "displayVersion": "测试版 1.0.0-test.1",
+          "recommended": true,
+          "highlights": [
+            "珊瑚玫瑰主题 UI（全宽 icon_1_left_pic 头部、规范输入框与纯文本 extra 配色，零原始 HTML 泄漏）",
+            "短视频频道（首页内切换与独立页）均支持点击封面直接播放高清 HLS，长按可收藏",
+            "内置 AliDNS（h5.mgsp.me）24 小时自动刷新接口地址与一键手动刷新、连通性诊断",
+            "原生零 && AES-128-CBC（MD5 文件名密钥）图片解密，实测封面与短视频封面解密为有效 JPEG",
+            "严格屏蔽暗网分组及高风险子分类，并在列表、详情推荐与搜索全链路执行安全词过滤"
           ]
         }
       ]
