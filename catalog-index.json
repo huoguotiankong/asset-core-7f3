@@ -1,11 +1,11 @@
 {
   "schema": 2,
-  "sourceCommit": "48d872bab3576412e9202a317f8359f97956d58b",
+  "sourceCommit": "72991039fb3f1335d1110bf9c8c77bdd18954e4a",
   "sourceMode": "public-actions",
   "revision": "202612261141",
   "updated": "2026-12-26",
-  "indexUpdatedAt": "2026-12-26 15:02",
-  "manifestSha256": "2cffa54c48e26bc2bee159f4f1bd3f0e56fca37f39bc6a0199592a8de4555789",
+  "indexUpdatedAt": "2026-12-26 15:15",
+  "manifestSha256": "594e931a08f7cebf1d55dbd360b59178ccb95612169f8e3039e2c7005a532ab1",
   "channelCount": 65,
   "manifest": {
     "schema": 8,
@@ -1764,9 +1764,9 @@
       {
         "id": "huangtui",
         "name": "黄推长视频",
-        "version": "Test 1.0.0-test.2",
-        "desc": "黄推长视频（134x.com）。单列 X/Twitter 风格长视频信息流，真实封面批量加载与缓存，默认最高画质原画 MP4 播放。",
-        "path": "apps/video/huangtui/huangtui_local_test_v1_0_0_test_2_b10002.txt",
+        "version": "Test 1.0.0-test.3",
+        "desc": "黄推长视频（134x.com）。单列 X/Twitter 风格长视频信息流，真实封面批量缓存，默认最高画质 HLS 直连秒开（失败自动回退官方代理）。",
+        "path": "apps/video/huangtui/huangtui_local_test_v1_0_0_test_3_b10003.txt",
         "entryType": "channel-group",
         "channelsPath": "apps/video/huangtui/channels.json",
         "category": "video",
@@ -1786,7 +1786,7 @@
         "updatedAt": "2026-12-26",
         "sort": 94,
         "featured": true,
-        "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/cd073db0940bf2f475d8ebe820f1ad850d54bc8e/apps/video/huangtui/assets/logo.png"
+        "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/c06f54ecf7187851e16e4b91bffb5091fabffcdd/apps/video/huangtui/assets/logo.png"
       },
       {
         "id": "xfuliji",
@@ -2880,28 +2880,28 @@
       "id": "huangtui",
       "name": "黄推长视频",
       "versionPolicy": "tiankong-two-channel-v1",
-      "updatedAt": "2026-12-26 14:12",
+      "updatedAt": "2026-12-26 15:15",
       "channels": [
         {
           "name": "黄推长视频",
-          "path": "apps/video/huangtui/huangtui_local_test_v1_0_0_test_2_b10002.txt",
+          "path": "apps/video/huangtui/huangtui_local_test_v1_0_0_test_3_b10003.txt",
           "mode": "local",
           "updatedAt": "2026-12-26",
-          "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/cd073db0940bf2f475d8ebe820f1ad850d54bc8e/apps/video/huangtui/assets/logo.png",
-          "desc": "黄推长视频（134x.com）。还原 134X 单列 X/Twitter 视频信息流，自动批量加载并缓存真实视频封面，默认最高画质原画 MP4 播放，支持 134X 免梯代理 / Twitter 直连双路线与官方相关推荐。",
+          "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/c06f54ecf7187851e16e4b91bffb5091fabffcdd/apps/video/huangtui/assets/logo.png",
+          "desc": "黄推长视频（134x.com）。单列 X/Twitter 风格长视频信息流，真实封面批量加载与缓存，默认锁定最高画质 HLS 直连播放（1–3小时长片秒开，失败自动回退 134X 官方代理）。",
           "channel": "test",
           "label": "测试版",
           "id": "huangtui-test",
-          "version": "1.0.0-test.2",
+          "version": "1.0.0-test.3",
           "baseVersion": "1.0.0",
-          "build": 10002,
-          "displayVersion": "测试版 1.0.0-test.2",
+          "build": 10003,
+          "displayVersion": "测试版 1.0.0-test.3",
           "recommended": true,
           "highlights": [
-            "补全真实视频封面：通过 FN_MEDIA（9c9bc939...）批量并发拉取并持久化缓存真实海报，告别头像兜底",
-            "还原 134X 原站单列 X/Twitter 推特信息流排版（作者栏 + 正文摘要 + 全宽封面 + 最高画质直播与数据栏），支持设置切换双列/左图",
-            "始终默认最高画质：自动锁定最高分辨率原画 MP4（如 1080p/720p），移除 360p/270p 杂项按钮并修复选中态对比度",
-            "修复 Seroval 转义导致的字面量 \\n，所有标签去除 # 前缀，详情页接入官方相关推荐 RPC（1db6dbf3...）"
+            "修复长视频播放失败：改用单档位本地最高画质清单（huangtui_best.m3u8），避开 8.5MB+ MP4 moov 探测超时与无后缀 /api/hls 协议误判",
+            "默认优先 Twitter 直连 HLS（实测提速约 5 倍，秒开 1–3 小时视频），保留独立音轨并跳过分辨率选择框",
+            "内置直连 ↔ 134X 官方代理自动回退机制，详情页保留「备用：HLS 代理」与最高画质「备用：MP4 直连」",
+            "延续真实封面并发补全与缓存、单列 X/Twitter 推特信息流排版、无 # 标签、零字面量 \\n 与官方相关推荐"
           ]
         }
       ]
