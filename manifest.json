@@ -1571,9 +1571,9 @@
     {
       "id": "mogu",
       "name": "蘑菇视频",
-      "version": "Test 1.0.0-test.1",
+      "version": "Test 1.0.0-test.2",
       "desc": "蘑菇视频。AliDNS 自动追踪线路、MD5+AES-128 封面解密、短视频点击直接播放、8 大安全分类筛选与高清 HLS 直连。",
-      "path": "apps/video/mogu/mogu_local_test_v1_0_0_test_1_b10001.txt",
+      "path": "apps/video/mogu/mogu_local_test_v1_0_0_test_2_b10002.txt",
       "entryType": "channel-group",
       "channelsPath": "apps/video/mogu/channels.json",
       "category": "video",
@@ -1592,7 +1592,7 @@
       "updatedAt": "2026-12-26",
       "sort": 87,
       "featured": true,
-      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/0f74bd559ab04cace003335819f3be64d0f2fe6a/apps/video/mogu/assets/logo.png"
+      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/50ffeb2af9343dd8a42b3de90334fa978f79d5b6/apps/video/mogu/assets/logo.png"
     },
     {
       "name": "西瓜短剧",
@@ -1621,5 +1621,5 @@
       "featured": false
     }
   ],
-  "updatedAt": "2026-12-26 11:27"
+  "updatedAt": "2026-12-26 11:33"
 }
