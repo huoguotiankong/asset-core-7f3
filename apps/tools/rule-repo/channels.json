@@ -6,25 +6,25 @@
   "updatedAt": "2026-12-26",
   "channels": [
     {
-      "targetVersion": "4.0.3",
+      "targetVersion": "4.0.4",
       "channel": "stable",
       "label": "正式版",
       "id": "rule-repo",
       "name": "我的规则仓库",
-      "version": "4.0.3",
-      "build": 505,
-      "displayVersion": "正式版 4.0.3",
-      "path": "apps/tools/rule-repo/rule_repo_local_v403_b505.txt",
+      "version": "4.0.4",
+      "build": 506,
+      "displayVersion": "正式版 4.0.4",
+      "path": "apps/tools/rule-repo/rule_repo_local_v404_b506.txt",
       "mode": "local",
       "updatedAt": "2026-12-26",
       "recommended": true,
       "icon": "https://cdn.jsdelivr.net/gh/huoguotiankong/asset-core-7f3@main/apps/tools/rule-repo/assets/icon.svg",
-      "desc": "彻底修复「全部已安装却只显示 3 个」、「JavDB v3 误报有新版」与「其它小程序新版不提示」：新增跨上下文 presence-cache.json / installed-cache.json，读取本机真实 rule.version 与 /releases/<ver>/main.js，严格 Semver 预发布比较与分通道更新检测，提供一键离线「扫描本机」按钮。",
+      "desc": "修复晋级正式版后误报 67 个可更新：inspectHostRule 优先按 channels.json Build 匹配本机真实版本与频道，不再被复用测试 main.js URL 误判；并移除历史 RC25 升级入口。",
       "highlights": [
-        "跨上下文持久化已安装扫描与导入记录（presence-cache.json / installed-cache.json）",
-        "读取本机真实规则版本与通道，消除 JavDB v3 旧记录导致的永久误报",
-        "修复 Semver 预发布比较（4.0.0 > 4.0.0-test.3）与分通道更新检测",
-        "详情页频道卡片标明「当前已安装 / 有新版」，管理与更新页新增一键「扫描本机」"
+        "优先按 rule.version Build 匹配本机真实版本与频道，消除晋级正式版后的误报更新",
+        "共享引擎 jav-playback 支持识别 promotedFrom 正式版状态",
+        "移除已过时的 规则仓库 RC25 升级 入口（79 -> 78 项）",
+        "兼容从 4.0.0 / 4.0.1 / 4.0.2 / 4.0.2-test.1 / 4.0.3-test.1 平滑升级"
       ],
       "promotedFrom": "4.0.3-test.1"
     },
