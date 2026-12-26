@@ -1943,13 +1943,13 @@
     },
     {
       "name": "柚子短剧",
-      "path": "apps/video/youzidj/youzidj_local_v100_test1.txt",
+      "path": "apps/video/youzidj/youzidj_local_v100_test2.txt",
       "mode": "local",
       "updatedAt": "2026-12-26",
-      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/d15ba257faba30d967dbbc00b366874f8a5b37a3/apps/video/youzidj/assets/logo.png",
-      "desc": "柚子短剧 · 18+。完整集名、同工作室作品、原生短评和追更。",
+      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/1be33975a51714b4d934df7069e7749d6ce0c0bb/apps/video/youzidj/assets/logo.png",
+      "desc": "柚子短剧 · 18+。修复集名点击无反应，重构详情页（首屏简介/图标栏/高亮Tab/双模式选集），5 官方镜像容灾与官方图标。",
       "id": "youzidj",
-      "version": "Test 1.0.0-test.1",
+      "version": "Test 1.0.0-test.2",
       "entryType": "channel-group",
       "channelsPath": "apps/video/youzidj/channels.json",
       "category": "video",
@@ -1969,5 +1969,5 @@
       "featured": false
     }
   ],
-  "updatedAt": "2026-12-26 17:10"
+  "updatedAt": "2026-12-26 17:30"
 }
