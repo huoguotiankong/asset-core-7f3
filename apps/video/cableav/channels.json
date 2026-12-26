@@ -1,0 +1,31 @@
+{
+  "schema": 4,
+  "id": "cableav",
+  "name": "CableAV",
+  "versionPolicy": "tiankong-two-channel-v1",
+  "updatedAt": "2026-12-26 15:34",
+  "channels": [
+    {
+      "name": "CableAV",
+      "path": "apps/video/cableav/cableav_local_test_v1_0_0_test_1_b10001.txt",
+      "mode": "local",
+      "updatedAt": "2026-12-26",
+      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/9edebe8832d66cfa22efe171506a14710ffdde7e/apps/video/cableav/assets/logo.png",
+      "desc": "CableAV（cableav.video）。黑金琥珀精美 UI，覆盖国产AV、探花、日本AV大全、自拍流出、网红直播、OnlyFans 八大频道与动态片商子分类、3500+ 女优名录、站长精选专场与高清 HLS 直连秒开。",
+      "channel": "test",
+      "label": "测试版",
+      "id": "cableav-test",
+      "version": "1.0.0-test.1",
+      "baseVersion": "1.0.0",
+      "build": 10001,
+      "displayVersion": "测试版 1.0.0-test.1",
+      "recommended": true,
+      "highlights": [
+        "黑金琥珀主题定制 C-Play Logo 与 12 枚磁盘缓存 PNG 图标，浅色高对比胶囊，零原始 HTML 泄漏",
+        "覆盖最近更新、热门排行、国产AV、探花、AV大全、自拍流出、网红直播、OnlyFans 八大频道 + 动态片商子分类 + 三维排序（最新/最多播放/最受欢迎）",
+        "内置 6 大站长精选专场、安全热门题材标签（无 # 前缀）与 3500+ 位女优三列肖像名录/检索/作品主页",
+        "详情页提取结构化番号/片商/主演信息与 related-pool 相关推荐，默认高清 HLS 直连播放（兼容多码率自动最高画质锁定）"
+      ]
+    }
+  ]
+}

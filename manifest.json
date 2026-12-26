@@ -1805,6 +1805,33 @@
       "sort": 95,
       "featured": true,
       "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/2b3024ec01da8a50b0d978ee5e51cc323cd5cf78/apps/video/xfuliji/assets/logo.png"
+    },
+    {
+      "id": "cableav",
+      "name": "CableAV",
+      "version": "Test 1.0.0-test.1",
+      "desc": "CableAV（cableav.video）。黑金琥珀 UI，八大频道 + 动态子分类 + 三维排序 + 3500+ 女优名录 + 站长精选 + 高清 HLS 直连。",
+      "path": "apps/video/cableav/cableav_local_test_v1_0_0_test_1_b10001.txt",
+      "entryType": "channel-group",
+      "channelsPath": "apps/video/cableav/channels.json",
+      "category": "video",
+      "categoryName": "视频",
+      "subCategory": "综合影院",
+      "tags": [
+        "本地",
+        "测试",
+        "视频",
+        "分类",
+        "女优",
+        "精选",
+        "搜索",
+        "界面"
+      ],
+      "mode": "local",
+      "updatedAt": "2026-12-26",
+      "sort": 96,
+      "featured": true,
+      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/9edebe8832d66cfa22efe171506a14710ffdde7e/apps/video/cableav/assets/logo.png"
     }
   ],
   "updatedAt": "2026-12-26 13:58"
