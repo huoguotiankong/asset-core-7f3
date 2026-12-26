@@ -1,11 +1,11 @@
 {
   "schema": 2,
-  "sourceCommit": "1f9dca8e846e11a0e85a62f606c79ca6c7104885",
+  "sourceCommit": "1645b74e5cfdbec22f0984782e578ba3ed49b53c",
   "sourceMode": "public-actions",
   "revision": "202612261628",
   "updated": "2026-12-26",
-  "indexUpdatedAt": "2026-12-26 16:28",
-  "manifestSha256": "4e6e92d8e7a784e5afcaabda1cbf48219d436ca5cf3d17ec6eb62b17d49882a8",
+  "indexUpdatedAt": "2026-12-26 16:40",
+  "manifestSha256": "5ff940275f039865d15c224a523c317290e4d5275623193fa337d41f1f0381b0",
   "channelCount": 69,
   "manifest": {
     "schema": 8,
@@ -1872,9 +1872,9 @@
       {
         "id": "xhamster",
         "name": "xHamster",
-        "version": "Test 1.0.0-test.1",
-        "desc": "xHamster（zh.xhamster.com）。绯红珊瑚 UI，影片/创作者/片单分离收藏，封面分类、明星榜、频道、4K 超清与最高画质 HLS 直连播放。",
-        "path": "apps/video/xhamster/xhamster_local_test_v1_0_0_test_1_b10001.txt",
+        "version": "Test 1.0.0-test.2",
+        "desc": "xHamster（zh.xhamster.com）。官方笑脸仓鼠图标，withStatusCode 状态码诊断、5 镜像自动容灾（含直连 zh.xhamster19.com）与最高画质 HLS 播放。",
+        "path": "apps/video/xhamster/xhamster_local_test_v1_0_0_test_2_b10002.txt",
         "entryType": "channel-group",
         "channelsPath": "apps/video/xhamster/channels.json",
         "category": "video",
@@ -1894,7 +1894,7 @@
         "updatedAt": "2026-12-26",
         "sort": 97,
         "featured": true,
-        "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/5fb09304ee59a14f885957416e9478f477026a9d/apps/video/xhamster/assets/logo.png"
+        "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/da4723d9b8755a64ba2fe5f78e2c70f6eea7b0c6/apps/video/xhamster/assets/logo.png"
       },
       {
         "name": "杏仁话题榜",
@@ -1924,7 +1924,7 @@
         "featured": false
       }
     ],
-    "updatedAt": "2026-12-26 16:28"
+    "updatedAt": "2026-12-26 16:40"
   },
   "channels": {
     "apps/aggregate/rxing/channels.json": {
@@ -4240,28 +4240,28 @@
       "id": "xhamster",
       "name": "xHamster",
       "versionPolicy": "tiankong-two-channel-v1",
-      "updatedAt": "2026-12-26 16:18",
+      "updatedAt": "2026-12-26 16:40",
       "channels": [
         {
           "name": "xHamster",
-          "path": "apps/video/xhamster/xhamster_local_test_v1_0_0_test_1_b10001.txt",
+          "path": "apps/video/xhamster/xhamster_local_test_v1_0_0_test_2_b10002.txt",
           "mode": "local",
           "updatedAt": "2026-12-26",
-          "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/5fb09304ee59a14f885957416e9478f477026a9d/apps/video/xhamster/assets/logo.png",
-          "desc": "xHamster（zh.xhamster.com）。绯红珊瑚主题 UI，参考 Pornhub / XVideos 实现影片、创作者、自定义片单分离收藏，覆盖全部分类、明星榜、精选频道、4K 超清、多维筛选搜索与默认最高画质音画合流 HLS 播放。",
+          "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/da4723d9b8755a64ba2fe5f78e2c70f6eea7b0c6/apps/video/xhamster/assets/logo.png",
+          "desc": "xHamster（zh.xhamster.com）。原站官方图标，补齐 withStatusCode 状态码诊断、5 官方镜像自动容灾（含直连 nginx 节点 zh.xhamster19.com）与设置页快捷切换/优选；保留影片、创作者、自定义片单分离收藏及最高画质 HLS 播放。",
           "channel": "test",
           "label": "测试版",
           "id": "xhamster-test",
-          "version": "1.0.0-test.1",
+          "version": "1.0.0-test.2",
           "baseVersion": "1.0.0",
-          "build": 10001,
-          "displayVersion": "测试版 1.0.0-test.1",
+          "build": 10002,
+          "displayVersion": "测试版 1.0.0-test.2",
           "recommended": true,
           "highlights": [
-            "绯红珊瑚品牌 UI（#E34449），定制 X-Play Logo 与 12 枚磁盘缓存 PNG 图标，浅色高对比胶囊，零原始 HTML 泄漏",
-            "直连 window.initials JSON 数据：首页 6 大推荐/排行/4K 频道、封面分类、60 人/页明星榜、58+ 精选频道及 5 维搜索筛选",
-            "默认最高画质免选分辨率播放：自动通过 iOS UA 提取明文 H.265 音画合流最高分辨率 m3u8（如 1080p），支持 AV1 备用切换",
-            "「我的片库」实现 收藏影片 / 收藏创作者 / 我的片单 / 稍后再看 / 观看历史 五栏分离管理，支持创建与维护自定义片单"
+            "修复真机 OkHttp fetch() 吞错仅提示「页面返回为空」的问题：启用 withStatusCode 状态码诊断，清晰区分 HTTP 403/503(Cloudflare/风控)、451(地区限制)、429、重定向、status=0 连接失败及空响应",
+            "新增 5 个已验证官方镜像自动容灾与持久化记忆（zh.xhamster.com / 直连 nginx 镜像 zh.xhamster19.com / zh.xhamster1.desi / zh.xhamster46.desi / xhamster.com），设置页支持一键切换与测速优选",
+            "替换为原站官方图标（apple-touch-icon-v2.png 180×180 笑脸仓鼠），告别简陋大 X 图标",
+            "保留全部分类、明星榜、精选频道、4K 超清、5 维搜索筛选、「我的片库」五栏分离管理与默认最高画质音画合流 HLS 播放"
           ]
         }
       ]
