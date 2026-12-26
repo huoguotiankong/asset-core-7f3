@@ -45,6 +45,33 @@
   },
   "items": [
     {
+      "name": "花都影视",
+      "path": "apps/video/huadu/huadu_local_v100_test1.txt",
+      "mode": "local",
+      "updatedAt": "2026-12-26",
+      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/69e9bc3d453d6fc7db8fe1b49bfe8b6e1aba7912/apps/video/huadu/assets/logo.png",
+      "desc": "花都影视 · 18+。聚合首页、动态安全分类、分页标签库与多线 HLS 直连高清播放。",
+      "id": "huadu",
+      "version": "Test 1.0.0-test.1",
+      "entryType": "channel-group",
+      "channelsPath": "apps/video/huadu/channels.json",
+      "category": "video",
+      "categoryName": "视频",
+      "subCategory": "综合内容",
+      "tags": [
+        "本地",
+        "测试",
+        "视频",
+        "分类",
+        "标签",
+        "多画质",
+        "搜索",
+        "收藏"
+      ],
+      "sort": 107,
+      "featured": true
+    },
+    {
       "name": "7MMTV",
       "path": "apps/video/7mmtv/7mmtv_local_v100_test1.txt",
       "mode": "local",
