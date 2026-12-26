@@ -1,12 +1,12 @@
 {
   "schema": 2,
-  "sourceCommit": "6722d9b77764377ef739d7526fb3febba704327d",
+  "sourceCommit": "c64f9c8f9f4225a176d8263832e5f7de2104c1af",
   "sourceMode": "public-actions",
   "revision": "202612261710",
   "updated": "2026-12-26",
-  "indexUpdatedAt": "2026-12-26 20:50",
-  "manifestSha256": "b75462492b493fde5513e156e77b516da6919dd94f095b7c4f81ba0ee537ed68",
-  "channelCount": 75,
+  "indexUpdatedAt": "2026-12-26 21:05",
+  "manifestSha256": "f006ee28ffa18acc6c6a72915cf0975b851ae0c9a3f5e4a3749557d96771acac",
+  "channelCount": 76,
   "manifest": {
     "schema": 8,
     "revision": "202612261710",
@@ -53,6 +53,33 @@
       ]
     },
     "items": [
+      {
+        "name": "AI小视频",
+        "path": "apps/video/aisxp/aisxp_local_v100_test1.txt",
+        "mode": "local",
+        "updatedAt": "2026-12-26",
+        "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/0183250682224b137905762b56623f4d30c0d3fb/apps/video/aisxp/assets/logo.png",
+        "desc": "AI小视频 · 18+。AI成人短剧与漫剧、多集续播、动态 Worker 池签名解析与原生 HLS 双线直连播放。",
+        "id": "aisxp",
+        "version": "Test 1.0.0-test.1",
+        "entryType": "channel-group",
+        "channelsPath": "apps/video/aisxp/channels.json",
+        "category": "video",
+        "categoryName": "视频",
+        "subCategory": "综合内容",
+        "tags": [
+          "本地",
+          "测试",
+          "视频",
+          "短剧",
+          "漫剧",
+          "AI",
+          "搜索",
+          "收藏"
+        ],
+        "sort": 105,
+        "featured": true
+      },
       {
         "name": "牛C网",
         "path": "apps/video/niuc/niuc_local_v100_test2.txt",
@@ -2733,6 +2760,37 @@
             "完整覆盖短剧剧场 / 最新更新 / 全部短剧（最热·最新·高分）/ 热播榜 / 导演与代表作品 / 视频库 / 吃瓜帖 7 大板块",
             "内置 XOR-100（2020-zq3-888）图片解密（Packages.java.* 零 && 写法）与 gwbe + 官方代理双线 M3U8 播放",
             "短剧详情支持追更/收藏/稍看/续播记录/正倒序及完整集名·精简网格双模式选集，支持 API 自动发现与播放诊断"
+          ]
+        }
+      ]
+    },
+    "apps/video/aisxp/channels.json": {
+      "schema": 4,
+      "id": "aisxp",
+      "name": "AI小视频",
+      "versionPolicy": "tiankong-two-channel-v1",
+      "updatedAt": "2026-12-26 21:05",
+      "channels": [
+        {
+          "name": "AI小视频",
+          "path": "apps/video/aisxp/aisxp_local_v100_test1.txt",
+          "mode": "local",
+          "updatedAt": "2026-12-26",
+          "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/0183250682224b137905762b56623f4d30c0d3fb/apps/video/aisxp/assets/logo.png",
+          "desc": "AI小视频 · 18+。专注 AI 成人短剧与漫剧，原生 HLS 双线直连极速播放、完整多集选集续播与官方镜像容灾。",
+          "channel": "test",
+          "label": "测试版",
+          "id": "aisxp-test",
+          "version": "1.0.0-test.1",
+          "baseVersion": "1.0.0",
+          "build": 10001,
+          "displayVersion": "测试版 1.0.0-test.1",
+          "recommended": true,
+          "highlights": [
+            "全新开发 Local-First 小程序：黑金曜石 180×180 AI 播放图标与暖琥珀金 #D97706 主题，内置官方镜像 giceiceacteye.aisxp.buzz / aisxp.cc 切换",
+            "覆盖精选首页（Hero 轮播推荐 + 最新续翻）、AI成人短剧、AI成人漫剧、热播总榜与最新/播放量排序，严守安全边界不接入隐藏违规分类",
+            "内置纯 ES5 HMAC-SHA256 签名与动态 Worker 池缓存轮询，返回海阔原生 #isVideo=true# 多线 HLS（直连极速 / HEVC / 备用代理）并支持分集进度续播",
+            "完整详情页双页整合（简介、正/倒序选集、相关推荐），支持收藏/稍看/历史、5 秒二次确认清空、节点缓存刷新与站点诊断"
           ]
         }
       ]
