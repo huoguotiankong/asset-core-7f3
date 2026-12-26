@@ -45,6 +45,33 @@
   },
   "items": [
     {
+      "name": "7MMTV",
+      "path": "apps/video/7mmtv/7mmtv_local_v100_test1.txt",
+      "mode": "local",
+      "updatedAt": "2026-12-26",
+      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/69b48e6f2b2d18d8b04dfc30fbe0fc99520ec5d7/apps/video/7mmtv/assets/logo.png",
+      "desc": "7MMTV · 18+。9 大频道与 H漫画，零 eval 内置 AES 解密与多画质 SP/VH 原生 HLS 直连播放。",
+      "id": "7mmtv",
+      "version": "Test 1.0.0-test.1",
+      "entryType": "channel-group",
+      "channelsPath": "apps/video/7mmtv/channels.json",
+      "category": "video",
+      "categoryName": "视频",
+      "subCategory": "影视资料",
+      "tags": [
+        "本地",
+        "测试",
+        "视频",
+        "漫画",
+        "演员",
+        "多画质",
+        "搜索",
+        "收藏"
+      ],
+      "sort": 106,
+      "featured": true
+    },
+    {
       "name": "AI小视频",
       "path": "apps/video/aisxp/aisxp_local_v100_test1.txt",
       "mode": "local",
