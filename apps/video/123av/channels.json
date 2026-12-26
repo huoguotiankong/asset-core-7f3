@@ -3,24 +3,25 @@
   "id": "123av",
   "name": "123AV",
   "versionPolicy": "tiankong-two-channel-v1",
-  "updatedAt": "2026-12-15 00:28",
+  "updatedAt": "2026-12-26 22:36",
   "channels": [
     {
       "name": "123AV",
       "path": "apps/video/123av/123av_local_test_v1_0_0_test_2_b10002.txt",
       "mode": "local",
-      "updatedAt": "2026-12-15",
-      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/15a4f4dd128fddb4e1e96c9740f18924d479e499/apps/video/123av/assets/logo.png",
+      "updatedAt": "2026-12-26",
+      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/123av/assets/logo.png",
       "desc": "123AV · 仅限成年人。点播直接获取视频流，首页独立导航，影片及演员分开收藏。",
       "channel": "test",
       "label": "测试版",
       "id": "123av-test",
-      "version": "1.0.0-test.2",
+      "version": "1.0.0-test.3",
       "baseVersion": "1.0.0",
-      "build": 10002,
-      "displayVersion": "测试版 1.0.0-test.2",
+      "build": 10003,
+      "displayVersion": "测试版 1.0.0-test.3",
       "recommended": true,
       "highlights": [
+        "重绘 180×180 高辨识度品牌图标并切换图标地址为 main 分支浮动链接（后续优化图标免改地址）",
         "修复点击播放显示封面，改用原生 HLS 播放",
         "新片、热门等主导航只在首页显示，分类保留本页筛选"
       ]

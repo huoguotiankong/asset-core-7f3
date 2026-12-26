@@ -3,28 +3,28 @@
   "id": "motv",
   "name": "MOTV",
   "versionPolicy": "tiankong-two-channel-v1",
-  "updatedAt": "2026-12-25 18:49",
+  "updatedAt": "2026-12-26 22:36",
   "channels": [
     {
       "name": "MOTV",
       "path": "apps/video/motv/motv_local_test_v1_0_0_test_1_b10001.txt",
       "mode": "local",
-      "updatedAt": "2026-12-25",
-      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/bd6a2632fdb332457f632efc16abc7225b4fcc83/apps/video/motv/assets/logo.png",
+      "updatedAt": "2026-12-26",
+      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/motv/assets/logo.png",
       "desc": "MOTV · 全中文字幕影院。黑金精致 UI，支持首页原站 10 大分区、300+ 安全多维标签筛选、关键词搜索、剧集选集、AES-128 HLS 直连播放与内置中文字幕，诚实标识会员专享并支持可选 Cookie 配置。",
       "channel": "test",
       "label": "测试版",
       "id": "motv-test",
-      "version": "1.0.0-test.1",
+      "version": "1.0.0-test.2",
       "baseVersion": "1.0.0",
-      "build": 10001,
-      "displayVersion": "测试版 1.0.0-test.1",
+      "build": 10002,
+      "displayVersion": "测试版 1.0.0-test.2",
       "recommended": true,
       "highlights": [
+        "重绘 180×180 高辨识度品牌图标并切换图标地址为 main 分支浮动链接（后续优化图标免改地址）",
         "黑金质感 UI，完整呈现原站 10 大分区（日本HD、欧美HD、日本有码、日本无码、国产原创、欧美风情、动画、OnlyFans、同性影集、AI剧集）",
         "支持 10 维度安全标签筛选（默认 337 个标签，内置本地搜索过滤）与按最新/最热/评分三档排序分页",
-        "免费影片直连 wbm3u8 HLS 高清流并自动挂载内置简体中文字幕，多集剧集支持选集切换",
-        "会员专享内容诚实展示提示并提供官网跳转与可选 Cookie 设置，支持收藏/想看/历史/布局切换/连通性诊断"
+        "免费影片直连 wbm3u8 HLS 高清流并自动挂载内置简体中文字幕，多集剧集支持选集切换"
       ]
     }
   ]

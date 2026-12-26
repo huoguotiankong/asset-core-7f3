@@ -3,28 +3,28 @@
   "id": "avporn",
   "name": "AVPorn",
   "versionPolicy": "tiankong-two-channel-v1",
-  "updatedAt": "2026-12-26 11:07",
+  "updatedAt": "2026-12-26 22:36",
   "channels": [
     {
       "name": "AVPorn",
       "path": "apps/video/avporn/avporn_local_test_v1_0_0_test_2_b10002.txt",
       "mode": "local",
       "updatedAt": "2026-12-26",
-      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/f7d41cfcdc60fe239bc60c9d8ef697ad280b0af7/apps/video/avporn/assets/logo.png",
+      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/avporn/assets/logo.png",
       "desc": "AVPorn（aplovesoon.com）。官方 REST API 直连，绯红影院主题 UI，内置 AES-128-CBC/ECB 封面与女优头像自动解密、多图床 CDN 与 4 镜像切换，完整还原日本AV、国产精选、短视频、短剧、女优库、标签排行、专题中心、精品合集与智能搜索。",
       "channel": "test",
       "label": "测试版",
       "id": "avporn-test",
-      "version": "1.0.0-test.2",
+      "version": "1.0.0-test.3",
       "baseVersion": "1.0.0",
-      "build": 10002,
-      "displayVersion": "测试版 1.0.0-test.2",
+      "build": 10003,
+      "displayVersion": "测试版 1.0.0-test.3",
       "recommended": true,
       "highlights": [
+        "重绘 180×180 高辨识度品牌图标并切换图标地址为 main 分支浮动链接（后续优化图标免改地址）",
         "彻底清除全部 14 个页面非 rich_text 控件中的 <b>/<font> 原始 HTML 乱码，统一改为纯文本 + extra 配色",
         "修复首页/设置页头部截断（改为全宽 icon_1_left_pic）、首页分节头占半行错位（改为全宽 text_1）与 3 处输入框文案颠倒",
-        "新增「专题中心」与「专题详情」（解析 __NUXT_DATA__ 639 篇专题及详情页收录影片直达链接），并在首页快捷胶囊增加专题入口",
-        "修复分类/短视频/短剧/女优库页内切换被初始 URL 参数锁死的问题，确保 29 个安全子分类与排序切换实时生效"
+        "新增「专题中心」与「专题详情」（解析 __NUXT_DATA__ 639 篇专题及详情页收录影片直达链接），并在首页快捷胶囊增加专题入口"
       ]
     }
   ]

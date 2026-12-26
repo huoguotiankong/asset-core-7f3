@@ -1140,11 +1140,11 @@
       "name": "123AV",
       "path": "apps/video/123av/123av_local_test_v1_0_0_test_2_b10002.txt",
       "mode": "local",
-      "updatedAt": "2026-12-15",
-      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/15a4f4dd128fddb4e1e96c9740f18924d479e499/apps/video/123av/assets/logo.png",
+      "updatedAt": "2026-12-26",
+      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/123av/assets/logo.png",
       "desc": "123AV · 仅限成年人。点播直接获取视频流，首页独立导航，影片及演员分开收藏。",
       "id": "123av",
-      "version": "Test 1.0.0-test.2",
+      "version": "Test 1.0.0-test.3",
       "entryType": "channel-group",
       "channelsPath": "apps/video/123av/channels.json",
       "category": "video",
@@ -1165,11 +1165,11 @@
       "name": "TaiAV",
       "path": "apps/video/taiav/taiav_local_v100_test1.txt",
       "mode": "local",
-      "updatedAt": "2026-12-15",
-      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/277f434bae63c9e07d58829a040c1efb3ed1167a/apps/video/taiav/assets/logo.png",
+      "updatedAt": "2026-12-26",
+      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/taiav/assets/logo.png",
       "desc": "TaiAV · 仅限成年人。分区精选、周月年榜、标签订阅、短剧选集和本地收藏。",
       "id": "taiav",
-      "version": "Test 1.0.0-test.1",
+      "version": "Test 1.0.0-test.2",
       "entryType": "channel-group",
       "channelsPath": "apps/video/taiav/channels.json",
       "category": "video",
@@ -1190,11 +1190,11 @@
       "name": "她欲",
       "path": "apps/video/tayu/tayu_local_v100_test2.txt",
       "mode": "local",
-      "updatedAt": "2026-12-16",
-      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/9829397ec9220cbd1a01631d7c7321426c216220/apps/video/tayu/assets/logo.png",
+      "updatedAt": "2026-12-26",
+      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/tayu/assets/logo.png",
       "desc": "她欲 · 仅限成年人。修复视频、合集、主题、演员和指南图片，分类增加原站分组与 AV 标签入口。",
       "id": "tayu",
-      "version": "Test 1.0.0-test.2",
+      "version": "Test 1.0.0-test.3",
       "entryType": "channel-group",
       "channelsPath": "apps/video/tayu/channels.json",
       "category": "video",
@@ -1241,11 +1241,11 @@
       "name": "GetAV",
       "path": "apps/video/getav/getav_local_v100_test5.txt",
       "mode": "local",
-      "updatedAt": "2026-12-22",
-      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/f22468da27fc91b970b82ebc14082e1d34a9f96f/apps/video/getav/assets/logo.png",
+      "updatedAt": "2026-12-26",
+      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/getav/assets/logo.png",
       "desc": "GetAV · 21+。中文片库、标签封面和本地收藏，优先最高可识别画质。",
       "id": "getav",
-      "version": "Test 1.0.0-test.5",
+      "version": "Test 1.0.0-test.6",
       "entryType": "channel-group",
       "channelsPath": "apps/video/getav/channels.json",
       "category": "video",
@@ -1368,11 +1368,11 @@
       "name": "KanAV",
       "path": "apps/video/kanav/kanav_local_v100_test1.txt",
       "mode": "local",
-      "updatedAt": "2026-12-23",
-      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/9e299848b6e2e25171d06081ae48056f6ee88a84/apps/video/kanav/assets/logo.png",
+      "updatedAt": "2026-12-26",
+      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/kanav/assets/logo.png",
       "desc": "KanAV · 18+。原生分类、热榜、标签筛选、搜索与本地收藏。",
       "id": "kanav",
-      "version": "Test 1.0.0-test.1",
+      "version": "Test 1.0.0-test.2",
       "entryType": "channel-group",
       "channelsPath": "apps/video/kanav/channels.json",
       "category": "video",
@@ -1392,7 +1392,7 @@
     {
       "id": "xhongyan",
       "name": "X红颜",
-      "version": "Test 1.0.0-test.1",
+      "version": "Test 1.0.0-test.2",
       "desc": "X红颜 · 18+。精品推荐、四大分类与三排序、470+ 标签广场、全站搜索、按需评论、预览图集与实时签名 MP4 直链起播。",
       "path": "apps/video/xhongyan/xhongyan_local_test_v1_0_0_test_1_b10001.txt",
       "entryType": "channel-group",
@@ -1411,15 +1411,15 @@
         "界面"
       ],
       "mode": "local",
-      "updatedAt": "2026-12-24",
+      "updatedAt": "2026-12-26",
       "sort": 74,
       "featured": true,
-      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/efd55d5a74008ece037dd83e3dd7a6fa68c44cbc/apps/video/xhongyan/assets/logo.png"
+      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/xhongyan/assets/logo.png"
     },
     {
       "id": "rxing",
       "name": "R星精选",
-      "version": "Test 1.0.0-test.4",
+      "version": "Test 1.0.0-test.5",
       "desc": "R星精选 · 18+。修复视频/漫画/小说查看更多、演员主页与搜索无法下拉加载更多（补齐 page=fypage），视频专题新增排序切换。",
       "path": "apps/aggregate/rxing/rxing_local_test_v1_0_0_test_4_b10004.txt",
       "entryType": "channel-group",
@@ -1439,10 +1439,10 @@
         "界面"
       ],
       "mode": "local",
-      "updatedAt": "2026-12-24",
+      "updatedAt": "2026-12-26",
       "sort": 61,
       "featured": true,
-      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/5ee83a56124b7bf9db465c64d27b7d334fb40adb/apps/aggregate/rxing/assets/logo.png"
+      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/aggregate/rxing/assets/logo.png"
     },
     {
       "id": "sehu",
@@ -1476,11 +1476,11 @@
       "name": "溏心次元",
       "path": "apps/video/txcy/txcy_local_v100_test3.txt",
       "mode": "local",
-      "updatedAt": "2026-12-25",
-      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/a106b4bb2ccbfa25a8c097cbdebdc1b054c7f1ef/apps/video/txcy/assets/logo.png",
+      "updatedAt": "2026-12-26",
+      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/txcy/assets/logo.png",
       "desc": "溏心次元 · 18+。89 项封面分类墙、大分类下二级子分类、详情页可点击标签/频道/演员与简介、想看列表与纯净 UI。",
       "id": "txcy",
-      "version": "Test 1.0.0-test.3",
+      "version": "Test 1.0.0-test.4",
       "entryType": "channel-group",
       "channelsPath": "apps/video/txcy/channels.json",
       "category": "video",
@@ -1501,7 +1501,7 @@
     {
       "id": "motv",
       "name": "MOTV",
-      "version": "Test 1.0.0-test.1",
+      "version": "Test 1.0.0-test.2",
       "desc": "MOTV · 全中文字幕影院。黑金精致 UI，原站 10 大分区、多维安全标签筛选、搜索、多集选集、HLS 高清中字直连播放与会员专享诚实标识。",
       "path": "apps/video/motv/motv_local_test_v1_0_0_test_1_b10001.txt",
       "entryType": "channel-group",
@@ -1519,15 +1519,15 @@
         "界面"
       ],
       "mode": "local",
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-26",
       "sort": 77,
       "featured": true,
-      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/bd6a2632fdb332457f632efc16abc7225b4fcc83/apps/video/motv/assets/logo.png"
+      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/motv/assets/logo.png"
     },
     {
       "id": "kissjav",
       "name": "KissJAV",
-      "version": "Test 1.0.0-test.2",
+      "version": "Test 1.0.0-test.3",
       "desc": "KissJAV · 亚洲高清影院。修复二级详情页报错（getParam 遮蔽、ruleRepoCore 路径、韩/日文 URL 编码直连 200 OK 与 img 字段对齐）。",
       "path": "apps/video/kissjav/kissjav_local_test_v1_0_0_test_2_b10002.txt",
       "entryType": "channel-group",
@@ -1545,15 +1545,15 @@
         "界面"
       ],
       "mode": "local",
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-26",
       "sort": 78,
       "featured": true,
-      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/0c0d86a4be0c708b902b183dec48126cae8e378a/apps/video/kissjav/assets/logo.png"
+      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/kissjav/assets/logo.png"
     },
     {
       "id": "cospie",
       "name": "Cospie",
-      "version": "Test 1.0.0-test.1",
+      "version": "Test 1.0.0-test.2",
       "desc": "Cospie · 高画质 Cosplay 合集。莓粉主题 UI，14 个精选分类、分类/标签/Coser 目录、ID/关键词搜索、相关推荐与内置嗅探播放。",
       "path": "apps/video/cospie/cospie_local_test_v1_0_0_test_1_b10001.txt",
       "entryType": "channel-group",
@@ -1571,15 +1571,15 @@
         "界面"
       ],
       "mode": "local",
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-26",
       "sort": 79,
       "featured": true,
-      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/f7b8199ecad6211bcc3c0874d0cc23abd6158fa6/apps/video/cospie/assets/logo.png"
+      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/cospie/assets/logo.png"
     },
     {
       "id": "guru",
       "name": "Guru",
-      "version": "Test 1.0.0-test.3",
+      "version": "Test 1.0.0-test.4",
       "desc": "Guru · 汉化高清影院（jav.guru）。自动最高画质直连（零弹窗选画质），SB 1080p 优先，全量打通 VI/JK/LU/VO 直连 HLS。",
       "path": "apps/video/guru/guru_local_test_v1_0_0_test_3_b10003.txt",
       "entryType": "channel-group",
@@ -1599,15 +1599,15 @@
         "界面"
       ],
       "mode": "local",
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-26",
       "sort": 80,
       "featured": true,
-      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/6b918c8d62d3eaada949b35ef61d77e04a8ae1e3/apps/video/guru/assets/logo.png"
+      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/guru/assets/logo.png"
     },
     {
       "id": "pinksnake",
       "name": "粉蛇短视频",
-      "version": "Test 1.0.0-test.1",
+      "version": "Test 1.0.0-test.2",
       "desc": "粉蛇短视频（pinksnake.cc）。点击卡片直接播放最高画质 HLS，支持随机推荐、18 个分类筛选、搜索、长按收藏与多集选集。",
       "path": "apps/video/pinksnake/pinksnake_local_test_v1_0_0_test_1_b10001.txt",
       "entryType": "channel-group",
@@ -1625,15 +1625,15 @@
         "界面"
       ],
       "mode": "local",
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-26",
       "sort": 81,
       "featured": true,
-      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/bf0653115ce96624626c43d451abf48108807ea0/apps/video/pinksnake/assets/logo.png"
+      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/pinksnake/assets/logo.png"
     },
     {
       "id": "avbebe",
       "name": "Avbebe",
-      "version": "Test 1.0.0-test.2",
+      "version": "Test 1.0.0-test.3",
       "desc": "Avbebe · 动漫与高清影院（avbebe.com）。修复多集动漫详情页仅显示一集问题，全面支持单帖多集与跨帖同系列全集直连播放。",
       "path": "apps/video/avbebe/avbebe_local_test_v1_0_0_test_2_b10002.txt",
       "entryType": "channel-group",
@@ -1652,10 +1652,10 @@
         "界面"
       ],
       "mode": "local",
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-26",
       "sort": 82,
       "featured": true,
-      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/f1a6a9649b07fc5ab26275e87878bb6bf2bfaf1b/apps/video/avbebe/assets/logo.png"
+      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/avbebe/assets/logo.png"
     },
     {
       "id": "hlcgw",
@@ -1686,7 +1686,7 @@
     {
       "id": "huanggua",
       "name": "黄瓜网",
-      "version": "Test 1.0.0-test.2",
+      "version": "Test 1.0.0-test.3",
       "desc": "黄瓜网（w4e.jcvaldfa.cc）。琥珀金主题 UI，4 镜像切换、AI 短剧多集列表、实时最高画质 HLS 直连播放与图集浏览。",
       "path": "apps/video/huanggua/huanggua_local_test_v1_0_0_test_2_b10002.txt",
       "entryType": "channel-group",
@@ -1707,12 +1707,12 @@
       "updatedAt": "2026-12-26",
       "sort": 84,
       "featured": true,
-      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/784c2732ef80f74d4e540321c20d924570113695/apps/video/huanggua/assets/logo.png"
+      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/huanggua/assets/logo.png"
     },
     {
       "id": "avporn",
       "name": "AVPorn",
-      "version": "Test 1.0.0-test.2",
+      "version": "Test 1.0.0-test.3",
       "desc": "AVPorn（aplovesoon.com）。官方 API 直连、绯红影院 UI、AES 封面与头像解密，完整还原日本/国产/短视频/短剧/女优/标签/合集与智能搜索。",
       "path": "apps/video/avporn/avporn_local_test_v1_0_0_test_2_b10002.txt",
       "entryType": "channel-group",
@@ -1733,7 +1733,7 @@
       "updatedAt": "2026-12-26",
       "sort": 85,
       "featured": true,
-      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/f7d41cfcdc60fe239bc60c9d8ef697ad280b0af7/apps/video/avporn/assets/logo.png"
+      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/avporn/assets/logo.png"
     },
     {
       "name": "黄色仓库",
@@ -1791,10 +1791,10 @@
       "path": "apps/video/xiguaai/xiguaai_local_v100_test1.txt",
       "mode": "local",
       "updatedAt": "2026-12-26",
-      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/7a4ec3571f0bb5eb40d8a521340ae609ec059a85/apps/video/xiguaai/assets/logo.png",
+      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/xiguaai/assets/logo.png",
       "desc": "西瓜短剧 · 18+。原生选集、分集评论、题材榜单、收藏与想看。",
       "id": "xiguaai",
-      "version": "Test 1.0.0-test.1",
+      "version": "Test 1.0.0-test.2",
       "entryType": "channel-group",
       "channelsPath": "apps/video/xiguaai/channels.json",
       "category": "video",
@@ -1894,7 +1894,7 @@
     {
       "id": "hiporn",
       "name": "嗨碰",
-      "version": "Test 1.0.0-test.1",
+      "version": "Test 1.0.0-test.2",
       "desc": "嗨碰（hiporn.net）。烈焰橙红 UI、国产原创、每日热榜按日切换、标签与搜索多维筛选、实时签名 HLS 直连播放。",
       "path": "apps/video/hiporn/hiporn_local_test_v1_0_0_test_1_b10001.txt",
       "entryType": "channel-group",
@@ -1916,7 +1916,7 @@
       "updatedAt": "2026-12-26",
       "sort": 92,
       "featured": true,
-      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/3b56e219fda0838db1374037762cecc8ff666028/apps/video/hiporn/assets/logo.png"
+      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/hiporn/assets/logo.png"
     },
     {
       "id": "jjri",
@@ -1947,7 +1947,7 @@
     {
       "id": "huangtui",
       "name": "黄推长视频",
-      "version": "Test 1.0.0-test.3",
+      "version": "Test 1.0.0-test.4",
       "desc": "黄推长视频（134x.com）。单列 X/Twitter 风格长视频信息流，真实封面批量缓存，默认最高画质 HLS 直连秒开（失败自动回退官方代理）。",
       "path": "apps/video/huangtui/huangtui_local_test_v1_0_0_test_3_b10003.txt",
       "entryType": "channel-group",
@@ -1969,12 +1969,12 @@
       "updatedAt": "2026-12-26",
       "sort": 94,
       "featured": true,
-      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/c06f54ecf7187851e16e4b91bffb5091fabffcdd/apps/video/huangtui/assets/logo.png"
+      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/huangtui/assets/logo.png"
     },
     {
       "id": "xfuliji",
       "name": "X福利姬",
-      "version": "Test 1.0.0-test.2",
+      "version": "Test 1.0.0-test.3",
       "desc": "X福利姬（xfuliji.org）。清爽浅色 X/Twitter 图文视频信息流，默认最高画质免选分辨率播放，支持热门用户、收藏夹与高清原图画廊。",
       "path": "apps/video/xfuliji/xfuliji_local_test_v1_0_0_test_2_b10002.txt",
       "entryType": "channel-group",
@@ -1996,12 +1996,12 @@
       "updatedAt": "2026-12-26",
       "sort": 95,
       "featured": true,
-      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/2b3024ec01da8a50b0d978ee5e51cc323cd5cf78/apps/video/xfuliji/assets/logo.png"
+      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/xfuliji/assets/logo.png"
     },
     {
       "id": "cableav",
       "name": "CableAV",
-      "version": "Test 1.0.0-test.2",
+      "version": "Test 1.0.0-test.3",
       "desc": "CableAV（cableav.video）。新增独立作者收藏（与影片收藏分开管理），八大频道 + 动态子分类 + 3500+ 女优名录 + 高清 HLS 直连。",
       "path": "apps/video/cableav/cableav_local_test_v1_0_0_test_2_b10002.txt",
       "entryType": "channel-group",
@@ -2023,17 +2023,17 @@
       "updatedAt": "2026-12-26",
       "sort": 96,
       "featured": true,
-      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/78497d0cd96561e270118d902dfa6f1db6005784/apps/video/cableav/assets/logo.png"
+      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/cableav/assets/logo.png"
     },
     {
       "name": "MAX成人短剧",
       "path": "apps/video/maxduanju/maxduanju_local_v100_test1.txt",
       "mode": "local",
       "updatedAt": "2026-12-26",
-      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/792139931107f0826a0eb0a8ca6d487e1c6462ff/apps/video/maxduanju/assets/logo.png",
+      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/maxduanju/assets/logo.png",
       "desc": "MAX成人短剧 · 18+。精选、热播、连载、标签检索、原生选集和本地片单。",
       "id": "maxduanju",
-      "version": "Test 1.0.0-test.1",
+      "version": "Test 1.0.0-test.2",
       "entryType": "channel-group",
       "channelsPath": "apps/video/maxduanju/channels.json",
       "category": "video",
