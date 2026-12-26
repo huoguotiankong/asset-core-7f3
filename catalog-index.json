@@ -1,12 +1,12 @@
 {
   "schema": 2,
-  "sourceCommit": "468ab0ee95054bdb3393c9c52d977262dabab266",
+  "sourceCommit": "11cc0fc5c914471b7c51b031d6987b0247d1cf93",
   "sourceMode": "public-actions",
   "revision": "202612262133",
   "updated": "2026-12-26",
-  "indexUpdatedAt": "2026-12-26 21:33",
-  "manifestSha256": "8ae7cd512fe0d9a782a58ddbc82e2c5c3105b119caedb73bb0f4b4b8114f20be",
-  "channelCount": 76,
+  "indexUpdatedAt": "2026-12-26 21:42",
+  "manifestSha256": "1c75c8b3fd3fcb4231686d526216eae840c19a676681555295c323574cf1b737",
+  "channelCount": 77,
   "manifest": {
     "schema": 8,
     "revision": "202612262133",
@@ -53,6 +53,33 @@
       ]
     },
     "items": [
+      {
+        "name": "7MMTV",
+        "path": "apps/video/7mmtv/7mmtv_local_v100_test1.txt",
+        "mode": "local",
+        "updatedAt": "2026-12-26",
+        "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/69b48e6f2b2d18d8b04dfc30fbe0fc99520ec5d7/apps/video/7mmtv/assets/logo.png",
+        "desc": "7MMTV · 18+。9 大频道与 H漫画，零 eval 内置 AES 解密与多画质 SP/VH 原生 HLS 直连播放。",
+        "id": "7mmtv",
+        "version": "Test 1.0.0-test.1",
+        "entryType": "channel-group",
+        "channelsPath": "apps/video/7mmtv/channels.json",
+        "category": "video",
+        "categoryName": "视频",
+        "subCategory": "影视资料",
+        "tags": [
+          "本地",
+          "测试",
+          "视频",
+          "漫画",
+          "演员",
+          "多画质",
+          "搜索",
+          "收藏"
+        ],
+        "sort": 106,
+        "featured": true
+      },
       {
         "name": "AI小视频",
         "path": "apps/video/aisxp/aisxp_local_v100_test1.txt",
@@ -2486,6 +2513,37 @@
             "仅更新测试版通道，正式版 Stable 0.1.0 保持不动"
           ],
           "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/51chigua/assets/v3/logo.png"
+        }
+      ]
+    },
+    "apps/video/7mmtv/channels.json": {
+      "schema": 4,
+      "id": "7mmtv",
+      "name": "7MMTV",
+      "versionPolicy": "tiankong-two-channel-v1",
+      "updatedAt": "2026-12-26 21:42",
+      "channels": [
+        {
+          "name": "7MMTV",
+          "path": "apps/video/7mmtv/7mmtv_local_v100_test1.txt",
+          "mode": "local",
+          "updatedAt": "2026-12-26",
+          "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/69b48e6f2b2d18d8b04dfc30fbe0fc99520ec5d7/apps/video/7mmtv/assets/logo.png",
+          "desc": "7MMTV · 18+。无码破解、中字AV、有码、素人、无码厂牌与 H漫画，内置纯 ES5 AES-128-CBC 线路解密与多画质原生 HLS 直连。",
+          "channel": "test",
+          "label": "测试版",
+          "id": "7mmtv-test",
+          "version": "1.0.0-test.1",
+          "baseVersion": "1.0.0",
+          "build": 10001,
+          "displayVersion": "测试版 1.0.0-test.1",
+          "recommended": true,
+          "highlights": [
+            "参考原附件全新 Local-First 重构：玫瑰绯红 #E11D48 高对比浅底 UI 与 180×180 胶片 7MM 图标，彻底移除远程脚本与裸 HTML",
+            "零 eval / 零 getCryptoJS：内置纯 ES5 AES-128-CBC 解密引擎与 Packer 解包器，实测 SP / VH 线路均直连多画质原生 HLS",
+            "完整 9 大频道（首页精选 / 中字 / 破解 / 有码分类 / 素人6厂牌 / 无码12厂牌 / 国产 / 韩国直播 / H漫画），支持长按 10 秒预览与 H漫画 pics:// 阅读",
+            "完整详情页：预览剧照、简介、出演女优、制作商/发行商/导演、分类标签、相关推荐及本地可选「磁力君.简」快捷搜番号"
+          ]
         }
       ]
     },
