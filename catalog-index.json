@@ -1,15 +1,15 @@
 {
   "schema": 2,
-  "sourceCommit": "11cc0fc5c914471b7c51b031d6987b0247d1cf93",
+  "sourceCommit": "422e9b6c5fd1d55a9a7a97045b3ed214eca3c3d5",
   "sourceMode": "public-actions",
-  "revision": "202612262133",
+  "revision": "202612262142",
   "updated": "2026-12-26",
   "indexUpdatedAt": "2026-12-26 21:42",
-  "manifestSha256": "1c75c8b3fd3fcb4231686d526216eae840c19a676681555295c323574cf1b737",
+  "manifestSha256": "020619ed184299781309adfdb52326eda58a900043f62a5cc10793f387fd667f",
   "channelCount": 77,
   "manifest": {
     "schema": 8,
-    "revision": "202612262133",
+    "revision": "202612262142",
     "name": "天空的海阔云仓库",
     "updated": "2026-12-26",
     "taxonomy": {
@@ -166,13 +166,13 @@
       },
       {
         "name": "2048成人短剧",
-        "path": "apps/video/ai2048/ai2048_local_v100_test1.txt",
+        "path": "apps/video/ai2048/ai2048_local_v100_test2.txt",
         "mode": "local",
         "updatedAt": "2026-12-26",
         "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/373db13f9d17cdfffe64aed61707668503b5e108/apps/video/ai2048/assets/logo.png",
         "desc": "2048成人短剧 · 18+。短剧剧场、导演合集、双模式多集续播、XOR-100 解密与双线 HLS 原生播放。",
         "id": "ai2048",
-        "version": "Test 1.0.0-test.1",
+        "version": "Test 1.0.0-test.2",
         "entryType": "channel-group",
         "channelsPath": "apps/video/ai2048/channels.json",
         "category": "video",
@@ -2143,7 +2143,7 @@
         "featured": false
       }
     ],
-    "updatedAt": "2026-12-26 21:33"
+    "updatedAt": "2026-12-26 21:42"
   },
   "channels": {
     "apps/aggregate/rxing/channels.json": {
@@ -2796,11 +2796,11 @@
       "id": "ai2048",
       "name": "2048成人短剧",
       "versionPolicy": "tiankong-two-channel-v1",
-      "updatedAt": "2026-12-26 18:49",
+      "updatedAt": "2026-12-26 21:42",
       "channels": [
         {
           "name": "2048成人短剧",
-          "path": "apps/video/ai2048/ai2048_local_v100_test1.txt",
+          "path": "apps/video/ai2048/ai2048_local_v100_test2.txt",
           "mode": "local",
           "updatedAt": "2026-12-26",
           "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/373db13f9d17cdfffe64aed61707668503b5e108/apps/video/ai2048/assets/logo.png",
@@ -2808,16 +2808,14 @@
           "channel": "test",
           "label": "测试版",
           "id": "ai2048-test",
-          "version": "1.0.0-test.1",
+          "version": "1.0.0-test.2",
           "baseVersion": "1.0.0",
-          "build": 10001,
-          "displayVersion": "测试版 1.0.0-test.1",
+          "build": 10002,
+          "displayVersion": "测试版 1.0.0-test.2",
           "recommended": true,
           "highlights": [
-            "全新开发 Local-First 小程序：电光紫 #7C3AED 主题与 180×180 品牌图标，聚焦短剧剧场体验",
-            "完整覆盖短剧剧场 / 最新更新 / 全部短剧（最热·最新·高分）/ 热播榜 / 导演与代表作品 / 视频库 / 吃瓜帖 7 大板块",
-            "内置 XOR-100（2020-zq3-888）图片解密（Packages.java.* 零 && 写法）与 gwbe + 官方代理双线 M3U8 播放",
-            "短剧详情支持追更/收藏/稍看/续播记录/正倒序及完整集名·精简网格双模式选集，支持 API 自动发现与播放诊断"
+            "恢复视频库分类 23",
+            "减少关键词误拦截，保留必要保护"
           ]
         }
       ]
