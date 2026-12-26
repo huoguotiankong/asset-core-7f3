@@ -1,6 +1,6 @@
 {
   "schema": 8,
-  "revision": "20261226235200",
+  "revision": "20261226235900",
   "name": "天空的海阔云仓库",
   "updated": "2026-12-26",
   "taxonomy": {
@@ -604,9 +604,9 @@
     {
       "id": "javdb-v3",
       "name": "JavDB v3",
-      "version": "Stable 4.1.1",
+      "version": "Stable 4.1.2",
       "desc": "正式版 4.0.0 保持不变。测试版 4.1.0-test.7 使用网页数据和海阔原生短评列表，支持原页重试，保留登录状态和本地数据。",
-      "path": "apps/video/javdb/javdb_v3_local_v411_b2026122601.txt",
+      "path": "apps/video/javdb/javdb_v3_local_v412_b2026122602.txt",
       "entryType": "channel-group",
       "channelsPath": "apps/video/javdb/channels.json",
       "category": "video",
