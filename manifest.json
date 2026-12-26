@@ -46,13 +46,13 @@
   "items": [
     {
       "name": "牛C网",
-      "path": "apps/video/niuc/niuc_local_v100_test1.txt",
+      "path": "apps/video/niuc/niuc_local_v100_test2.txt",
       "mode": "local",
       "updatedAt": "2026-12-26",
       "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/8a1ca6b58da1dace75045ea61f370e141c382069/apps/video/niuc/assets/logo.png",
       "desc": "牛C网 · 18+。PikPak 直连 PikPak 小程序，磁力链接一键调用 PikPak / 115 / 迅雷 / 光鸭云盘。",
       "id": "niuc",
-      "version": "Test 1.0.0-test.1",
+      "version": "Test 1.0.0-test.2",
       "entryType": "channel-group",
       "channelsPath": "apps/video/niuc/channels.json",
       "category": "video",
