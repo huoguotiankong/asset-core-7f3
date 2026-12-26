@@ -1,11 +1,11 @@
 {
   "schema": 2,
-  "sourceCommit": "c912f543186a25857ae50a45d456f6dac314c5bc",
+  "sourceCommit": "6216eecf92ef2844992d05861b8510f52e62ce90",
   "sourceMode": "public-actions",
   "revision": "202612261710",
   "updated": "2026-12-26",
-  "indexUpdatedAt": "2026-12-26 17:50",
-  "manifestSha256": "1e1a807e02e41adccd9c34937da8a64eb1556971ef4bb9f429300a613f51accc",
+  "indexUpdatedAt": "2026-12-26 18:02",
+  "manifestSha256": "8a8cbe01450d78822356ff1b947cd044bcc1173a257db1419b8368fea2ee883d",
   "channelCount": 71,
   "manifest": {
     "schema": 8,
@@ -1952,13 +1952,13 @@
       },
       {
         "name": "柚子短剧",
-        "path": "apps/video/youzidj/youzidj_local_v100_test4.txt",
+        "path": "apps/video/youzidj/youzidj_local_v100_test5.txt",
         "mode": "local",
         "updatedAt": "2026-12-26",
-        "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/d3b95e4ee148b2e3e28f5344d533ce8602406017/apps/video/youzidj/assets/logo.png",
-        "desc": "柚子短剧 · 18+。修复搜索（lazyRule + search 子页），补全 4 组 50 个分类与 7 个真实工作室，保留原生播放回退与 5 镜像容灾。",
+        "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/c61fbeef70f761db4ade2f3a2b3fcea2846c94e2/apps/video/youzidj/assets/logo.png",
+        "desc": "柚子短剧 · 18+。修复搜索输入框 JSEngine#15，工作室作品自动并发补全封面与缓存，保留 50 个安全分类与原生播放回退。",
         "id": "youzidj",
-        "version": "Test 1.0.0-test.4",
+        "version": "Test 1.0.0-test.5",
         "entryType": "channel-group",
         "channelsPath": "apps/video/youzidj/channels.json",
         "category": "video",
@@ -4510,28 +4510,28 @@
       "id": "youzidj",
       "name": "柚子短剧",
       "versionPolicy": "tiankong-two-channel-v1",
-      "updatedAt": "2026-12-26 17:50",
+      "updatedAt": "2026-12-26 18:02",
       "channels": [
         {
           "name": "柚子短剧",
-          "path": "apps/video/youzidj/youzidj_local_v100_test4.txt",
+          "path": "apps/video/youzidj/youzidj_local_v100_test5.txt",
           "mode": "local",
           "updatedAt": "2026-12-26",
-          "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/d3b95e4ee148b2e3e28f5344d533ce8602406017/apps/video/youzidj/assets/logo.png",
-          "desc": "柚子短剧 · 18+。修复搜索无响应并注册 search 子页，依据站点 sitemap 补全 4 组 50 个分类标签与 7 个真实工作室，保留原生播放回退与 5 镜像容灾。",
+          "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/c61fbeef70f761db4ade2f3a2b3fcea2846c94e2/apps/video/youzidj/assets/logo.png",
+          "desc": "柚子短剧 · 18+。修复搜索输入框 JSEngine#15 报错，工作室作品自动并发补全真实封面并本地缓存，清洗关联工作室列表。",
           "channel": "test",
           "label": "测试版",
           "id": "youzidj-test",
-          "version": "1.0.0-test.4",
+          "version": "1.0.0-test.5",
           "baseVersion": "1.0.0",
-          "build": 10004,
-          "displayVersion": "测试版 1.0.0-test.4",
+          "build": 10005,
+          "displayVersion": "测试版 1.0.0-test.5",
           "recommended": true,
           "highlights": [
-            "修复搜索与自定义域名输入框无响应：改用 $(empty).lazyRule 并注册 hiker://page/search 子页面路由",
-            "新增 getParamSafe 参数回退、热门/最近搜索空态、敏感词过滤提示与频道切换引导",
-            "依据站点 sitemap 补全分类与工作室：AI 短剧 6 类、AI 成人视频 3 类、剧情题材 14 个、角色风格 27 个（共 50 个安全入口）及 7 个真实工作室",
-            "安全正则补齐母子/父女/姐弟/兄妹/师生过滤，保留原生播放 Java HttpURLConnection 回退、text_1 双模式选集与 5 镜像容灾"
+            "修复搜索与自定义域名输入框 JSEngine#15 报错：col_type: \"input\" 改回 $.toString(...) 并直达已注册 hiker://page/search 子页",
+            "工作室作品自动并发补全封面：batchFetch 拉取详情页主图与 #drama-studios 同工作室封面互填，本地缓存（上限 150 条）避免重复请求",
+            "工作室页排版优化：首屏展示工作室 Logo 与简介，过滤测试占位工作室并清洗超长简介按钮，「其他工作室」移至作品列表下方",
+            "保留 4 组 50 个安全分类、原生播放 Java HttpURLConnection 回退、text_1 双模式选集与 5 镜像容灾"
           ]
         }
       ]
