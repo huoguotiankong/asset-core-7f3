@@ -1,11 +1,11 @@
 {
   "schema": 2,
-  "sourceCommit": "9af47e61347268108fec0a6ebbec92a6ee12ba52",
+  "sourceCommit": "7ec5d6741e0f91802d1b3b057daf572e8b14c5ae",
   "sourceMode": "public-actions",
   "revision": "202612262142",
   "updated": "2026-12-26",
-  "indexUpdatedAt": "2026-12-26 21:55",
-  "manifestSha256": "03b6445c4b0330e8ada6a4804d94e098f44ef04168037d5c6c64b50a088558d4",
+  "indexUpdatedAt": "2026-12-26 22:02",
+  "manifestSha256": "9174155ae53c94f756f10c5c7b6074dcfadb168c9190af5428270bd7a9ae134c",
   "channelCount": 78,
   "manifest": {
     "schema": 8,
@@ -55,13 +55,13 @@
     "items": [
       {
         "name": "花都影视",
-        "path": "apps/video/huadu/huadu_local_v100_test1.txt",
+        "path": "apps/video/huadu/huadu_local_v100_test2.txt",
         "mode": "local",
         "updatedAt": "2026-12-26",
-        "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/69e9bc3d453d6fc7db8fe1b49bfe8b6e1aba7912/apps/video/huadu/assets/logo.png",
+        "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/a1c435cd7abeb343f1c51a62a93343da16b01cb1/apps/video/huadu/assets/logo.png",
         "desc": "花都影视 · 18+。聚合首页、动态安全分类、分页标签库与多线 HLS 直连高清播放。",
         "id": "huadu",
-        "version": "Test 1.0.0-test.1",
+        "version": "Test 1.0.0-test.2",
         "entryType": "channel-group",
         "channelsPath": "apps/video/huadu/channels.json",
         "category": "video",
@@ -82,13 +82,13 @@
       },
       {
         "name": "7MMTV",
-        "path": "apps/video/7mmtv/7mmtv_local_v100_test1.txt",
+        "path": "apps/video/7mmtv/7mmtv_local_v100_test2.txt",
         "mode": "local",
         "updatedAt": "2026-12-26",
-        "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/69b48e6f2b2d18d8b04dfc30fbe0fc99520ec5d7/apps/video/7mmtv/assets/logo.png",
+        "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/a1c435cd7abeb343f1c51a62a93343da16b01cb1/apps/video/7mmtv/assets/logo.png",
         "desc": "7MMTV · 18+。9 大频道与 H漫画，零 eval 内置 AES 解密与多画质 SP/VH 原生 HLS 直连播放。",
         "id": "7mmtv",
-        "version": "Test 1.0.0-test.1",
+        "version": "Test 1.0.0-test.2",
         "entryType": "channel-group",
         "channelsPath": "apps/video/7mmtv/channels.json",
         "category": "video",
@@ -109,13 +109,13 @@
       },
       {
         "name": "AI小视频",
-        "path": "apps/video/aisxp/aisxp_local_v100_test1.txt",
+        "path": "apps/video/aisxp/aisxp_local_v100_test2.txt",
         "mode": "local",
         "updatedAt": "2026-12-26",
-        "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/0183250682224b137905762b56623f4d30c0d3fb/apps/video/aisxp/assets/logo.png",
+        "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/a1c435cd7abeb343f1c51a62a93343da16b01cb1/apps/video/aisxp/assets/logo.png",
         "desc": "AI小视频 · 18+。AI成人短剧与漫剧、多集续播、动态 Worker 池签名解析与原生 HLS 双线直连播放。",
         "id": "aisxp",
-        "version": "Test 1.0.0-test.1",
+        "version": "Test 1.0.0-test.2",
         "entryType": "channel-group",
         "channelsPath": "apps/video/aisxp/channels.json",
         "category": "video",
@@ -2548,28 +2548,27 @@
       "id": "7mmtv",
       "name": "7MMTV",
       "versionPolicy": "tiankong-two-channel-v1",
-      "updatedAt": "2026-12-26 21:42",
+      "updatedAt": "2026-12-26 22:02",
       "channels": [
         {
           "name": "7MMTV",
-          "path": "apps/video/7mmtv/7mmtv_local_v100_test1.txt",
+          "path": "apps/video/7mmtv/7mmtv_local_v100_test2.txt",
           "mode": "local",
           "updatedAt": "2026-12-26",
-          "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/69b48e6f2b2d18d8b04dfc30fbe0fc99520ec5d7/apps/video/7mmtv/assets/logo.png",
+          "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/a1c435cd7abeb343f1c51a62a93343da16b01cb1/apps/video/7mmtv/assets/logo.png",
           "desc": "7MMTV · 18+。无码破解、中字AV、有码、素人、无码厂牌与 H漫画，内置纯 ES5 AES-128-CBC 线路解密与多画质原生 HLS 直连。",
           "channel": "test",
           "label": "测试版",
           "id": "7mmtv-test",
-          "version": "1.0.0-test.1",
+          "version": "1.0.0-test.2",
           "baseVersion": "1.0.0",
-          "build": 10001,
-          "displayVersion": "测试版 1.0.0-test.1",
+          "build": 10002,
+          "displayVersion": "测试版 1.0.0-test.2",
           "recommended": true,
           "highlights": [
-            "参考原附件全新 Local-First 重构：玫瑰绯红 #E11D48 高对比浅底 UI 与 180×180 胶片 7MM 图标，彻底移除远程脚本与裸 HTML",
-            "零 eval / 零 getCryptoJS：内置纯 ES5 AES-128-CBC 解密引擎与 Packer 解包器，实测 SP / VH 线路均直连多画质原生 HLS",
-            "完整 9 大频道（首页精选 / 中字 / 破解 / 有码分类 / 素人6厂牌 / 无码12厂牌 / 国产 / 韩国直播 / H漫画），支持长按 10 秒预览与 H漫画 pics:// 阅读",
-            "完整详情页：预览剧照、简介、出演女优、制作商/发行商/导演、分类标签、相关推荐及本地可选「磁力君.简」快捷搜番号"
+            "修复 180×180 品牌 logo.png 的 PNG Chunk CRC32 编码错误，规则仓库与本地缓存图标正常显示",
+            "升级 BUILD 10002 自动刷新本地图标缓存，并补齐完整 PNG Chunk/CRC32/IDAT 解压单测",
+            "保留 9 大频道、零 eval 内置 AES-128-CBC 解密、多画质 SP/VH 原生 HLS 直连与 H漫画 pics:// 阅读"
           ]
         }
       ]
@@ -2852,28 +2851,27 @@
       "id": "aisxp",
       "name": "AI小视频",
       "versionPolicy": "tiankong-two-channel-v1",
-      "updatedAt": "2026-12-26 21:05",
+      "updatedAt": "2026-12-26 22:02",
       "channels": [
         {
           "name": "AI小视频",
-          "path": "apps/video/aisxp/aisxp_local_v100_test1.txt",
+          "path": "apps/video/aisxp/aisxp_local_v100_test2.txt",
           "mode": "local",
           "updatedAt": "2026-12-26",
-          "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/0183250682224b137905762b56623f4d30c0d3fb/apps/video/aisxp/assets/logo.png",
+          "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/a1c435cd7abeb343f1c51a62a93343da16b01cb1/apps/video/aisxp/assets/logo.png",
           "desc": "AI小视频 · 18+。专注 AI 成人短剧与漫剧，原生 HLS 双线直连极速播放、完整多集选集续播与官方镜像容灾。",
           "channel": "test",
           "label": "测试版",
           "id": "aisxp-test",
-          "version": "1.0.0-test.1",
+          "version": "1.0.0-test.2",
           "baseVersion": "1.0.0",
-          "build": 10001,
-          "displayVersion": "测试版 1.0.0-test.1",
+          "build": 10002,
+          "displayVersion": "测试版 1.0.0-test.2",
           "recommended": true,
           "highlights": [
-            "全新开发 Local-First 小程序：黑金曜石 180×180 AI 播放图标与暖琥珀金 #D97706 主题，内置官方镜像 giceiceacteye.aisxp.buzz / aisxp.cc 切换",
-            "覆盖精选首页（Hero 轮播推荐 + 最新续翻）、AI成人短剧、AI成人漫剧、热播总榜与最新/播放量排序，严守安全边界不接入隐藏违规分类",
-            "内置纯 ES5 HMAC-SHA256 签名与动态 Worker 池缓存轮询，返回海阔原生 #isVideo=true# 多线 HLS（直连极速 / HEVC / 备用代理）并支持分集进度续播",
-            "完整详情页双页整合（简介、正/倒序选集、相关推荐），支持收藏/稍看/历史、5 秒二次确认清空、节点缓存刷新与站点诊断"
+            "修复 180×180 品牌 logo.png 的 PNG Chunk CRC32 编码错误，规则仓库与本地缓存图标正常显示",
+            "升级 BUILD 10002 自动刷新本地图标缓存，并补齐完整 PNG Chunk/CRC32/IDAT 解压单测",
+            "保留精选首页、AI成人短剧、AI成人漫剧、热播总榜、动态 Worker 池签名解析与原生 HLS 双线直连播放"
           ]
         }
       ]
@@ -3217,28 +3215,27 @@
       "id": "huadu",
       "name": "花都影视",
       "versionPolicy": "tiankong-two-channel-v1",
-      "updatedAt": "2026-12-26 21:55",
+      "updatedAt": "2026-12-26 22:02",
       "channels": [
         {
           "name": "花都影视",
-          "path": "apps/video/huadu/huadu_local_v100_test1.txt",
+          "path": "apps/video/huadu/huadu_local_v100_test2.txt",
           "mode": "local",
           "updatedAt": "2026-12-26",
-          "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/69e9bc3d453d6fc7db8fe1b49bfe8b6e1aba7912/apps/video/huadu/assets/logo.png",
+          "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/a1c435cd7abeb343f1c51a62a93343da16b01cb1/apps/video/huadu/assets/logo.png",
           "desc": "花都影视 · 18+。聚合首页、动态安全分类导航、标签库与多线路 HLS 直连高清播放。",
           "channel": "test",
           "label": "测试版",
           "id": "huadu-test",
-          "version": "1.0.0-test.1",
+          "version": "1.0.0-test.2",
           "baseVersion": "1.0.0",
-          "build": 10001,
-          "displayVersion": "测试版 1.0.0-test.1",
+          "build": 10002,
+          "displayVersion": "测试版 1.0.0-test.2",
           "recommended": true,
           "highlights": [
-            "参考原附件全新 Local-First 重构：桃花洋红 #DB2777 高对比浅底 UI 与 180×180 五瓣桃花播放品牌图标",
-            "动态拉取并缓存站点分类导航（24h TTL + 安全兜底树），剥离零宽字符全链路自动过滤违规红线分类与内容",
-            "聚合首页（最新更新 / 热门 TOP / 精选分类）、分组子分类与最新/最热排序、分页标签库与独立 browse 列表页",
-            "详情页提取全部 CDN 线路，一键多线 #isVideo=true# 原生 HLS 播放，并附简介、相关标签与同类推荐"
+            "修复 180×180 品牌 logo.png 的 PNG Chunk CRC32 编码错误，规则仓库与本地缓存图标正常显示",
+            "升级 BUILD 10002 自动刷新本地图标缓存，并补齐完整 PNG Chunk/CRC32/IDAT 解压单测",
+            "保留聚合首页、动态安全分类导航、分页标签库与多线 HLS 原生高清播放"
           ]
         }
       ]
