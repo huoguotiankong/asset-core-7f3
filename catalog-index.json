@@ -2,14 +2,14 @@
   "schema": 2,
   "sourceCommit": "",
   "sourceMode": "worktree",
-  "revision": "20261227001000",
+  "revision": "20261227002500",
   "updated": "2026-12-27",
   "indexUpdatedAt": "2026-12-27",
-  "manifestSha256": "3c68eb7cf61f0095a4dbb16952f715443e25d86efbc3b3fc770b3ad4f40e4069",
-  "channelCount": 78,
+  "manifestSha256": "33554aad283237c76cbd39f9be00e3df320102018aac92d262f44671e73091d7",
+  "channelCount": 79,
   "manifest": {
     "schema": 8,
-    "revision": "20261227001000",
+    "revision": "20261227002500",
     "name": "天空的海阔云仓库",
     "updated": "2026-12-27",
     "taxonomy": {
@@ -53,6 +53,35 @@
       ]
     },
     "items": [
+      {
+        "name": "XNXX",
+        "path": "apps/video/xnxx/xnxx_local_test_v100_t1_b10001.txt",
+        "mode": "local",
+        "updatedAt": "2026-12-27",
+        "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/xnxx/assets/logo.png",
+        "desc": "XNXX · 18+。还原原站榜单/分类墙/演员/标签/评论，HLS 默认最高画质，多语言 VTT 字幕默认中文。",
+        "id": "xnxx",
+        "version": "Test 1.0.0-test.1",
+        "entryType": "channel-group",
+        "channelsPath": "apps/video/xnxx/channels.json",
+        "category": "video",
+        "categoryName": "视频",
+        "subCategory": "综合内容",
+        "tags": [
+          "本地",
+          "测试",
+          "视频",
+          "分类",
+          "标签",
+          "多画质",
+          "字幕",
+          "搜索",
+          "收藏",
+          "评论"
+        ],
+        "sort": 108,
+        "featured": true
+      },
       {
         "name": "花都影视",
         "path": "apps/video/huadu/huadu_local_v100_b10004.txt",
@@ -6118,6 +6147,36 @@
             "支持传媒、视频、电影多线 HLS 播放，可切换线路 1/2/3 与默认播放线路",
             "内置精选图集（pics:// 全屏看图 + 中文图片路径 percent-encoding）与小说阅读（段落清洗 + 上下篇）",
             "严格过滤站内 20 个外部广告菜单与不安全分类/关键词，支持视频/图集/小说三模搜索"
+          ]
+        }
+      ]
+    },
+    "apps/video/xnxx/channels.json": {
+      "schema": 4,
+      "id": "xnxx",
+      "name": "XNXX",
+      "versionPolicy": "tiankong-two-channel-v1",
+      "updatedAt": "2026-12-27",
+      "channels": [
+        {
+          "channel": "test",
+          "label": "测试版",
+          "id": "xnxx-test",
+          "name": "XNXX",
+          "version": "1.0.0-test.1",
+          "build": 10001,
+          "displayVersion": "测试版 1.0.0-test.1 · 最高画质 & 默认中文字幕",
+          "path": "apps/video/xnxx/xnxx_local_test_v100_t1_b10001.txt",
+          "mode": "local",
+          "updatedAt": "2026-12-27",
+          "recommended": true,
+          "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/xnxx/assets/logo.png",
+          "desc": "XNXX 本地优先首发版。还原原站最佳影片、今日精选、点击排行、首页分类墙、标签库与演员频道，HLS 默认最高清晰度，内置多语言 VTT 字幕（默认中文并清洗 <v> 标签），6 条官方镜像自动容灾。",
+          "highlights": [
+            "清晰度默认最高（自动展开 HLS 主列表按分辨率/码率降序，支持手动切换）",
+            "字幕默认中文（自动读取官方 setSubtitles 多语言 VTT 并去除 <v> 标记，支持切换与关闭）",
+            "还原原站分类墙、今日精选、最佳榜单、点击排行、标签、演员主页与评论",
+            "6 条官方镜像自动容灾，搜索防双重编码并支持多维筛选"
           ]
         }
       ]

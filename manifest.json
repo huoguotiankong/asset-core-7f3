@@ -1,6 +1,6 @@
 {
   "schema": 8,
-  "revision": "20261227001000",
+  "revision": "20261227002500",
   "name": "天空的海阔云仓库",
   "updated": "2026-12-27",
   "taxonomy": {
@@ -44,6 +44,35 @@
     ]
   },
   "items": [
+    {
+      "name": "XNXX",
+      "path": "apps/video/xnxx/xnxx_local_test_v100_t1_b10001.txt",
+      "mode": "local",
+      "updatedAt": "2026-12-27",
+      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/xnxx/assets/logo.png",
+      "desc": "XNXX · 18+。还原原站榜单/分类墙/演员/标签/评论，HLS 默认最高画质，多语言 VTT 字幕默认中文。",
+      "id": "xnxx",
+      "version": "Test 1.0.0-test.1",
+      "entryType": "channel-group",
+      "channelsPath": "apps/video/xnxx/channels.json",
+      "category": "video",
+      "categoryName": "视频",
+      "subCategory": "综合内容",
+      "tags": [
+        "本地",
+        "测试",
+        "视频",
+        "分类",
+        "标签",
+        "多画质",
+        "字幕",
+        "搜索",
+        "收藏",
+        "评论"
+      ],
+      "sort": 108,
+      "featured": true
+    },
     {
       "name": "花都影视",
       "path": "apps/video/huadu/huadu_local_v100_b10004.txt",
