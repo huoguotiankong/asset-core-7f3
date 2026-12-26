@@ -45,6 +45,33 @@
   },
   "items": [
     {
+      "name": "2048成人短剧",
+      "path": "apps/video/ai2048/ai2048_local_v100_test1.txt",
+      "mode": "local",
+      "updatedAt": "2026-12-26",
+      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/373db13f9d17cdfffe64aed61707668503b5e108/apps/video/ai2048/assets/logo.png",
+      "desc": "2048成人短剧 · 18+。短剧剧场、导演合集、双模式多集续播、XOR-100 解密与双线 HLS 原生播放。",
+      "id": "ai2048",
+      "version": "Test 1.0.0-test.1",
+      "entryType": "channel-group",
+      "channelsPath": "apps/video/ai2048/channels.json",
+      "category": "video",
+      "categoryName": "视频",
+      "subCategory": "综合内容",
+      "tags": [
+        "本地",
+        "测试",
+        "视频",
+        "短剧",
+        "导演",
+        "搜索",
+        "收藏",
+        "2048"
+      ],
+      "sort": 102,
+      "featured": true
+    },
+    {
       "name": "porn吃瓜网",
       "path": "apps/video/porncgw/porncgw_local_v100_test1.txt",
       "mode": "local",

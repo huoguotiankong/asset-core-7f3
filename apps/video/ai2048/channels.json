@@ -1,0 +1,31 @@
+{
+  "schema": 4,
+  "id": "ai2048",
+  "name": "2048成人短剧",
+  "versionPolicy": "tiankong-two-channel-v1",
+  "updatedAt": "2026-12-26 18:49",
+  "channels": [
+    {
+      "name": "2048成人短剧",
+      "path": "apps/video/ai2048/ai2048_local_v100_test1.txt",
+      "mode": "local",
+      "updatedAt": "2026-12-26",
+      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/373db13f9d17cdfffe64aed61707668503b5e108/apps/video/ai2048/assets/logo.png",
+      "desc": "2048成人短剧 · 18+。短剧剧场、热播榜、导演合集、多集选集续播、视频库与吃瓜帖，内置 XOR-100 图片解密与双线 HLS 播放。",
+      "channel": "test",
+      "label": "测试版",
+      "id": "ai2048-test",
+      "version": "1.0.0-test.1",
+      "baseVersion": "1.0.0",
+      "build": 10001,
+      "displayVersion": "测试版 1.0.0-test.1",
+      "recommended": true,
+      "highlights": [
+        "全新开发 Local-First 小程序：电光紫 #7C3AED 主题与 180×180 品牌图标，聚焦短剧剧场体验",
+        "完整覆盖短剧剧场 / 最新更新 / 全部短剧（最热·最新·高分）/ 热播榜 / 导演与代表作品 / 视频库 / 吃瓜帖 7 大板块",
+        "内置 XOR-100（2020-zq3-888）图片解密（Packages.java.* 零 && 写法）与 gwbe + 官方代理双线 M3U8 播放",
+        "短剧详情支持追更/收藏/稍看/续播记录/正倒序及完整集名·精简网格双模式选集，支持 API 自动发现与播放诊断"
+      ]
+    }
+  ]
+}
