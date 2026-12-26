@@ -1,15 +1,15 @@
 {
   "schema": 2,
-  "sourceCommit": "64995d629fef2530f5e1d857929eed044e8f2292",
+  "sourceCommit": "dc440206e4a7c4e012b30960aff3eb61eabd2129",
   "sourceMode": "public-actions",
-  "revision": "202612261628",
+  "revision": "202612261710",
   "updated": "2026-12-26",
   "indexUpdatedAt": "2026-12-26 17:10",
-  "manifestSha256": "d4943c60207e5b5d059cbb180916af06cf533c729d82acf94ee1873cbbff3eb7",
-  "channelCount": 70,
+  "manifestSha256": "1b95399d762a06e619df225402b53b1d0ce5acb68d7b702a8fc7a6b6fbab68c8",
+  "channelCount": 71,
   "manifest": {
     "schema": 8,
-    "revision": "202612261628",
+    "revision": "202612261710",
     "name": "天空的海阔云仓库",
     "updated": "2026-12-26",
     "taxonomy": {
@@ -1949,6 +1949,33 @@
         "sort": 99,
         "featured": true,
         "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/936ab40bb7e1023fc124e5842bb10b3bfeac73f3/apps/video/xiaohuangniao/assets/logo.png"
+      },
+      {
+        "name": "柚子短剧",
+        "path": "apps/video/youzidj/youzidj_local_v100_test1.txt",
+        "mode": "local",
+        "updatedAt": "2026-12-26",
+        "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/d15ba257faba30d967dbbc00b366874f8a5b37a3/apps/video/youzidj/assets/logo.png",
+        "desc": "柚子短剧 · 18+。完整集名、同工作室作品、原生短评和追更。",
+        "id": "youzidj",
+        "version": "Test 1.0.0-test.1",
+        "entryType": "channel-group",
+        "channelsPath": "apps/video/youzidj/channels.json",
+        "category": "video",
+        "categoryName": "视频",
+        "subCategory": "综合内容",
+        "tags": [
+          "本地",
+          "测试",
+          "视频",
+          "搜索",
+          "收藏",
+          "短剧",
+          "短评",
+          "柚子"
+        ],
+        "sort": 100,
+        "featured": false
       }
     ],
     "updatedAt": "2026-12-26 17:10"
@@ -4475,6 +4502,36 @@
             "修复详情与二级页 UI：去除裸 <b>/<font> 标签、解码 org&iacute;a 等拉丁实体、归一化 1074P→1080P、创作者改用 icon_small_4"
           ],
           "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/xvideos/assets/v1/logo.png"
+        }
+      ]
+    },
+    "apps/video/youzidj/channels.json": {
+      "schema": 4,
+      "id": "youzidj",
+      "name": "柚子短剧",
+      "versionPolicy": "tiankong-two-channel-v1",
+      "updatedAt": "2026-12-26 17:09",
+      "channels": [
+        {
+          "name": "柚子短剧",
+          "path": "apps/video/youzidj/youzidj_local_v100_test1.txt",
+          "mode": "local",
+          "updatedAt": "2026-12-26",
+          "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/d15ba257faba30d967dbbc00b366874f8a5b37a3/apps/video/youzidj/assets/logo.png",
+          "desc": "柚子短剧 · 18+。完整集名、同工作室作品、原生短评和追更。",
+          "channel": "test",
+          "label": "测试版",
+          "id": "youzidj-test",
+          "version": "1.0.0-test.1",
+          "baseVersion": "1.0.0",
+          "build": 10001,
+          "displayVersion": "测试版 1.0.0-test.1",
+          "recommended": true,
+          "highlights": [
+            "完整集名与分季选集",
+            "同工作室作品、作品短评",
+            "高清优先，真机播放待验"
+          ]
         }
       ]
     },
