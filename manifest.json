@@ -45,6 +45,34 @@
   },
   "items": [
     {
+      "name": "黄桃短剧",
+      "path": "apps/video/huangtao/huangtao_local_v100_test1.txt",
+      "mode": "local",
+      "updatedAt": "2026-12-26",
+      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/6a707e014aadf31649d757e4cc9bda7fc0b3235f/apps/video/huangtao/assets/logo.png",
+      "desc": "黄桃短剧 · 18+。AI短剧/漫剧/魔改/美女、排行榜、专题、社区图文与小说阅读，内置加密图解密与原生 CDN 播放。",
+      "id": "huangtao",
+      "version": "Test 1.0.0-test.1",
+      "entryType": "channel-group",
+      "channelsPath": "apps/video/huangtao/channels.json",
+      "category": "video",
+      "categoryName": "视频",
+      "subCategory": "综合内容",
+      "tags": [
+        "本地",
+        "测试",
+        "视频",
+        "短剧",
+        "漫剧",
+        "小说",
+        "社区",
+        "搜索",
+        "收藏"
+      ],
+      "sort": 103,
+      "featured": true
+    },
+    {
       "name": "2048成人短剧",
       "path": "apps/video/ai2048/ai2048_local_v100_test1.txt",
       "mode": "local",
