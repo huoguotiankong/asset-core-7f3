@@ -1,12 +1,12 @@
 {
   "schema": 2,
-  "sourceCommit": "6216eecf92ef2844992d05861b8510f52e62ce90",
+  "sourceCommit": "3d73ca57a5df1987d2e40ab8844db19b88b8112d",
   "sourceMode": "public-actions",
   "revision": "202612261710",
   "updated": "2026-12-26",
-  "indexUpdatedAt": "2026-12-26 18:02",
-  "manifestSha256": "8a8cbe01450d78822356ff1b947cd044bcc1173a257db1419b8368fea2ee883d",
-  "channelCount": 71,
+  "indexUpdatedAt": "2026-12-26 18:20",
+  "manifestSha256": "e57afce97f4e5876505d381afa51a9cd64b36a1cc8734294d8af59109cd6fd45",
+  "channelCount": 72,
   "manifest": {
     "schema": 8,
     "revision": "202612261710",
@@ -53,6 +53,33 @@
       ]
     },
     "items": [
+      {
+        "name": "porn吃瓜网",
+        "path": "apps/video/porncgw/porncgw_local_v100_test1.txt",
+        "mode": "local",
+        "updatedAt": "2026-12-26",
+        "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/cb43ead183bb6196ddbebda464c868322fbb33e3/apps/video/porncgw/assets/logo.png",
+        "desc": "porn吃瓜网 · 18+。吃瓜爆料、短视频、长视频、AI短剧与社区帖子，内置加密图解密与动态 CDN 原生播放。",
+        "id": "porncgw",
+        "version": "Test 1.0.0-test.1",
+        "entryType": "channel-group",
+        "channelsPath": "apps/video/porncgw/channels.json",
+        "category": "video",
+        "categoryName": "视频",
+        "subCategory": "综合内容",
+        "tags": [
+          "本地",
+          "测试",
+          "视频",
+          "吃瓜",
+          "短剧",
+          "帖子",
+          "搜索",
+          "收藏"
+        ],
+        "sort": 101,
+        "featured": true
+      },
       {
         "id": "rule-repo",
         "name": "我的规则仓库",
@@ -3818,6 +3845,37 @@
             "支持随机推荐（基于 shuffle 令牌无重复翻页）与最新更新双模式，一键换一批",
             "内置 18 个安全分类筛选与去重区分，支持关键词搜索与本地搜索历史",
             "长按卡片可收藏视频、复制播放链接或进入多集短剧选集页直接播放任意分集"
+          ]
+        }
+      ]
+    },
+    "apps/video/porncgw/channels.json": {
+      "schema": 4,
+      "id": "porncgw",
+      "name": "porn吃瓜网",
+      "versionPolicy": "tiankong-two-channel-v1",
+      "updatedAt": "2026-12-26 18:20",
+      "channels": [
+        {
+          "name": "porn吃瓜网",
+          "path": "apps/video/porncgw/porncgw_local_v100_test1.txt",
+          "mode": "local",
+          "updatedAt": "2026-12-26",
+          "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/cb43ead183bb6196ddbebda464c868322fbb33e3/apps/video/porncgw/assets/logo.png",
+          "desc": "porn吃瓜网 · 18+。吃瓜爆料、短视频、长视频、AI短剧与社区帖子，内置 AES-128-CBC 加密图解密与动态 CDN 原生播放。",
+          "channel": "test",
+          "label": "测试版",
+          "id": "porncgw-test",
+          "version": "1.0.0-test.1",
+          "baseVersion": "1.0.0",
+          "build": 10001,
+          "displayVersion": "测试版 1.0.0-test.1",
+          "recommended": true,
+          "highlights": [
+            "全新开发 Local-First 小程序：绯红 #DA1C2A 主题与官方 128×128 图标，覆盖 10 大一级频道及二级子分类",
+            "REST JSON + SSR 混合架构：免登录浏览列表、视频详情、AI 短剧多集选集、相关推荐、评论、吃瓜社区图文与标签广场",
+            "内置 AES-128-CBC 加密封面/配图解密，POST 播放携带 rejectCoding 与动态 x-cdn-auth / x-cdn-app 请求头",
+            "兼容海阔 8.83：搜索与域名输入框采用 $.toString，子页完整注册，支持本地收藏/稍看/历史与网络/播放诊断"
           ]
         }
       ]
