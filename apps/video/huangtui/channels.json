@@ -1,0 +1,31 @@
+{
+  "schema": 4,
+  "id": "huangtui",
+  "name": "黄推长视频",
+  "versionPolicy": "tiankong-two-channel-v1",
+  "updatedAt": "2026-12-26 13:58",
+  "channels": [
+    {
+      "name": "黄推长视频",
+      "path": "apps/video/huangtui/huangtui_local_test_v1_0_0_test_1_b10001.txt",
+      "mode": "local",
+      "updatedAt": "2026-12-26",
+      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/bee7ee4576ecf6cfb3671534f70e942e2a05d48b/apps/video/huangtui/assets/logo.png",
+      "desc": "黄推长视频（134x.com）。黑金极简 X 风格 UI，聚合 1 小时以上推特长视频（12000+ 部），直连 Seroval RPC 接口，支持 134X 免梯代理 / Twitter 直连双路线与 HLS/MP4 多清晰度切换。",
+      "channel": "test",
+      "label": "测试版",
+      "id": "huangtui-test",
+      "version": "1.0.0-test.1",
+      "baseVersion": "1.0.0",
+      "build": 10001,
+      "displayVersion": "测试版 1.0.0-test.1",
+      "recommended": true,
+      "highlights": [
+        "还原 134X 极简 X/Twitter 黑金 UI（#0F1419 / #FF9F0A），定制 X 交叉 Logo 与 12 枚磁盘缓存 PNG 图标，零原始 HTML 泄漏",
+        "纯 ES5 实现 TanStack Start Seroval RPC 编解码，直连最新 / 热门排行 / 收藏精选 / 热门话题 / 详情与搜索接口",
+        "默认启用 134X 官方免梯代理（/api/hls 与 /api/video），详情页支持 HLS / MP4 1080p·720p·360p 及 Twitter 直连一键切换",
+        "支持作者主页检索、同作者更多长视频推荐、#话题跳转搜索、推文链接复制与严格安全过滤"
+      ]
+    }
+  ]
+}

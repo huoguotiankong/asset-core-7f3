@@ -1751,7 +1751,34 @@
       "sort": 93,
       "featured": true,
       "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/858fcfe342e9b3cd90637b7810f249b386665b21/apps/video/jjri/assets/logo.png"
+    },
+    {
+      "id": "huangtui",
+      "name": "黄推长视频",
+      "version": "Test 1.0.0-test.1",
+      "desc": "黄推长视频（134x.com）。黑金极简 X 风格 UI，1 小时以上推特长视频聚合，免梯代理 / 直连双路线与多画质播放。",
+      "path": "apps/video/huangtui/huangtui_local_test_v1_0_0_test_1_b10001.txt",
+      "entryType": "channel-group",
+      "channelsPath": "apps/video/huangtui/channels.json",
+      "category": "video",
+      "categoryName": "视频",
+      "subCategory": "综合影院",
+      "tags": [
+        "本地",
+        "测试",
+        "视频",
+        "排行",
+        "话题",
+        "搜索",
+        "收藏",
+        "界面"
+      ],
+      "mode": "local",
+      "updatedAt": "2026-12-26",
+      "sort": 94,
+      "featured": true,
+      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/bee7ee4576ecf6cfb3671534f70e942e2a05d48b/apps/video/huangtui/assets/logo.png"
     }
   ],
-  "updatedAt": "2026-12-26 12:41"
+  "updatedAt": "2026-12-26 13:58"
 }
