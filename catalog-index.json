@@ -1,12 +1,12 @@
 {
   "schema": 2,
-  "sourceCommit": "35b03fd6eb2a5e1ed627fcfd6150afba40190c28",
+  "sourceCommit": "7494f2448f197174cedda6cf3b414268d5859887",
   "sourceMode": "public-actions",
   "revision": "202612261141",
   "updated": "2026-12-26",
-  "indexUpdatedAt": "2026-12-26 12:22",
-  "manifestSha256": "b6add76dbcf0bf056afb489ff6e18c021e8c4ba141f1c4a123a111b49fb19518",
-  "channelCount": 62,
+  "indexUpdatedAt": "2026-12-26 12:41",
+  "manifestSha256": "7c152e5f0baca53864cde1a988727501fd1f102e13b191e57b8e39e7a0d9712d",
+  "channelCount": 63,
   "manifest": {
     "schema": 8,
     "revision": "202612261141",
@@ -1734,9 +1734,35 @@
         "sort": 92,
         "featured": true,
         "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/3b56e219fda0838db1374037762cecc8ff666028/apps/video/hiporn/assets/logo.png"
+      },
+      {
+        "id": "jjri",
+        "name": "久久热",
+        "version": "Test 1.0.0-test.1",
+        "desc": "久久热（jjri.cc）。日落玫瑰红 UI、13 大安全频道与 200+ 子分类、双 CDN 切换、去广告 HLS 直连播放。",
+        "path": "apps/video/jjri/jjri_local_test_v1_0_0_test_1_b10001.txt",
+        "entryType": "channel-group",
+        "channelsPath": "apps/video/jjri/channels.json",
+        "category": "video",
+        "categoryName": "视频",
+        "subCategory": "综合影院",
+        "tags": [
+          "本地",
+          "测试",
+          "视频",
+          "分类",
+          "搜索",
+          "收藏",
+          "界面"
+        ],
+        "mode": "local",
+        "updatedAt": "2026-12-26",
+        "sort": 93,
+        "featured": true,
+        "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/858fcfe342e9b3cd90637b7810f249b386665b21/apps/video/jjri/assets/logo.png"
       }
     ],
-    "updatedAt": "2026-12-26 12:22"
+    "updatedAt": "2026-12-26 12:41"
   },
   "channels": {
     "apps/aggregate/rxing/channels.json": {
@@ -2988,6 +3014,37 @@
             "九色、蝌蚪、精品和标签索引",
             "本地收藏，浏览与搜索记录默认关闭",
             "部分源仅返回短片段，手机播放待验"
+          ]
+        }
+      ]
+    },
+    "apps/video/jjri/channels.json": {
+      "schema": 4,
+      "id": "jjri",
+      "name": "久久热",
+      "versionPolicy": "tiankong-two-channel-v1",
+      "updatedAt": "2026-12-26 12:41",
+      "channels": [
+        {
+          "name": "久久热",
+          "path": "apps/video/jjri/jjri_local_test_v1_0_0_test_1_b10001.txt",
+          "mode": "local",
+          "updatedAt": "2026-12-26",
+          "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/858fcfe342e9b3cd90637b7810f249b386665b21/apps/video/jjri/assets/logo.png",
+          "desc": "久久热（jjri.cc）。日落玫瑰红 UI、13 大安全频道与 200+ 子分类、双 CDN 播放与封面线路切换、无广告卡片清洗与 HLS 直连播放。",
+          "channel": "test",
+          "label": "测试版",
+          "id": "jjri-test",
+          "version": "1.0.0-test.1",
+          "baseVersion": "1.0.0",
+          "build": 10001,
+          "displayVersion": "测试版 1.0.0-test.1",
+          "recommended": true,
+          "highlights": [
+            "日落玫瑰红品牌 UI（#E15B64），定制双环 Logo 与 12 枚本地磁盘缓存 PNG 图标，零原始 HTML 泄漏",
+            "动态解析首页 13 大安全频道与 207 个子分类（彻底屏蔽不安全分组与分类），首页精选限流防卡顿",
+            "支持双 CDN 播放与封面线路自动同步（5fgvd.oshaeo.com / hn45r4e.oshaeo.com），实测 2/2 HLS 就绪",
+            "严格过滤列表页 .tp5-module-ad 广告卡片，影片标签走站内 /search/<kw>/ 避免 /tag/ 超时"
           ]
         }
       ]
