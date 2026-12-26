@@ -1,12 +1,12 @@
 {
   "schema": 2,
-  "sourceCommit": "422e9b6c5fd1d55a9a7a97045b3ed214eca3c3d5",
+  "sourceCommit": "9af47e61347268108fec0a6ebbec92a6ee12ba52",
   "sourceMode": "public-actions",
   "revision": "202612262142",
   "updated": "2026-12-26",
-  "indexUpdatedAt": "2026-12-26 21:42",
-  "manifestSha256": "020619ed184299781309adfdb52326eda58a900043f62a5cc10793f387fd667f",
-  "channelCount": 77,
+  "indexUpdatedAt": "2026-12-26 21:55",
+  "manifestSha256": "03b6445c4b0330e8ada6a4804d94e098f44ef04168037d5c6c64b50a088558d4",
+  "channelCount": 78,
   "manifest": {
     "schema": 8,
     "revision": "202612262142",
@@ -53,6 +53,33 @@
       ]
     },
     "items": [
+      {
+        "name": "花都影视",
+        "path": "apps/video/huadu/huadu_local_v100_test1.txt",
+        "mode": "local",
+        "updatedAt": "2026-12-26",
+        "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/69e9bc3d453d6fc7db8fe1b49bfe8b6e1aba7912/apps/video/huadu/assets/logo.png",
+        "desc": "花都影视 · 18+。聚合首页、动态安全分类、分页标签库与多线 HLS 直连高清播放。",
+        "id": "huadu",
+        "version": "Test 1.0.0-test.1",
+        "entryType": "channel-group",
+        "channelsPath": "apps/video/huadu/channels.json",
+        "category": "video",
+        "categoryName": "视频",
+        "subCategory": "综合内容",
+        "tags": [
+          "本地",
+          "测试",
+          "视频",
+          "分类",
+          "标签",
+          "多画质",
+          "搜索",
+          "收藏"
+        ],
+        "sort": 107,
+        "featured": true
+      },
       {
         "name": "7MMTV",
         "path": "apps/video/7mmtv/7mmtv_local_v100_test1.txt",
@@ -3181,6 +3208,37 @@
             "分类目录与分页检索",
             "原生播放、收藏与想看",
             "可更换域名，真机播放待验"
+          ]
+        }
+      ]
+    },
+    "apps/video/huadu/channels.json": {
+      "schema": 4,
+      "id": "huadu",
+      "name": "花都影视",
+      "versionPolicy": "tiankong-two-channel-v1",
+      "updatedAt": "2026-12-26 21:55",
+      "channels": [
+        {
+          "name": "花都影视",
+          "path": "apps/video/huadu/huadu_local_v100_test1.txt",
+          "mode": "local",
+          "updatedAt": "2026-12-26",
+          "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/69e9bc3d453d6fc7db8fe1b49bfe8b6e1aba7912/apps/video/huadu/assets/logo.png",
+          "desc": "花都影视 · 18+。聚合首页、动态安全分类导航、标签库与多线路 HLS 直连高清播放。",
+          "channel": "test",
+          "label": "测试版",
+          "id": "huadu-test",
+          "version": "1.0.0-test.1",
+          "baseVersion": "1.0.0",
+          "build": 10001,
+          "displayVersion": "测试版 1.0.0-test.1",
+          "recommended": true,
+          "highlights": [
+            "参考原附件全新 Local-First 重构：桃花洋红 #DB2777 高对比浅底 UI 与 180×180 五瓣桃花播放品牌图标",
+            "动态拉取并缓存站点分类导航（24h TTL + 安全兜底树），剥离零宽字符全链路自动过滤违规红线分类与内容",
+            "聚合首页（最新更新 / 热门 TOP / 精选分类）、分组子分类与最新/最热排序、分页标签库与独立 browse 列表页",
+            "详情页提取全部 CDN 线路，一键多线 #isVideo=true# 原生 HLS 播放，并附简介、相关标签与同类推荐"
           ]
         }
       ]
