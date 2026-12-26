@@ -1913,7 +1913,34 @@
       ],
       "sort": 98,
       "featured": false
+    },
+    {
+      "id": "xiaohuangniao",
+      "name": "小黄鸟",
+      "version": "Test 1.0.0-test.1",
+      "desc": "小黄鸟（xiaohuangniao.me）。金黄暖橙推文流 UI，官方小黄鸟图标，抖推短视频、92+ 安全分类、博主主页、多清晰度 MP4/HLS 直连与高清图集。",
+      "path": "apps/video/xiaohuangniao/xiaohuangniao_local_test_v1_0_0_test_1_b10001.txt",
+      "entryType": "channel-group",
+      "channelsPath": "apps/video/xiaohuangniao/channels.json",
+      "category": "video",
+      "categoryName": "视频",
+      "subCategory": "综合影院",
+      "tags": [
+        "本地",
+        "测试",
+        "视频",
+        "推文",
+        "分类",
+        "博主",
+        "图集",
+        "界面"
+      ],
+      "mode": "local",
+      "updatedAt": "2026-12-26",
+      "sort": 99,
+      "featured": true,
+      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/936ab40bb7e1023fc124e5842bb10b3bfeac73f3/apps/video/xiaohuangniao/assets/logo.png"
     }
   ],
-  "updatedAt": "2026-12-26 16:40"
+  "updatedAt": "2026-12-26 17:10"
 }
