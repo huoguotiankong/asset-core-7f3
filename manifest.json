@@ -1863,9 +1863,9 @@
     {
       "id": "xhamster",
       "name": "xHamster",
-      "version": "Test 1.0.0-test.1",
-      "desc": "xHamster（zh.xhamster.com）。绯红珊瑚 UI，影片/创作者/片单分离收藏，封面分类、明星榜、频道、4K 超清与最高画质 HLS 直连播放。",
-      "path": "apps/video/xhamster/xhamster_local_test_v1_0_0_test_1_b10001.txt",
+      "version": "Test 1.0.0-test.2",
+      "desc": "xHamster（zh.xhamster.com）。官方笑脸仓鼠图标，withStatusCode 状态码诊断、5 镜像自动容灾（含直连 zh.xhamster19.com）与最高画质 HLS 播放。",
+      "path": "apps/video/xhamster/xhamster_local_test_v1_0_0_test_2_b10002.txt",
       "entryType": "channel-group",
       "channelsPath": "apps/video/xhamster/channels.json",
       "category": "video",
@@ -1885,7 +1885,7 @@
       "updatedAt": "2026-12-26",
       "sort": 97,
       "featured": true,
-      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/5fb09304ee59a14f885957416e9478f477026a9d/apps/video/xhamster/assets/logo.png"
+      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/da4723d9b8755a64ba2fe5f78e2c70f6eea7b0c6/apps/video/xhamster/assets/logo.png"
     },
     {
       "name": "杏仁话题榜",
@@ -1915,5 +1915,5 @@
       "featured": false
     }
   ],
-  "updatedAt": "2026-12-26 16:28"
+  "updatedAt": "2026-12-26 16:40"
 }
