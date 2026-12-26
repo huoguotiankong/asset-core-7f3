@@ -1,6 +1,6 @@
 {
   "schema": 8,
-  "revision": "202612261628",
+  "revision": "202612261709",
   "name": "天空的海阔云仓库",
   "updated": "2026-12-26",
   "taxonomy": {
@@ -1913,7 +1913,34 @@
       ],
       "sort": 98,
       "featured": false
+    },
+    {
+      "name": "柚子短剧",
+      "path": "apps/video/youzidj/youzidj_local_v100_test1.txt",
+      "mode": "local",
+      "updatedAt": "2026-12-26",
+      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/d15ba257faba30d967dbbc00b366874f8a5b37a3/apps/video/youzidj/assets/logo.png",
+      "desc": "柚子短剧 · 18+。完整集名、同工作室作品、原生短评和追更。",
+      "id": "youzidj",
+      "version": "Test 1.0.0-test.1",
+      "entryType": "channel-group",
+      "channelsPath": "apps/video/youzidj/channels.json",
+      "category": "video",
+      "categoryName": "视频",
+      "subCategory": "综合内容",
+      "tags": [
+        "本地",
+        "测试",
+        "视频",
+        "搜索",
+        "收藏",
+        "短剧",
+        "短评",
+        "柚子"
+      ],
+      "sort": 99,
+      "featured": false
     }
   ],
-  "updatedAt": "2026-12-26 16:40"
+  "updatedAt": "2026-12-26 17:09"
 }
