@@ -1,6 +1,6 @@
 {
   "schema": 8,
-  "revision": "202612261141",
+  "revision": "202612261613",
   "name": "天空的海阔云仓库",
   "updated": "2026-12-26",
   "taxonomy": {
@@ -1832,7 +1832,34 @@
       "sort": 96,
       "featured": true,
       "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/78497d0cd96561e270118d902dfa6f1db6005784/apps/video/cableav/assets/logo.png"
+    },
+    {
+      "name": "MAX成人短剧",
+      "path": "apps/video/maxduanju/maxduanju_local_v100_test1.txt",
+      "mode": "local",
+      "updatedAt": "2026-12-26",
+      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/792139931107f0826a0eb0a8ca6d487e1c6462ff/apps/video/maxduanju/assets/logo.png",
+      "desc": "MAX成人短剧 · 18+。精选、热播、连载、标签检索、原生选集和本地片单。",
+      "id": "maxduanju",
+      "version": "Test 1.0.0-test.1",
+      "entryType": "channel-group",
+      "channelsPath": "apps/video/maxduanju/channels.json",
+      "category": "video",
+      "categoryName": "视频",
+      "subCategory": "综合内容",
+      "tags": [
+        "本地",
+        "测试",
+        "视频",
+        "搜索",
+        "收藏",
+        "短剧",
+        "选集",
+        "MAX"
+      ],
+      "sort": 97,
+      "featured": false
     }
   ],
-  "updatedAt": "2026-12-26 13:58"
+  "updatedAt": "2026-12-26 16:13"
 }
