@@ -1,15 +1,15 @@
 {
   "schema": 2,
-  "sourceCommit": "ae4a2d729dbfd0466d8d48dd2b5080f3993502ee",
+  "sourceCommit": "1f9dca8e846e11a0e85a62f606c79ca6c7104885",
   "sourceMode": "public-actions",
-  "revision": "202612261613",
+  "revision": "202612261628",
   "updated": "2026-12-26",
-  "indexUpdatedAt": "2026-12-26 16:18",
-  "manifestSha256": "cb73c25077df60c6be0e439308b89ff134b1a04a63787b71fca8d2242fea8f96",
-  "channelCount": 68,
+  "indexUpdatedAt": "2026-12-26 16:28",
+  "manifestSha256": "4e6e92d8e7a784e5afcaabda1cbf48219d436ca5cf3d17ec6eb62b17d49882a8",
+  "channelCount": 69,
   "manifest": {
     "schema": 8,
-    "revision": "202612261613",
+    "revision": "202612261628",
     "name": "天空的海阔云仓库",
     "updated": "2026-12-26",
     "taxonomy": {
@@ -1895,9 +1895,36 @@
         "sort": 97,
         "featured": true,
         "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/5fb09304ee59a14f885957416e9478f477026a9d/apps/video/xhamster/assets/logo.png"
+      },
+      {
+        "name": "杏仁话题榜",
+        "path": "apps/video/xingren/xingren_local_v100_test1.txt",
+        "mode": "local",
+        "updatedAt": "2026-12-26",
+        "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/ab8ce88919efb0323fde4d516b8c689a42a1978a/apps/video/xingren/assets/logo.png",
+        "desc": "杏仁话题榜 · 18+。今日头条、热瓜榜、分组栏目、全部话题、图文详情与公开片单。",
+        "id": "xingren",
+        "version": "Test 1.0.0-test.1",
+        "entryType": "channel-group",
+        "channelsPath": "apps/video/xingren/channels.json",
+        "category": "video",
+        "categoryName": "视频",
+        "subCategory": "吃瓜资讯",
+        "tags": [
+          "本地",
+          "测试",
+          "视频",
+          "话题",
+          "搜索",
+          "图集",
+          "收藏",
+          "杏仁"
+        ],
+        "sort": 98,
+        "featured": false
       }
     ],
-    "updatedAt": "2026-12-26 16:13"
+    "updatedAt": "2026-12-26 16:28"
   },
   "channels": {
     "apps/aggregate/rxing/channels.json": {
@@ -4296,6 +4323,36 @@
             "精选、最新、追更与三类榜单",
             "按集播放、评论和选集记录",
             "可更换域名，真机播放待验"
+          ]
+        }
+      ]
+    },
+    "apps/video/xingren/channels.json": {
+      "schema": 4,
+      "id": "xingren",
+      "name": "杏仁话题榜",
+      "versionPolicy": "tiankong-two-channel-v1",
+      "updatedAt": "2026-12-26 16:28",
+      "channels": [
+        {
+          "name": "杏仁话题榜",
+          "path": "apps/video/xingren/xingren_local_v100_test1.txt",
+          "mode": "local",
+          "updatedAt": "2026-12-26",
+          "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/ab8ce88919efb0323fde4d516b8c689a42a1978a/apps/video/xingren/assets/logo.png",
+          "desc": "杏仁话题榜 · 18+。今日头条、热瓜榜、分组栏目、全部话题、图文详情与公开片单。",
+          "channel": "test",
+          "label": "测试版",
+          "id": "xingren-test",
+          "version": "1.0.0-test.1",
+          "baseVersion": "1.0.0",
+          "build": 10001,
+          "displayVersion": "测试版 1.0.0-test.1",
+          "recommended": true,
+          "highlights": [
+            "原站 22 个分类、话题计数和跳页",
+            "作者、图集、收藏和稍后看",
+            "首次可能需要原站滑块验证，真机播放待验"
           ]
         }
       ]
