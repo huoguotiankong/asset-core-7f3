@@ -1,0 +1,31 @@
+{
+  "schema": 4,
+  "id": "porncgw",
+  "name": "porn吃瓜网",
+  "versionPolicy": "tiankong-two-channel-v1",
+  "updatedAt": "2026-12-26 18:20",
+  "channels": [
+    {
+      "name": "porn吃瓜网",
+      "path": "apps/video/porncgw/porncgw_local_v100_test1.txt",
+      "mode": "local",
+      "updatedAt": "2026-12-26",
+      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/cb43ead183bb6196ddbebda464c868322fbb33e3/apps/video/porncgw/assets/logo.png",
+      "desc": "porn吃瓜网 · 18+。吃瓜爆料、短视频、长视频、AI短剧与社区帖子，内置 AES-128-CBC 加密图解密与动态 CDN 原生播放。",
+      "channel": "test",
+      "label": "测试版",
+      "id": "porncgw-test",
+      "version": "1.0.0-test.1",
+      "baseVersion": "1.0.0",
+      "build": 10001,
+      "displayVersion": "测试版 1.0.0-test.1",
+      "recommended": true,
+      "highlights": [
+        "全新开发 Local-First 小程序：绯红 #DA1C2A 主题与官方 128×128 图标，覆盖 10 大一级频道及二级子分类",
+        "REST JSON + SSR 混合架构：免登录浏览列表、视频详情、AI 短剧多集选集、相关推荐、评论、吃瓜社区图文与标签广场",
+        "内置 AES-128-CBC 加密封面/配图解密，POST 播放携带 rejectCoding 与动态 x-cdn-auth / x-cdn-app 请求头",
+        "兼容海阔 8.83：搜索与域名输入框采用 $.toString，子页完整注册，支持本地收藏/稍看/历史与网络/播放诊断"
+      ]
+    }
+  ]
+}
