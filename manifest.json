@@ -1,6 +1,6 @@
 {
   "schema": 8,
-  "revision": "202612262142",
+  "revision": "202612262211",
   "name": "天空的海阔云仓库",
   "updated": "2026-12-26",
   "taxonomy": {
@@ -46,13 +46,13 @@
   "items": [
     {
       "name": "花都影视",
-      "path": "apps/video/huadu/huadu_local_v100_test2.txt",
+      "path": "apps/video/huadu/huadu_local_v100_test3.txt",
       "mode": "local",
       "updatedAt": "2026-12-26",
       "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/a1c435cd7abeb343f1c51a62a93343da16b01cb1/apps/video/huadu/assets/logo.png",
-      "desc": "花都影视 · 18+。聚合首页、动态安全分类、分页标签库与多线 HLS 直连高清播放。",
+      "desc": "花都影视 · 18+。动态分类导航、标签库与多线路 HLS 播放。",
       "id": "huadu",
-      "version": "Test 1.0.0-test.2",
+      "version": "Test 1.0.0-test.3",
       "entryType": "channel-group",
       "channelsPath": "apps/video/huadu/channels.json",
       "category": "video",
@@ -2161,5 +2161,5 @@
       "featured": false
     }
   ],
-  "updatedAt": "2026-12-26 21:42"
+  "updatedAt": "2026-12-26 22:11"
 }

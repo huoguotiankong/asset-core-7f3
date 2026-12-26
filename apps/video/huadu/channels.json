@@ -3,27 +3,27 @@
   "id": "huadu",
   "name": "花都影视",
   "versionPolicy": "tiankong-two-channel-v1",
-  "updatedAt": "2026-12-26 22:02",
+  "updatedAt": "2026-12-26 22:11",
   "channels": [
     {
       "name": "花都影视",
-      "path": "apps/video/huadu/huadu_local_v100_test2.txt",
+      "path": "apps/video/huadu/huadu_local_v100_test3.txt",
       "mode": "local",
       "updatedAt": "2026-12-26",
       "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/a1c435cd7abeb343f1c51a62a93343da16b01cb1/apps/video/huadu/assets/logo.png",
-      "desc": "花都影视 · 18+。聚合首页、动态安全分类导航、标签库与多线路 HLS 直连高清播放。",
+      "desc": "花都影视 · 18+。动态分类导航、标签库与多线路 HLS 播放。",
       "channel": "test",
       "label": "测试版",
       "id": "huadu-test",
-      "version": "1.0.0-test.2",
+      "version": "1.0.0-test.3",
       "baseVersion": "1.0.0",
-      "build": 10002,
-      "displayVersion": "测试版 1.0.0-test.2",
+      "build": 10003,
+      "displayVersion": "测试版 1.0.0-test.3",
       "recommended": true,
       "highlights": [
-        "修复 180×180 品牌 logo.png 的 PNG Chunk CRC32 编码错误，规则仓库与本地缓存图标正常显示",
-        "升级 BUILD 10002 自动刷新本地图标缓存，并补齐完整 PNG Chunk/CRC32/IDAT 解压单测",
-        "保留聚合首页、动态安全分类导航、分页标签库与多线 HLS 原生高清播放"
+        "同步 12 个分组、165 个子分类及备用导航",
+        "放宽题材关键词限制，保留必要保护",
+        "自动更新分类缓存，详情标签完整显示"
       ]
     }
   ]
