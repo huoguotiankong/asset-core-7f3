@@ -1,11 +1,11 @@
 {
   "schema": 2,
-  "sourceCommit": "40e2e4fafe3a558d798457c497f7ef79aef9a6b7",
+  "sourceCommit": "48d872bab3576412e9202a317f8359f97956d58b",
   "sourceMode": "public-actions",
   "revision": "202612261141",
   "updated": "2026-12-26",
-  "indexUpdatedAt": "2026-12-26 14:54",
-  "manifestSha256": "3e0ce6acda2f37565da5274cef35e91cdac88ca22c67c98466fbbcb2d590964b",
+  "indexUpdatedAt": "2026-12-26 15:02",
+  "manifestSha256": "2cffa54c48e26bc2bee159f4f1bd3f0e56fca37f39bc6a0199592a8de4555789",
   "channelCount": 65,
   "manifest": {
     "schema": 8,
@@ -1791,9 +1791,9 @@
       {
         "id": "xfuliji",
         "name": "X福利姬",
-        "version": "Test 1.0.0-test.1",
-        "desc": "X福利姬（xfuliji.org）。清爽浅色 X/Twitter 图文视频信息流，热门用户、收藏夹、账号主页翻页、高清原图画廊与视频播放。",
-        "path": "apps/video/xfuliji/xfuliji_local_test_v1_0_0_test_1_b10001.txt",
+        "version": "Test 1.0.0-test.2",
+        "desc": "X福利姬（xfuliji.org）。清爽浅色 X/Twitter 图文视频信息流，默认最高画质免选分辨率播放，支持热门用户、收藏夹与高清原图画廊。",
+        "path": "apps/video/xfuliji/xfuliji_local_test_v1_0_0_test_2_b10002.txt",
         "entryType": "channel-group",
         "channelsPath": "apps/video/xfuliji/channels.json",
         "category": "video",
@@ -1813,7 +1813,7 @@
         "updatedAt": "2026-12-26",
         "sort": 95,
         "featured": true,
-        "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/2ac3742d87ef8cbe8ea5db7285d1b18527edc834/apps/video/xfuliji/assets/logo.png"
+        "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/2b3024ec01da8a50b0d978ee5e51cc323cd5cf78/apps/video/xfuliji/assets/logo.png"
       }
     ],
     "updatedAt": "2026-12-26 13:58"
@@ -4040,28 +4040,28 @@
       "id": "xfuliji",
       "name": "X福利姬",
       "versionPolicy": "tiankong-two-channel-v1",
-      "updatedAt": "2026-12-26 14:54",
+      "updatedAt": "2026-12-26 15:02",
       "channels": [
         {
           "name": "X福利姬",
-          "path": "apps/video/xfuliji/xfuliji_local_test_v1_0_0_test_1_b10001.txt",
+          "path": "apps/video/xfuliji/xfuliji_local_test_v1_0_0_test_2_b10002.txt",
           "mode": "local",
           "updatedAt": "2026-12-26",
-          "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/2ac3742d87ef8cbe8ea5db7285d1b18527edc834/apps/video/xfuliji/assets/logo.png",
-          "desc": "X福利姬（xfuliji.org）。还原原站清爽浅色 X/Twitter 图文视频信息流（#F41032 / #EFF6FF），支持热门内容、最新更新、热门用户、热门收藏夹、账号主页游标翻页、高清原图画廊与 HLS 视频直链播放。",
+          "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/2b3024ec01da8a50b0d978ee5e51cc323cd5cf78/apps/video/xfuliji/assets/logo.png",
+          "desc": "X福利姬（xfuliji.org）。还原原站清爽浅色 X/Twitter 图文视频信息流，默认自动锁定最高画质播放（免手动选分辨率且保留独立音轨），支持热门内容、最新更新、热门用户、热门收藏夹与账号主页翻页。",
           "channel": "test",
           "label": "测试版",
           "id": "xfuliji-test",
-          "version": "1.0.0-test.1",
+          "version": "1.0.0-test.2",
           "baseVersion": "1.0.0",
-          "build": 10001,
-          "displayVersion": "测试版 1.0.0-test.1",
+          "build": 10002,
+          "displayVersion": "测试版 1.0.0-test.2",
           "recommended": true,
           "highlights": [
-            "还原 XFuLiJi 浅色 X/Twitter 图文视频流 UI（绯红 #F41032 X 标识 + 12 枚磁盘缓存 PNG 图标 + 皇家蓝话题胶囊），支持信息流/双列切换",
-            "覆盖热门内容（/ 与 /list）、最新更新（/latest）、热门用户、热门收藏夹（/favorites 与合集详情）、推文详情与相关推荐、账号主页游标翻页",
-            "自动将缩略图升级为高清 name=large 原图，支持多图 pics:// 滑动大图预览与 video.twimg.com HLS 高清视频直链播放",
-            "内置严格安全过滤（自动拦截不安全关键词、推文、用户与收藏夹），支持本地收藏推文、关注账号、浏览历史与搜索历史"
+            "默认自动最高画质播放：自动解析 Twitter 主 m3u8 清单，按分辨率像素与码率锁定最高清晰度（横屏 1280x720 / 竖屏 720x960）",
+            "保留独立音轨不静音：生成仅含单条最高清晰度的本地播放清单（保留对应 audio-128000 音轨绝对地址），跳过海阔分辨率弹窗",
+            "兼容混流 HLS 与 MP4，解析失败时自动平滑回退主清单保证可播",
+            "延续原站清爽浅色 X/Twitter 图文视频流 UI、高清原图画廊、热门用户/收藏夹、游标翻页与严格安全过滤"
           ]
         }
       ]
