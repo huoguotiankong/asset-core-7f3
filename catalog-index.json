@@ -1,15 +1,15 @@
 {
   "schema": 2,
-  "sourceCommit": "cd263466e30de4863b70b3520175a12565d38018",
+  "sourceCommit": "d492a1cebe300cd49fcbb06370c5e780148f042a",
   "sourceMode": "public-actions",
-  "revision": "202612260954",
+  "revision": "202612261108",
   "updated": "2026-12-26",
-  "indexUpdatedAt": "2026-12-26 11:07",
-  "manifestSha256": "02d92e3bc20695863cdb8b0994e6f0259e5664c2a0ccaafc4b89f8412bb0a80c",
-  "channelCount": 55,
+  "indexUpdatedAt": "2026-12-26 11:08",
+  "manifestSha256": "89d88d1c5926d1ec8713fd3bda759d28fe4f9c56989fe59adf665d15708dc03a",
+  "channelCount": 56,
   "manifest": {
     "schema": 8,
-    "revision": "202612260954",
+    "revision": "202612261108",
     "name": "天空的海阔云仓库",
     "updated": "2026-12-26",
     "taxonomy": {
@@ -1551,9 +1551,34 @@
         "sort": 85,
         "featured": true,
         "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/f7d41cfcdc60fe239bc60c9d8ef697ad280b0af7/apps/video/avporn/assets/logo.png"
+      },
+      {
+        "name": "黄色仓库",
+        "path": "apps/video/hsck/hsck_local_v100_test1.txt",
+        "mode": "local",
+        "updatedAt": "2026-12-26",
+        "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/67edb4c54e5d794776cd442e1addb60084fdff12/apps/video/hsck/assets/logo.png",
+        "desc": "黄色仓库 · 18+。原生分类、搜索、想看、收藏与自定义域名。",
+        "id": "hsck",
+        "version": "Test 1.0.0-test.1",
+        "entryType": "channel-group",
+        "channelsPath": "apps/video/hsck/channels.json",
+        "category": "video",
+        "categoryName": "视频",
+        "subCategory": "综合内容",
+        "tags": [
+          "本地",
+          "测试",
+          "视频",
+          "搜索",
+          "收藏",
+          "分类"
+        ],
+        "sort": 86,
+        "featured": false
       }
     ],
-    "updatedAt": "2026-12-26 11:07"
+    "updatedAt": "2026-12-26 11:08"
   },
   "channels": {
     "apps/aggregate/rxing/channels.json": {
@@ -2408,6 +2433,36 @@
             "支持二段 P.A.C.K.E.R. 解包 /player.php?enc=... 并解码 Base64 data-config，点击直接起播高清 HLS（零弹窗选画质）",
             "内置 13 个精选频道、12 个安全分类、标签筛选、搜索历史、热门搜索、收藏/想看/历史与相邻文章跳转",
             "严格屏蔽乱伦、学生黑料、偷拍、猎奇重口与广告分类，并全量执行安全词过滤"
+          ]
+        }
+      ]
+    },
+    "apps/video/hsck/channels.json": {
+      "schema": 4,
+      "id": "hsck",
+      "name": "黄色仓库",
+      "versionPolicy": "tiankong-two-channel-v1",
+      "updatedAt": "2026-12-26 11:05",
+      "channels": [
+        {
+          "name": "黄色仓库",
+          "path": "apps/video/hsck/hsck_local_v100_test1.txt",
+          "mode": "local",
+          "updatedAt": "2026-12-26",
+          "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/67edb4c54e5d794776cd442e1addb60084fdff12/apps/video/hsck/assets/logo.png",
+          "desc": "黄色仓库 · 18+。原生分类、搜索、想看、收藏与自定义域名。",
+          "channel": "test",
+          "label": "测试版",
+          "id": "hsck-test",
+          "version": "1.0.0-test.1",
+          "baseVersion": "1.0.0",
+          "build": 10001,
+          "displayVersion": "测试版 1.0.0-test.1",
+          "recommended": true,
+          "highlights": [
+            "分类目录与分页检索",
+            "原生播放、收藏与想看",
+            "可更换域名，真机播放待验"
           ]
         }
       ]
