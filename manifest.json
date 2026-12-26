@@ -1645,7 +1645,33 @@
       ],
       "sort": 89,
       "featured": false
+    },
+    {
+      "id": "pornlulu",
+      "name": "Pornlulu",
+      "version": "Test 1.0.0-test.1",
+      "desc": "Pornlulu（pornlulu.net）。紫罗兰 UI、56 个安全分类筛选、4 档排序、最高画质 HLS 直连播放与连播跳转。",
+      "path": "apps/video/pornlulu/pornlulu_local_test_v1_0_0_test_1_b10001.txt",
+      "entryType": "channel-group",
+      "channelsPath": "apps/video/pornlulu/channels.json",
+      "category": "video",
+      "categoryName": "视频",
+      "subCategory": "综合影院",
+      "tags": [
+        "本地",
+        "测试",
+        "视频",
+        "分类",
+        "搜索",
+        "收藏",
+        "界面"
+      ],
+      "mode": "local",
+      "updatedAt": "2026-12-26",
+      "sort": 90,
+      "featured": true,
+      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/34b2b65cf3b5a95fabf3ba9b22bac08636ed56a9/apps/video/pornlulu/assets/logo.png"
     }
   ],
-  "updatedAt": "2026-12-26 11:41"
+  "updatedAt": "2026-12-26 11:52"
 }
