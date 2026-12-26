@@ -1516,7 +1516,33 @@
       "sort": 84,
       "featured": true,
       "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/e04b672c6d812aa11db9dff2ee7d1173b53515d3/apps/video/huanggua/assets/logo.png"
+    },
+    {
+      "id": "avporn",
+      "name": "AVPorn",
+      "version": "Test 1.0.0-test.1",
+      "desc": "AVPorn（aplovesoon.com）。官方 API 直连、绯红影院 UI、AES 封面与头像解密，完整还原日本/国产/短视频/短剧/女优/标签/合集与智能搜索。",
+      "path": "apps/video/avporn/avporn_local_test_v1_0_0_test_1_b10001.txt",
+      "entryType": "channel-group",
+      "channelsPath": "apps/video/avporn/channels.json",
+      "category": "video",
+      "categoryName": "视频",
+      "subCategory": "综合影院",
+      "tags": [
+        "本地",
+        "测试",
+        "视频",
+        "短剧",
+        "搜索",
+        "收藏",
+        "界面"
+      ],
+      "mode": "local",
+      "updatedAt": "2026-12-26",
+      "sort": 85,
+      "featured": true,
+      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/c0027976c0d4d2c240c53334fdb4310a02a2b294/apps/video/avporn/assets/logo.png"
     }
   ],
-  "updatedAt": "2026-12-26 10:09"
+  "updatedAt": "2026-12-26 10:36"
 }

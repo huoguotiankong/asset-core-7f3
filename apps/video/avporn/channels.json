@@ -1,0 +1,31 @@
+{
+  "schema": 4,
+  "id": "avporn",
+  "name": "AVPorn",
+  "versionPolicy": "tiankong-two-channel-v1",
+  "updatedAt": "2026-12-26 10:36",
+  "channels": [
+    {
+      "name": "AVPorn",
+      "path": "apps/video/avporn/avporn_local_test_v1_0_0_test_1_b10001.txt",
+      "mode": "local",
+      "updatedAt": "2026-12-26",
+      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/c0027976c0d4d2c240c53334fdb4310a02a2b294/apps/video/avporn/assets/logo.png",
+      "desc": "AVPorn（aplovesoon.com）。官方 REST API 直连，绯红影院主题 UI，内置 AES-128-CBC/ECB 封面与女优头像自动解密、多图床 CDN 与 4 镜像切换，完整还原日本AV、国产精选、短视频、短剧、女优库、标签排行、精品合集与智能搜索。",
+      "channel": "test",
+      "label": "测试版",
+      "id": "avporn-test",
+      "version": "1.0.0-test.1",
+      "baseVersion": "1.0.0",
+      "build": 10001,
+      "displayVersion": "测试版 1.0.0-test.1",
+      "recommended": true,
+      "highlights": [
+        "完整还原原站 12 大页面与功能：首页精选轮播/热门/最新/女优/新人/月榜/合集楼层、日本AV/国产精选分类与排序、短视频点击直播、短剧分集、女优档案与榜单、标签排行云、精品合集、智能搜索（番号精准匹配+女优卡片）",
+        "内置原生 AES-128-CBC/ECB 图片解密（零 && 安全回调），自动将 UUID 封面与女优头像切换至高速图床 CDN，实测解密为有效 JPEG",
+        "所有影片、短视频与短剧剧集均在点击时懒解析最新签名 HLS 地址，支持 4 个站点镜像与 4 个图床线路切换及一键连通诊断",
+        "严格屏蔽家庭乱伦、偷拍、AI 换脸及外链广告分类，并全链路执行安全词过滤"
+      ]
+    }
+  ]
+}
