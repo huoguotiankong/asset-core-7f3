@@ -1,8 +1,8 @@
 {
   "schema": 8,
-  "revision": "202612261105",
+  "revision": "202612261108",
   "name": "天空的海阔云仓库",
-  "updated": "2026-12-26 11:05",
+  "updated": "2026-12-26",
   "taxonomy": {
     "categories": [
       {
@@ -1520,9 +1520,9 @@
     {
       "id": "avporn",
       "name": "AVPorn",
-      "version": "Test 1.0.0-test.1",
+      "version": "Test 1.0.0-test.2",
       "desc": "AVPorn（aplovesoon.com）。官方 API 直连、绯红影院 UI、AES 封面与头像解密，完整还原日本/国产/短视频/短剧/女优/标签/合集与智能搜索。",
-      "path": "apps/video/avporn/avporn_local_test_v1_0_0_test_1_b10001.txt",
+      "path": "apps/video/avporn/avporn_local_test_v1_0_0_test_2_b10002.txt",
       "entryType": "channel-group",
       "channelsPath": "apps/video/avporn/channels.json",
       "category": "video",
@@ -1541,7 +1541,7 @@
       "updatedAt": "2026-12-26",
       "sort": 85,
       "featured": true,
-      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/c0027976c0d4d2c240c53334fdb4310a02a2b294/apps/video/avporn/assets/logo.png"
+      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/f7d41cfcdc60fe239bc60c9d8ef697ad280b0af7/apps/video/avporn/assets/logo.png"
     },
     {
       "name": "黄色仓库",
@@ -1569,5 +1569,5 @@
       "featured": false
     }
   ],
-  "updatedAt": "2026-12-26 11:05"
+  "updatedAt": "2026-12-26 11:08"
 }
