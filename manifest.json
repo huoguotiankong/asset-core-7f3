@@ -1494,9 +1494,9 @@
     {
       "id": "huanggua",
       "name": "黄瓜网",
-      "version": "Test 1.0.0-test.1",
+      "version": "Test 1.0.0-test.2",
       "desc": "黄瓜网（w4e.jcvaldfa.cc）。琥珀金主题 UI，4 镜像切换、AI 短剧多集列表、实时最高画质 HLS 直连播放与图集浏览。",
-      "path": "apps/video/huanggua/huanggua_local_test_v1_0_0_test_1_b10001.txt",
+      "path": "apps/video/huanggua/huanggua_local_test_v1_0_0_test_2_b10002.txt",
       "entryType": "channel-group",
       "channelsPath": "apps/video/huanggua/channels.json",
       "category": "video",
@@ -1515,7 +1515,7 @@
       "updatedAt": "2026-12-26",
       "sort": 84,
       "featured": true,
-      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/e04b672c6d812aa11db9dff2ee7d1173b53515d3/apps/video/huanggua/assets/logo.png"
+      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/784c2732ef80f74d4e540321c20d924570113695/apps/video/huanggua/assets/logo.png"
     },
     {
       "id": "avporn",
@@ -1544,5 +1544,5 @@
       "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/c0027976c0d4d2c240c53334fdb4310a02a2b294/apps/video/avporn/assets/logo.png"
     }
   ],
-  "updatedAt": "2026-12-26 10:36"
+  "updatedAt": "2026-12-26 10:53"
 }

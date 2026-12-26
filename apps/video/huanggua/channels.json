@@ -3,28 +3,28 @@
   "id": "huanggua",
   "name": "黄瓜网",
   "versionPolicy": "tiankong-two-channel-v1",
-  "updatedAt": "2026-12-26 10:09",
+  "updatedAt": "2026-12-26 10:53",
   "channels": [
     {
       "name": "黄瓜网",
-      "path": "apps/video/huanggua/huanggua_local_test_v1_0_0_test_1_b10001.txt",
+      "path": "apps/video/huanggua/huanggua_local_test_v1_0_0_test_2_b10002.txt",
       "mode": "local",
       "updatedAt": "2026-12-26",
-      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/e04b672c6d812aa11db9dff2ee7d1173b53515d3/apps/video/huanggua/assets/logo.png",
+      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/784c2732ef80f74d4e540321c20d924570113695/apps/video/huanggua/assets/logo.png",
       "desc": "黄瓜网（w4e.jcvaldfa.cc）。琥珀金主题 UI，内置 4 个可用镜像切换、17 个安全频道与 80+ 热门标签、AI 成人短剧多集列表、实时 HLS 最高画质直连播放与 pics:// 全屏图集浏览。",
       "channel": "test",
       "label": "测试版",
       "id": "huanggua-test",
-      "version": "1.0.0-test.1",
+      "version": "1.0.0-test.2",
       "baseVersion": "1.0.0",
-      "build": 10001,
-      "displayVersion": "测试版 1.0.0-test.1",
+      "build": 10002,
+      "displayVersion": "测试版 1.0.0-test.2",
       "recommended": true,
       "highlights": [
-        "内置 4 个实时验证可用镜像（w4e.jcvaldfa.cc / x2r.jdheuqxx.cc / a6t.k9v4p2.cc / www.hguaw.com）与自定义域名切换、一键连通诊断",
-        "支持多集 AI 成人短剧与普通文章视频直连最高画质 HLS（懒解析保证 auth_key 实时新鲜，零弹窗选画质）",
-        "支持 17 个安全分类、80+ 热门标签（适配 /tag/<标签>/<页码>/ 分页）、作者主页、关键词搜索、搜索历史与 pics:// 图集浏览",
-        "严格屏蔽校园话题与伦理禁忌分类，并在列表、详情、标签与搜索全链路执行安全词过滤"
+        "修复点击卡片/按钮报「找不到 %E9%BB%84%E7%93%9C%E7%BD%91 这个小程序」的路由跳转问题（统一改为 rule=）",
+        "修复首页/设置页顶部标题栏截断（改为全宽 icon_1_left_pic），并清除非 rich_text 控件中的原始 HTML 标签（频道胶囊/播放按钮/分栏/镜像选中态改为纯文本 + extra 配色）",
+        "修复首页搜索框、搜索页输入框与自定义域名输入框的占位符/按钮文案颠倒问题",
+        "保留 4 镜像切换、AI 短剧多集列表、实时最高画质 HLS 直连播放、pics:// 图集浏览与全链路安全过滤"
       ]
     }
   ]
