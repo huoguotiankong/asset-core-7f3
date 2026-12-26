@@ -2,7 +2,7 @@
   "schema": 8,
   "revision": "202612260954",
   "name": "天空的海阔云仓库",
-  "updated": "2026-12-26 09:54",
+  "updated": "2026-12-26",
   "taxonomy": {
     "categories": [
       {
@@ -1490,7 +1490,33 @@
       "sort": 83,
       "featured": true,
       "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/ab44b9d59dcaafd6553a009cf155885db84afa1f/apps/video/hlcgw/assets/logo.png"
+    },
+    {
+      "id": "huanggua",
+      "name": "黄瓜网",
+      "version": "Test 1.0.0-test.1",
+      "desc": "黄瓜网（w4e.jcvaldfa.cc）。琥珀金主题 UI，4 镜像切换、AI 短剧多集列表、实时最高画质 HLS 直连播放与图集浏览。",
+      "path": "apps/video/huanggua/huanggua_local_test_v1_0_0_test_1_b10001.txt",
+      "entryType": "channel-group",
+      "channelsPath": "apps/video/huanggua/channels.json",
+      "category": "video",
+      "categoryName": "视频",
+      "subCategory": "吃瓜资讯",
+      "tags": [
+        "本地",
+        "测试",
+        "视频",
+        "吃瓜",
+        "搜索",
+        "收藏",
+        "界面"
+      ],
+      "mode": "local",
+      "updatedAt": "2026-12-26",
+      "sort": 84,
+      "featured": true,
+      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/e04b672c6d812aa11db9dff2ee7d1173b53515d3/apps/video/huanggua/assets/logo.png"
     }
   ],
-  "updatedAt": "2026-12-26 09:54"
+  "updatedAt": "2026-12-26 10:09"
 }
