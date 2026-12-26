@@ -1,17 +1,17 @@
 {
   "schema": 2,
-  "sourceCommit": "65ae264a36e48e099482b837ebae026f44a5fb5e",
+  "sourceCommit": "0bce5c127abced8a98f2dd81bc902dac8d70a4a9",
   "sourceMode": "public-actions",
-  "revision": "202612252317",
-  "updated": "2026-12-25 23:17",
-  "indexUpdatedAt": "2026-12-25 23:17",
-  "manifestSha256": "5a48bfa879b7f3b727b0405cf7e944c3520aaf2b10dae641098d03245b219da5",
-  "channelCount": 52,
+  "revision": "202612260954",
+  "updated": "2026-12-26 09:54",
+  "indexUpdatedAt": "2026-12-26 09:54",
+  "manifestSha256": "45a87aab1eea96dfed0c90ecc71e59b851d494409ab757921f1432d481f1661c",
+  "channelCount": 53,
   "manifest": {
     "schema": 8,
-    "revision": "202612252317",
+    "revision": "202612260954",
     "name": "天空的海阔云仓库",
-    "updated": "2026-12-25 23:17",
+    "updated": "2026-12-26 09:54",
     "taxonomy": {
       "categories": [
         {
@@ -1473,9 +1473,35 @@
         "sort": 82,
         "featured": true,
         "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/f1a6a9649b07fc5ab26275e87878bb6bf2bfaf1b/apps/video/avbebe/assets/logo.png"
+      },
+      {
+        "id": "hlcgw",
+        "name": "黑料吃瓜网",
+        "version": "Test 1.0.0-test.1",
+        "desc": "黑料吃瓜网（hlcgw.com）。AES-128 图片自动解密、二段解包高清 HLS 直连播放，支持图文全屏图集、安全分类与搜索。",
+        "path": "apps/video/hlcgw/hlcgw_local_test_v1_0_0_test_1_b10001.txt",
+        "entryType": "channel-group",
+        "channelsPath": "apps/video/hlcgw/channels.json",
+        "category": "video",
+        "categoryName": "视频",
+        "subCategory": "吃瓜资讯",
+        "tags": [
+          "本地",
+          "测试",
+          "视频",
+          "吃瓜",
+          "搜索",
+          "收藏",
+          "界面"
+        ],
+        "mode": "local",
+        "updatedAt": "2026-12-26",
+        "sort": 83,
+        "featured": true,
+        "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/ab44b9d59dcaafd6553a009cf155885db84afa1f/apps/video/hlcgw/assets/logo.png"
       }
     ],
-    "updatedAt": "2026-12-25 23:17"
+    "updatedAt": "2026-12-26 09:54"
   },
   "channels": {
     "apps/aggregate/rxing/channels.json": {
@@ -2269,6 +2295,37 @@
             "支持 4 站镜像一键切换（hanime1.me / hanime1.com / hanimeone.me / hanime169.net），完整保留账号、漫画、评论与 Cloudflare 验证能力"
           ],
           "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/hanime1/assets/v2/logo.png"
+        }
+      ]
+    },
+    "apps/video/hlcgw/channels.json": {
+      "schema": 4,
+      "id": "hlcgw",
+      "name": "黑料吃瓜网",
+      "versionPolicy": "tiankong-two-channel-v1",
+      "updatedAt": "2026-12-26 09:54",
+      "channels": [
+        {
+          "name": "黑料吃瓜网",
+          "path": "apps/video/hlcgw/hlcgw_local_test_v1_0_0_test_1_b10001.txt",
+          "mode": "local",
+          "updatedAt": "2026-12-26",
+          "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/ab44b9d59dcaafd6553a009cf155885db84afa1f/apps/video/hlcgw/assets/logo.png",
+          "desc": "黑料吃瓜网（hlcgw.com）。绯红西瓜主题 UI，内置 AES-128-CBC 图片自动解密与二段 P.A.C.K.E.R. + Base64 data-config 高清 HLS 直连播放，支持全屏 pics:// 图集浏览、12 个安全分类与关键词搜索。",
+          "channel": "test",
+          "label": "测试版",
+          "id": "hlcgw-test",
+          "version": "1.0.0-test.1",
+          "baseVersion": "1.0.0",
+          "build": 10001,
+          "displayVersion": "测试版 1.0.0-test.1",
+          "recommended": true,
+          "highlights": [
+            "内置原生 AES-128-CBC 图片解密回调（自动跳过明文图、兼容 pics:// 全屏图集浏览），同时兼容首页 z-image-loader-url 与搜索/分类页 loadBannerDirect 封面",
+            "支持二段 P.A.C.K.E.R. 解包 /player.php?enc=... 并解码 Base64 data-config，点击直接起播高清 HLS（零弹窗选画质）",
+            "内置 13 个精选频道、12 个安全分类、标签筛选、搜索历史、热门搜索、收藏/想看/历史与相邻文章跳转",
+            "严格屏蔽乱伦、学生黑料、偷拍、猎奇重口与广告分类，并全量执行安全词过滤"
+          ]
         }
       ]
     },
