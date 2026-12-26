@@ -1,0 +1,30 @@
+{
+  "schema": 4,
+  "id": "xingren",
+  "name": "杏仁话题榜",
+  "versionPolicy": "tiankong-two-channel-v1",
+  "updatedAt": "2026-12-26 16:28",
+  "channels": [
+    {
+      "name": "杏仁话题榜",
+      "path": "apps/video/xingren/xingren_local_v100_test1.txt",
+      "mode": "local",
+      "updatedAt": "2026-12-26",
+      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/ab8ce88919efb0323fde4d516b8c689a42a1978a/apps/video/xingren/assets/logo.png",
+      "desc": "杏仁话题榜 · 18+。今日头条、热瓜榜、分组栏目、全部话题、图文详情与公开片单。",
+      "channel": "test",
+      "label": "测试版",
+      "id": "xingren-test",
+      "version": "1.0.0-test.1",
+      "baseVersion": "1.0.0",
+      "build": 10001,
+      "displayVersion": "测试版 1.0.0-test.1",
+      "recommended": true,
+      "highlights": [
+        "原站 22 个分类、话题计数和跳页",
+        "作者、图集、收藏和稍后看",
+        "首次可能需要原站滑块验证，真机播放待验"
+      ]
+    }
+  ]
+}

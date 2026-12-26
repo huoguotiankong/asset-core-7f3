@@ -1,6 +1,6 @@
 {
   "schema": 8,
-  "revision": "202612261613",
+  "revision": "202612261628",
   "name": "天空的海阔云仓库",
   "updated": "2026-12-26",
   "taxonomy": {
@@ -1886,7 +1886,34 @@
       "sort": 97,
       "featured": true,
       "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/5fb09304ee59a14f885957416e9478f477026a9d/apps/video/xhamster/assets/logo.png"
+    },
+    {
+      "name": "杏仁话题榜",
+      "path": "apps/video/xingren/xingren_local_v100_test1.txt",
+      "mode": "local",
+      "updatedAt": "2026-12-26",
+      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/ab8ce88919efb0323fde4d516b8c689a42a1978a/apps/video/xingren/assets/logo.png",
+      "desc": "杏仁话题榜 · 18+。今日头条、热瓜榜、分组栏目、全部话题、图文详情与公开片单。",
+      "id": "xingren",
+      "version": "Test 1.0.0-test.1",
+      "entryType": "channel-group",
+      "channelsPath": "apps/video/xingren/channels.json",
+      "category": "video",
+      "categoryName": "视频",
+      "subCategory": "吃瓜资讯",
+      "tags": [
+        "本地",
+        "测试",
+        "视频",
+        "话题",
+        "搜索",
+        "图集",
+        "收藏",
+        "杏仁"
+      ],
+      "sort": 98,
+      "featured": false
     }
   ],
-  "updatedAt": "2026-12-26 16:13"
+  "updatedAt": "2026-12-26 16:28"
 }
