@@ -513,9 +513,9 @@
     {
       "id": "tangtoutiao",
       "name": "汤头条",
-      "version": "Stable 0.2.0",
-      "desc": "Test20 补齐排行榜、创作者、小说、有声、社区与漫画阅读链，保留已验证的封面与免费长视频/试看链。",
-      "path": "apps/video/tangtoutiao/tangtoutiao_local_v020_b10202.txt",
+      "version": "Stable 1.0.0",
+      "desc": "汤头条 1.0.0 · 基于附件核心重构，全新毛玻璃轮播与 5 枚本地 PNG 图标，补全视频/小视频/排行/创作者/美图/漫画/小说/有声/社区，保留旧版收藏与历史。",
+      "path": "apps/video/tangtoutiao/tangtoutiao_local_v100_b10300.txt",
       "entryType": "channel-group",
       "channelsPath": "apps/video/tangtoutiao/channels.json",
       "category": "video",
@@ -537,7 +537,7 @@
         "界面"
       ],
       "mode": "local",
-      "updatedAt": "2026-12-26",
+      "updatedAt": "2026-12-27",
       "sort": 45,
       "featured": true,
       "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/tangtoutiao/assets/icon.svg"

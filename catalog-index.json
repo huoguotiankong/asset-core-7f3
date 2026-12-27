@@ -5,7 +5,7 @@
   "revision": "20261227002500",
   "updated": "2026-12-27",
   "indexUpdatedAt": "2026-12-27",
-  "manifestSha256": "591175a658e0b24fa5d52319dd939dd70a2bd4f908b1aa6668b0631babb2545c",
+  "manifestSha256": "9064843a2055ad8825f86ea071c4be8ec406b3ec2ade8d44be5f2c8a357e45b9",
   "channelCount": 79,
   "manifest": {
     "schema": 8,
@@ -522,9 +522,9 @@
       {
         "id": "tangtoutiao",
         "name": "汤头条",
-        "version": "Stable 0.2.0",
-        "desc": "Test20 补齐排行榜、创作者、小说、有声、社区与漫画阅读链，保留已验证的封面与免费长视频/试看链。",
-        "path": "apps/video/tangtoutiao/tangtoutiao_local_v020_b10202.txt",
+        "version": "Stable 1.0.0",
+        "desc": "汤头条 1.0.0 · 基于附件核心重构，全新毛玻璃轮播与 5 枚本地 PNG 图标，补全视频/小视频/排行/创作者/美图/漫画/小说/有声/社区，保留旧版收藏与历史。",
+        "path": "apps/video/tangtoutiao/tangtoutiao_local_v100_b10300.txt",
         "entryType": "channel-group",
         "channelsPath": "apps/video/tangtoutiao/channels.json",
         "category": "video",
@@ -546,7 +546,7 @@
           "界面"
         ],
         "mode": "local",
-        "updatedAt": "2026-12-26",
+        "updatedAt": "2026-12-27",
         "sort": 45,
         "featured": true,
         "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/tangtoutiao/assets/icon.svg"
@@ -5471,27 +5471,27 @@
       "id": "tangtoutiao",
       "name": "汤头条",
       "versionPolicy": "tiankong-two-channel-v1",
-      "updatedAt": "2026-12-26",
+      "updatedAt": "2026-12-27",
       "channels": [
         {
           "channel": "stable",
           "label": "正式版",
           "id": "tangtoutiao",
           "name": "汤头条",
-          "version": "0.2.0",
-          "build": 10202,
-          "displayVersion": "正式版 0.2.0",
-          "path": "apps/video/tangtoutiao/tangtoutiao_local_v020_b10202.txt",
+          "version": "1.0.0",
+          "build": 10300,
+          "displayVersion": "正式版 1.0.0 · 附件核心重构/精美UI/全分类",
+          "path": "apps/video/tangtoutiao/tangtoutiao_local_v100_b10300.txt",
           "mode": "local",
-          "updatedAt": "2026-12-26",
+          "updatedAt": "2026-12-27",
           "recommended": true,
           "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/tangtoutiao/assets/icon.svg",
-          "desc": "Tiankong 本地优先迁移测试版：程序代码打包至 hiker://files/tiankong/汤头条/main.js，日常启动不依赖 GitHub，与正式版同名可直接覆盖升级或回退。",
+          "desc": "汤头条 1.0.0 正式版：基于附件 PWA 协议核心（AES-256-CFB、AES-128-CBC 封面解密、免费 240P/付费试看判别与加密 M3U8 本地解码）重构，全新绯红暗夜毛玻璃轮播与 5 枚本地 PNG 图标，补全动态频道/小视频/排行榜/创作者/美图/漫画/小说/有声/社区，标签不带 # 并完整保留 ttt_favs / ttt_history 数据。",
           "highlights": [
-            "本地优先零 GitHub 启动",
-            "独立目录 hiker://files/tiankong/汤头条/",
-            "与正式版同名可互相覆盖升级/回退",
-            "保留既有用户数据与设置"
+            "保留附件核心：AES-256-CFB 协议、AES-128-CBC 封面解密、加密 M3U8 本地解码与免费/付费线路判别",
+            "全新绯红琥珀暗夜毛玻璃叠放轮播、详情毛玻璃海报与 5 枚 96×96 本地 PNG 图标",
+            "补全全部频道与专区：动态视频分类、小视频标签、排行榜、创作者、美图、漫画、小说、有声、社区与合集",
+            "标签与分类一律不带 # 前缀，完整保留旧版 ttt_favs / ttt_history 并新增稍后看与关注创作者"
           ],
           "promotedFrom": "0.2.0-test.1"
         },
