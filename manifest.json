@@ -1349,9 +1349,9 @@
     {
       "id": "sehuatang",
       "name": "色花堂",
-      "version": "Stable 1.0.0",
-      "desc": "色花堂 1.0.0-test.3（Build 2026122303）：优化首页 UI（单行 5 图标、搜索框与滑动标签修正、首屏直显 7 大分区与子版块网格）。",
-      "path": "apps/aggregate/sehuatang/sehuatang_local_v100_b2026122304.txt",
+      "version": "Stable 1.0.1",
+      "desc": "色花堂 1.0.1（Build 2026122701）：修复 JavDB 等外部小程序调用搜索，加固 30 天登录 Cookie 持久化（隔离 _safe、保护 _auth、滚动 Set-Cookie 与保活校验）。",
+      "path": "apps/aggregate/sehuatang/sehuatang_local_v101_b2026122701.txt",
       "entryType": "channel-group",
       "channelsPath": "apps/aggregate/sehuatang/channels.json",
       "category": "aggregate",
@@ -1366,7 +1366,7 @@
         "界面"
       ],
       "mode": "local",
-      "updatedAt": "2026-12-26",
+      "updatedAt": "2026-12-27",
       "sort": 60,
       "featured": true,
       "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/aggregate/sehuatang/assets/v1/logo.png"
