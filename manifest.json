@@ -46,13 +46,13 @@
   "items": [
     {
       "name": "XNXX",
-      "path": "apps/video/xnxx/xnxx_local_test_v100_t2_b10002.txt",
+      "path": "apps/video/xnxx/xnxx_local_test_v100_t3_b10003.txt",
       "mode": "local",
       "updatedAt": "2026-12-27",
       "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/xnxx/assets/logo.png",
-      "desc": "XNXX · 18+。首页与标签页默认横版封面分类墙（movie_2），HLS 默认最高画质，多语言 VTT 字幕默认中文。",
+      "desc": "XNXX · 18+。修复 HLS 高画质播放失败（本地 .m3u8 清单 + 无分号 UA），首页与标签页默认横版封面分类墙，字幕默认中文。",
       "id": "xnxx",
-      "version": "Test 1.0.0-test.2",
+      "version": "Test 1.0.0-test.3",
       "entryType": "channel-group",
       "channelsPath": "apps/video/xnxx/channels.json",
       "category": "video",

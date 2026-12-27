@@ -5,7 +5,7 @@
   "revision": "20261227002500",
   "updated": "2026-12-27",
   "indexUpdatedAt": "2026-12-27",
-  "manifestSha256": "7628587a9acd4cefdac417faf79032d8daba1c6e721540e209151e5821888ffa",
+  "manifestSha256": "62a171caf16a809ac436c3fa386abe33451c7849d039373ce32caadfc39d7e06",
   "channelCount": 79,
   "manifest": {
     "schema": 8,
@@ -55,13 +55,13 @@
     "items": [
       {
         "name": "XNXX",
-        "path": "apps/video/xnxx/xnxx_local_test_v100_t2_b10002.txt",
+        "path": "apps/video/xnxx/xnxx_local_test_v100_t3_b10003.txt",
         "mode": "local",
         "updatedAt": "2026-12-27",
         "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/xnxx/assets/logo.png",
-        "desc": "XNXX · 18+。首页与标签页默认横版封面分类墙（movie_2），HLS 默认最高画质，多语言 VTT 字幕默认中文。",
+        "desc": "XNXX · 18+。修复 HLS 高画质播放失败（本地 .m3u8 清单 + 无分号 UA），首页与标签页默认横版封面分类墙，字幕默认中文。",
         "id": "xnxx",
-        "version": "Test 1.0.0-test.2",
+        "version": "Test 1.0.0-test.3",
         "entryType": "channel-group",
         "channelsPath": "apps/video/xnxx/channels.json",
         "category": "video",
@@ -6163,19 +6163,19 @@
           "label": "测试版",
           "id": "xnxx-test",
           "name": "XNXX",
-          "version": "1.0.0-test.2",
-          "build": 10002,
-          "displayVersion": "测试版 1.0.0-test.2 · 封面分类墙 & 最高画质中字",
-          "path": "apps/video/xnxx/xnxx_local_test_v100_t2_b10002.txt",
+          "version": "1.0.0-test.3",
+          "build": 10003,
+          "displayVersion": "测试版 1.0.0-test.3 · 封面分类墙 & 本地清单高画质中字",
+          "path": "apps/video/xnxx/xnxx_local_test_v100_t3_b10003.txt",
           "mode": "local",
           "updatedAt": "2026-12-27",
           "recommended": true,
           "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/xnxx/assets/logo.png",
-          "desc": "XNXX 本地优先版。首页与标签分类页默认展示原站标志性横版封面分类墙（movie_2，支持全部/精选分类/热门主题筛选），保留今日精选、最佳影片、点击排行、A-Z 标签库与演员频道，HLS 默认最高清晰度，多语言 VTT 字幕默认中文并清洗 <v> 标签。",
+          "desc": "XNXX 本地优先版。修复 HLS 高画质线路播放失败问题：自动拉取子清单并绝对化 .ts 分片写入本地 .m3u8（保留 gcore 所需的 ==, 签名字符，绕过远端 M3U8 代理拦截），播放请求头改用无分号 PLAY_UA；保留默认横版封面分类墙与中文 VTT 字幕。",
           "highlights": [
-            "首页与标签分类页默认直达横版封面分类墙（157 项：全部/精选分类/热门主题），还原原站视觉排版",
-            "分类跳转保留原始 slug（如 familial_relations）与 ?top 语义，筛选翻页不断链",
-            "清晰度默认最高（自动展开 HLS 主列表按分辨率/码率降序，支持手动切换）",
+            "修复 1080P/720P/480P HLS 线路播放失败：物化本地 .m3u8 并保留字面 ==, 签名，附带直连兜底线路",
+            "播放请求头改用无分号 PLAY_UA 并去除冗余 Referer/Origin，避免海阔播放器头解析异常",
+            "首页与标签分类页默认直达横版封面分类墙（157 项：全部/精选分类/热门主题）",
             "字幕默认中文（自动读取官方 setSubtitles 多语言 VTT 并去除 <v> 标记，支持切换与关闭）"
           ]
         }
