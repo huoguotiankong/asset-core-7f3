@@ -10,19 +10,19 @@
       "label": "正式版",
       "id": "tangxin",
       "name": "糖心",
-      "version": "2.0.2",
-      "build": 20003,
-      "displayVersion": "正式版 2.0.2 · 去除标签#前缀",
-      "path": "apps/video/tangxin/tangxin_local_v202_b20003.txt",
+      "version": "2.0.3",
+      "build": 20004,
+      "displayVersion": "正式版 2.0.3 · 修复标题HTML乱码",
+      "path": "apps/video/tangxin/tangxin_local_v203_b20004.txt",
       "mode": "local",
       "updatedAt": "2026-12-27",
       "recommended": true,
       "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/txvlog/assets/v1/logo.png",
-      "desc": "糖心 2.0.2 正式版：去除详情与标签中的 # 前缀（并自动剥离上游自带的前导 #），保留 v38 核心、广告过滤、短剧多集、写真/社区、毛玻璃轮播与 tx34.* 片库收藏。",
+      "desc": "糖心 2.0.3 正式版：同步修复 text_1 纯文本分组标题打印 <font>/<b> 源码问题，按钮改用柔和半透明高亮底，保留 v38 核心、广告过滤、无 # 标签与 tx34.* 片库收藏。",
       "highlights": [
-        "去除标签展示前的 # 前缀，并自动剥离上游自带的前导 #",
-        "保留 v38 核心（Box Token、7 域名容灾、纯 JS gzip 兜底、短剧多集 playEp）",
-        "彻底过滤小方块与广告推广块，保留毛玻璃轮播与 tx34.* 片库收藏"
+        "修复 text_1 分组标题原样打印 <font>/<b> 源码问题，统一纯文本 ▍ 标题",
+        "高亮按钮改为柔和半透明底色，兼容浅色与深色模式",
+        "保留 v38 核心、广告过滤、短剧多集、无 # 标签与 tx34.* 片库收藏"
       ],
       "promotedFrom": "1.0.0"
     },
