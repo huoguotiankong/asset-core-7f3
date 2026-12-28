@@ -7,23 +7,23 @@
   "channels": [
     {
       "name": "夜社",
-      "path": "apps/video/yeshe/yeshe_local_v100_test1.txt",
+      "path": "apps/video/yeshe/yeshe_local_v100_test2.txt",
       "mode": "local",
       "updatedAt": "2026-12-28",
       "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/b77a6d2b4f7bb4f877c44b88b7a201b2c02dafa9/apps/video/yeshe/assets/logo.png",
-      "desc": "夜社 · 18+。分类筛选、搜索、视频选集、有声播放、漫画写真与小说阅读，支持本地收藏和无痕模式。",
+      "desc": "夜社 · 18+。有声调用海阔音频播放器，漫画写真直接全屏看图，首页可更换网址或恢复默认。",
       "channel": "test",
       "label": "测试版",
       "id": "yeshe-test",
-      "version": "1.0.0-test.1",
+      "version": "1.0.0-test.2",
       "baseVersion": "1.0.0",
-      "build": 10001,
-      "displayVersion": "测试版 1.0.0-test.1",
+      "build": 10002,
+      "displayVersion": "测试版 1.0.0-test.2",
       "recommended": false,
       "highlights": [
-        "原站图标、频道热榜与双列或列表布局",
-        "选集播放、图文阅读与章节续读",
-        "首次发布，无需迁移。真机效果待验收。"
+        "音频与视频分开播放",
+        "漫画、写真直接打开全屏图集，返回详情选章",
+        "支持更换网址和端口，保留收藏及历史"
       ]
     }
   ]
