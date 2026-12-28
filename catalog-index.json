@@ -1,17 +1,17 @@
 {
   "schema": 2,
-  "sourceCommit": "",
-  "sourceMode": "worktree",
-  "revision": "20261227002500",
-  "updated": "2026-12-27",
-  "indexUpdatedAt": "2026-12-27",
-  "manifestSha256": "adc0b0b27bd685939fb0b8697023ac9bd298a9afef41a9d1fe3795c713e81809",
-  "channelCount": 79,
+  "sourceCommit": "787edf9418bd6503aaf0c97ba814d8e06298fb65",
+  "sourceMode": "public-actions",
+  "revision": "20261228210500",
+  "updated": "2026-12-28",
+  "indexUpdatedAt": "2026-12-28 21:05",
+  "manifestSha256": "8f06fe0cac63f50cdf8d7ad7a3b8211a5ebf21e83864ea147eec38e8f0a1e8b2",
+  "channelCount": 80,
   "manifest": {
     "schema": 8,
-    "revision": "20261227002500",
+    "revision": "20261228210500",
     "name": "天空的海阔云仓库",
-    "updated": "2026-12-27",
+    "updated": "2026-12-28",
     "taxonomy": {
       "categories": [
         {
@@ -2175,9 +2175,36 @@
         ],
         "sort": 100,
         "featured": false
+      },
+      {
+        "name": "夜社",
+        "path": "apps/video/yeshe/yeshe_local_v100_test1.txt",
+        "mode": "local",
+        "updatedAt": "2026-12-28",
+        "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/b77a6d2b4f7bb4f877c44b88b7a201b2c02dafa9/apps/video/yeshe/assets/logo.png",
+        "desc": "夜社 · 18+。分类筛选、搜索、视频选集、有声播放、漫画写真与小说阅读，支持本地收藏和无痕模式。",
+        "id": "yeshe",
+        "version": "Test 1.0.0-test.1",
+        "entryType": "channel-group",
+        "channelsPath": "apps/video/yeshe/channels.json",
+        "category": "video",
+        "categoryName": "视频",
+        "subCategory": "综合内容",
+        "tags": [
+          "本地",
+          "测试",
+          "视频",
+          "漫画",
+          "小说",
+          "有声",
+          "收藏",
+          "搜索"
+        ],
+        "sort": 101,
+        "featured": false
       }
     ],
-    "updatedAt": "2026-12-26 23:35"
+    "updatedAt": "2026-12-28 21:05"
   },
   "channels": {
     "apps/aggregate/rxing/channels.json": {
@@ -6231,6 +6258,36 @@
             "修复详情与二级页 UI：去除裸 <b>/<font> 标签、解码 org&iacute;a 等拉丁实体、归一化 1074P→1080P、创作者改用 icon_small_4"
           ],
           "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/xvideos/assets/v1/logo.png"
+        }
+      ]
+    },
+    "apps/video/yeshe/channels.json": {
+      "schema": 4,
+      "id": "yeshe",
+      "name": "夜社",
+      "versionPolicy": "tiankong-two-channel-v1",
+      "updatedAt": "2026-12-28",
+      "channels": [
+        {
+          "name": "夜社",
+          "path": "apps/video/yeshe/yeshe_local_v100_test1.txt",
+          "mode": "local",
+          "updatedAt": "2026-12-28",
+          "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/b77a6d2b4f7bb4f877c44b88b7a201b2c02dafa9/apps/video/yeshe/assets/logo.png",
+          "desc": "夜社 · 18+。分类筛选、搜索、视频选集、有声播放、漫画写真与小说阅读，支持本地收藏和无痕模式。",
+          "channel": "test",
+          "label": "测试版",
+          "id": "yeshe-test",
+          "version": "1.0.0-test.1",
+          "baseVersion": "1.0.0",
+          "build": 10001,
+          "displayVersion": "测试版 1.0.0-test.1",
+          "recommended": false,
+          "highlights": [
+            "原站图标、频道热榜与双列或列表布局",
+            "选集播放、图文阅读与章节续读",
+            "首次发布，无需迁移。真机效果待验收。"
+          ]
         }
       ]
     },
