@@ -633,9 +633,9 @@
     {
       "id": "javdb-v3",
       "name": "JavDB v3",
-      "version": "Stable 4.1.4",
-      "desc": "JavDB v3 正式版 4.1.4：升级最新官方镜像池（javdb586/585/584/580/javdb.com），自动迁移失效旧域名缓存，新增手动自定义域名入口。",
-      "path": "apps/video/javdb/javdb_v3_local_v414_b2026123001.txt",
+      "version": "Stable 4.1.5",
+      "desc": "JavDB v3 正式版 4.1.5：补全动漫/热播/可播放/LTX破解/FC2榜/FANZA成人奖/系列与片商子分类及热门番号，修复 HTTP 401 登录引导。",
+      "path": "apps/video/javdb/javdb_v3_local_v415_b2026123002.txt",
       "entryType": "channel-group",
       "channelsPath": "apps/video/javdb/channels.json",
       "category": "video",
