@@ -633,9 +633,9 @@
     {
       "id": "javdb-v3",
       "name": "JavDB v3",
-      "version": "Stable 4.1.3",
-      "desc": "正式版 4.0.0 保持不变。测试版 4.1.0-test.7 使用网页数据和海阔原生短评列表，支持原页重试，保留登录状态和本地数据。",
-      "path": "apps/video/javdb/javdb_v3_local_v413_b2026122603.txt",
+      "version": "Stable 4.1.4",
+      "desc": "JavDB v3 正式版 4.1.4：升级最新官方镜像池（javdb586/585/584/580/javdb.com），自动迁移失效旧域名缓存，新增手动自定义域名入口。",
+      "path": "apps/video/javdb/javdb_v3_local_v414_b2026123001.txt",
       "entryType": "channel-group",
       "channelsPath": "apps/video/javdb/channels.json",
       "category": "video",
@@ -655,7 +655,7 @@
         "界面"
       ],
       "mode": "local",
-      "updatedAt": "2026-12-27",
+      "updatedAt": "2026-12-30",
       "sort": 60,
       "featured": true,
       "icon": "https://javdb.com/favicon.ico",
