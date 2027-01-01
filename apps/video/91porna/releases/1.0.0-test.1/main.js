@@ -1,6 +1,6 @@
 /* 91porna · 1.0.0-test.1 · 海阔视界 ES5 */
 (function(){
-  var BUILD=10001,ns='porna91.',empty='hiker://empty',fallback='https://91porna.com';
+  var BUILD=2027010101,ns='porna91.',empty='hiker://empty',fallback='https://91porna.com';
   var base=fallback;
   function origin(raw){
     var v=String(raw||'').trim();
@@ -100,6 +100,19 @@
       })});
   }
   function saved(k){
+    if(k==='fav'&&getItem(ns+k,'')===''){
+      try{
+        var old=JSON.parse(getItem('p91_collection_favorites_v2','{}')),list=[],seen={};
+        Object.keys(old).forEach(function(key){
+          var x=old[key]||{},p=String(x.url||key).replace(/^https?:\/\/[^/]+/i,'').split(/[?#]/)[0].replace(/\/$/,'');
+          if(valid(p)&&type(p)==='set'&&!seen[p]){
+            seen[p]=1;
+            list.push({path:p,title:clean(x.title)||'精选合集',desc:x.count?clean(x.count)+' 部':'精选合集'});
+          }
+        });
+        if(list.length)setItem(ns+k,JSON.stringify(list));
+      }catch(ignore){}
+    }
     try{var a=JSON.parse(getItem(ns+k,'[]'));if(Array.isArray(a))return a.filter(function(x){return x&&valid(x.path);});}catch(e){}
     return [];
   }
