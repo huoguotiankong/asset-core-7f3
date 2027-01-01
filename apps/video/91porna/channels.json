@@ -7,23 +7,23 @@
   "channels": [
     {
       "name": "91porna",
-      "path": "apps/video/91porna/91porna_local_v100_test1.txt",
+      "path": "apps/video/91porna/91porna_local_v100_test2.txt",
       "mode": "local",
       "updatedAt": "2027-01-01",
       "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/84fdc2ca9bb0a76df514d3e35a9f853e96543977/apps/video/91porna/assets/logo.png",
-      "desc": "91porna · 18+。短视频点按直播、长按收藏。其他频道支持影片详情、短剧选集、合集片单、图文与小说阅读。",
+      "desc": "91porna · 18+。修复列表、详情、合集和图文图片，新增稍后看、作者作品、备用播放，短视频保持直播。",
       "channel": "test",
       "label": "测试版",
       "id": "91porna-test",
-      "version": "1.0.0-test.1",
+      "version": "1.0.0-test.2",
       "baseVersion": "1.0.0",
-      "build": 2027010101,
-      "displayVersion": "测试版 1.0.0-test.1",
+      "build": 2027010102,
+      "displayVersion": "测试版 1.0.0-test.2",
       "recommended": false,
       "highlights": [
-        "短视频一键播放，收藏与历史保持直播",
-        "分频道详情、搜索、榜单和分页",
-        "支持更换网址和无痕浏览，兼容旧版合集收藏，真机待验收"
+        "原站封面组件与本地图片缓存",
+        "详情精简重复信息，图文播放前移，过滤推广与无效标题",
+        "收藏内查看稍后看，保留旧数据，真机待验收"
       ]
     }
   ]
