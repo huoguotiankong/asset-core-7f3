@@ -1,17 +1,17 @@
 {
   "schema": 2,
-  "sourceCommit": "",
-  "sourceMode": "worktree",
-  "revision": "20261228211700",
-  "updated": "2026-12-28",
-  "indexUpdatedAt": "2026-12-30",
-  "manifestSha256": "22f634a014df2bd83a8b009e34e97419451f1aab4f709ac8ac68847bcc81ab89",
-  "channelCount": 80,
+  "sourceCommit": "be497e2b0350401b5cf06cfdd9f0d92867d068b7",
+  "sourceMode": "public-actions",
+  "revision": "20270101081300",
+  "updated": "2027-01-01",
+  "indexUpdatedAt": "2027-01-01 08:13",
+  "manifestSha256": "757482fe419d341b9f543c3b4af30b504ebcb7ee22272eee678d95eb2742b2c4",
+  "channelCount": 81,
   "manifest": {
     "schema": 8,
-    "revision": "20261228211700",
+    "revision": "20270101081300",
     "name": "天空的海阔云仓库",
-    "updated": "2026-12-28",
+    "updated": "2027-01-01",
     "taxonomy": {
       "categories": [
         {
@@ -2202,9 +2202,35 @@
         ],
         "sort": 101,
         "featured": false
+      },
+      {
+        "name": "91porna",
+        "path": "apps/video/91porna/91porna_local_v100_test1.txt",
+        "mode": "local",
+        "updatedAt": "2027-01-01",
+        "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/84fdc2ca9bb0a76df514d3e35a9f853e96543977/apps/video/91porna/assets/logo.png",
+        "desc": "91porna · 18+。短视频点按直播、长按收藏。其他频道支持影片详情、短剧选集、合集片单、图文与小说阅读。",
+        "id": "91porna",
+        "version": "Test 1.0.0-test.1",
+        "entryType": "channel-group",
+        "channelsPath": "apps/video/91porna/channels.json",
+        "category": "video",
+        "categoryName": "视频",
+        "subCategory": "综合内容",
+        "tags": [
+          "本地",
+          "测试",
+          "视频",
+          "短视频",
+          "收藏",
+          "搜索",
+          "小说"
+        ],
+        "sort": 102,
+        "featured": false
       }
     ],
-    "updatedAt": "2026-12-28 21:17"
+    "updatedAt": "2027-01-01 08:13"
   },
   "channels": {
     "apps/aggregate/rxing/channels.json": {
@@ -2862,6 +2888,36 @@
             "27 大分类 + 岛国AV + 短视频 + 吃瓜 + 小说 + 全站搜索"
           ],
           "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/91hub/assets/v1/logo.png"
+        }
+      ]
+    },
+    "apps/video/91porna/channels.json": {
+      "schema": 4,
+      "id": "91porna",
+      "name": "91porna",
+      "versionPolicy": "tiankong-two-channel-v1",
+      "updatedAt": "2027-01-01",
+      "channels": [
+        {
+          "name": "91porna",
+          "path": "apps/video/91porna/91porna_local_v100_test1.txt",
+          "mode": "local",
+          "updatedAt": "2027-01-01",
+          "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/84fdc2ca9bb0a76df514d3e35a9f853e96543977/apps/video/91porna/assets/logo.png",
+          "desc": "91porna · 18+。短视频点按直播、长按收藏。其他频道支持影片详情、短剧选集、合集片单、图文与小说阅读。",
+          "channel": "test",
+          "label": "测试版",
+          "id": "91porna-test",
+          "version": "1.0.0-test.1",
+          "baseVersion": "1.0.0",
+          "build": 2027010101,
+          "displayVersion": "测试版 1.0.0-test.1",
+          "recommended": false,
+          "highlights": [
+            "短视频一键播放，收藏与历史保持直播",
+            "分频道详情、搜索、榜单和分页",
+            "支持更换网址和无痕浏览，兼容旧版合集收藏，真机待验收"
+          ]
         }
       ]
     },
