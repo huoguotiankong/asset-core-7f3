@@ -2,30 +2,28 @@
   "schema": 4,
   "id": "91porna",
   "name": "91porna",
-  "versionPolicy": "test-first-v1",
-  "updatedAt": "2026-09-26 23:55",
+  "versionPolicy": "tiankong-two-channel-v1",
+  "updatedAt": "2027-01-01",
   "channels": [
     {
+      "name": "91porna",
+      "path": "apps/video/91porna/91porna_local_v100_test1.txt",
+      "mode": "local",
+      "updatedAt": "2027-01-01",
+      "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/84fdc2ca9bb0a76df514d3e35a9f853e96543977/apps/video/91porna/assets/logo.png",
+      "desc": "91porna · 18+。短视频点按直播、长按收藏。其他频道支持影片详情、短剧选集、合集片单、图文与小说阅读。",
       "channel": "test",
       "label": "测试版",
       "id": "91porna-test",
-      "name": "91porna",
-      "version": "0.1.0-test.3",
-      "targetVersion": "0.1.0",
-      "build": 10103,
-      "displayVersion": "Test 0.1.0-test.3 · Build 10103",
-      "path": "apps/video/91porna/91porna_remote_test_v3_b10103.txt",
-      "mode": "remote-direct-loader",
-      "updatedAt": "2026-09-26",
-      "recommended": true,
-      "desc": "实机 UI/封面第二轮修复：双列视频、首页页内 Tab、封面并发补全缓存。",
+      "version": "1.0.0-test.1",
+      "baseVersion": "1.0.0",
+      "build": 2027010101,
+      "displayVersion": "测试版 1.0.0-test.1",
+      "recommended": false,
       "highlights": [
-        "视频首页、分类、搜索统一使用 movie_2 一行两列卡片",
-        "正在播放/当前最热/最近更新/91原创/本月最热改为首页页内刷新，不再产生导航栈",
-        "当前最热使用源站 now_hot，最近更新使用 new_update",
-        "封面解析覆盖任意 data-*、srcset、background-image 与 JSON 图片字段",
-        "列表图片不足时最多 16 路并发读取详情页 og:image/图片字段并缓存 3 天",
-        "图片携带 User-Agent/Referer headers；未解析到封面时使用应用 Logo 占位，避免灰块"
+        "短视频一键播放，收藏与历史保持直播",
+        "分频道详情、搜索、榜单和分页",
+        "支持更换网址和无痕浏览，兼容旧版合集收藏，真机待验收"
       ]
     }
   ]
