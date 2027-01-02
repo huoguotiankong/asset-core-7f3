@@ -1,11 +1,11 @@
 {
   "schema": 2,
-  "sourceCommit": "25c59ba12c63cccab76573456dfadb5ecdc3adcf",
-  "sourceMode": "public-actions",
+  "sourceCommit": "",
+  "sourceMode": "worktree",
   "revision": "20270101083300",
   "updated": "2027-01-01",
-  "indexUpdatedAt": "2027-01-01 08:33",
-  "manifestSha256": "713a0b086b5432c6675d0c936c26d5fa3e001466f145cead962cc66babc78f33",
+  "indexUpdatedAt": "2027-01-02",
+  "manifestSha256": "f00b2dc0eb450f4e147c8aa7a4c8cdc36940b9cab0731eefd5e40fa1c5c45962",
   "channelCount": 81,
   "manifest": {
     "schema": 8,
@@ -642,9 +642,9 @@
       {
         "id": "javdb-v3",
         "name": "JavDB v3",
-        "version": "Stable 4.1.5",
-        "desc": "JavDB v3 正式版 4.1.5：补全动漫/热播/可播放/LTX破解/FC2榜/FANZA成人奖/系列与片商子分类及热门番号，修复 HTTP 401 登录引导。",
-        "path": "apps/video/javdb/javdb_v3_local_v415_b2026123002.txt",
+        "version": "Stable 4.1.6",
+        "desc": "JavDB v3 正式版 4.1.6：修复演员页与分类筛选页选中后其它分类/标签消失及无法取消切换问题，补齐实体页筛选排序。",
+        "path": "apps/video/javdb/javdb_v3_local_v416_b2027010201.txt",
         "entryType": "channel-group",
         "channelsPath": "apps/video/javdb/channels.json",
         "category": "video",
@@ -664,11 +664,11 @@
           "界面"
         ],
         "mode": "local",
-        "updatedAt": "2026-12-30",
+        "updatedAt": "2027-01-02",
         "sort": 60,
         "featured": true,
         "icon": "https://javdb.com/favicon.ico",
-        "build": 2026121604
+        "build": 2027010201
       },
       {
         "id": "51chigua",
@@ -4188,27 +4188,27 @@
       "id": "javdb-v3",
       "name": "JavDB v3",
       "versionPolicy": "tiankong-two-channel-v1",
-      "updatedAt": "2026-12-30",
+      "updatedAt": "2027-01-02",
       "channels": [
         {
           "channel": "stable",
           "label": "正式版",
           "id": "javdb-v3",
           "name": "JavDB v3",
-          "version": "4.1.5",
-          "build": 2026123002,
-          "displayVersion": "正式版 4.1.5",
-          "path": "apps/video/javdb/javdb_v3_local_v415_b2026123002.txt",
+          "version": "4.1.6",
+          "build": 2027010201,
+          "displayVersion": "正式版 4.1.6",
+          "path": "apps/video/javdb/javdb_v3_local_v416_b2027010201.txt",
           "mode": "local",
-          "updatedAt": "2026-12-30",
+          "updatedAt": "2027-01-02",
           "recommended": true,
           "icon": "https://raw.githubusercontent.com/huoguotiankong/asset-core-7f3/main/apps/video/javdb/assets/v4/logo.png",
-          "desc": "补全最新分类、筛选与官方榜单：首页新增热播/可播放/中字可播/动漫/手气不错，筛选新增动漫、含短评/可播放/中字可播/LTX破解与可播优先排序，排行榜新增 FC2/求LTX破解/FANZA成人奖，资料库补全系列(有码/无码/欧美)/片商(有码/无码/麻豆传媒映画)/热门番号(LUXU/ARA/MAAN/MIUM/SIRO/GANA)，并修复 HTTP 401 误判为死域名问题。",
+          "desc": "修复选定分类/标签后其它选项消失、无法取消或切换的问题：演员页完整支持逗号多选 t= 参数与基线缓存合并（已选置顶+清除已选+不串组）；分类筛选页 /tags 支持 Bulma 已选 chip、缓存合并、顶部已选栏与一键清除；系列/片商/导演/番号实体页补齐 .tabs 与 .toolbar 筛选排序与取消。",
           "highlights": [
-            "首页补全：热播、可播放、中字可播、动漫、手气不错",
-            "筛选补全：动漫频道、含短评/可播放/中字可播/LTX破解资源及可播优先排序",
-            "排行榜补全：FC2、求LTX破解榜、FANZA成人奖；资料库补全系列/片商子分类与热门番号直达",
-            "修复 HTTP 401 登录门控误判死域名问题，未登录直显登录引导卡，保留最新镜像池与自动迁移"
+            "修复演员页逗号多选 t= 参数被截断导致其它筛选/标签消失及可播放窜入作品标签的问题",
+            "演员页增加未筛选基线缓存合并、已选标签置顶与「清除已选」快捷按钮，点击已选项必可取消",
+            "分类筛选页 /tags 解析 Bulma span+delete 已选标签并缓存合并同组选项，新增顶部「已选」与「清除全部」，支持跨组叠加与单独取消",
+            "系列/片商/导演/番号实体页补齐 .tabs 筛选与 .toolbar 排序（含简繁归一化），支持点击已选项取消"
           ],
           "promotedFrom": "4.1.0-test.7"
         },

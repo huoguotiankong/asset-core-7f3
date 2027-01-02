@@ -633,9 +633,9 @@
     {
       "id": "javdb-v3",
       "name": "JavDB v3",
-      "version": "Stable 4.1.5",
-      "desc": "JavDB v3 正式版 4.1.5：补全动漫/热播/可播放/LTX破解/FC2榜/FANZA成人奖/系列与片商子分类及热门番号，修复 HTTP 401 登录引导。",
-      "path": "apps/video/javdb/javdb_v3_local_v415_b2026123002.txt",
+      "version": "Stable 4.1.6",
+      "desc": "JavDB v3 正式版 4.1.6：修复演员页与分类筛选页选中后其它分类/标签消失及无法取消切换问题，补齐实体页筛选排序。",
+      "path": "apps/video/javdb/javdb_v3_local_v416_b2027010201.txt",
       "entryType": "channel-group",
       "channelsPath": "apps/video/javdb/channels.json",
       "category": "video",
@@ -655,11 +655,11 @@
         "界面"
       ],
       "mode": "local",
-      "updatedAt": "2026-12-30",
+      "updatedAt": "2027-01-02",
       "sort": 60,
       "featured": true,
       "icon": "https://javdb.com/favicon.ico",
-      "build": 2026121604
+      "build": 2027010201
     },
     {
       "id": "51chigua",
